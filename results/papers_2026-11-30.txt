@@ -1,0 +1,116 @@
+Ontology 文献追踪报告 - 2026-11-30
+==================================================
+
+共发现 18 篇新论文
+
+--- arXiv (7 篇) ------------------------------
+
+1. SciKGDash: The Human-in-the-Loop Curation Dashboard for the Open Research Knowledge Graph
+   作者: Lena John, Sören Auer, Oliver Karras
+   链接: http://arxiv.org/abs/2611.41782v1
+   PDF: https://arxiv.org/pdf/2611.41782v1
+   摘要: Research knowledge graphs (RKGs) represent complex scientific knowledge in a machine-actionable format, but their downstream utility depends heavily on their quality. In crowdsourced environments such as the Open Research Knowledge Graph (ORKG), non-restrictive modeling freedom leads to structural dispersion and anomalies, such as semantic inconsistencies, duplicate predicates, and incomplete metadata. Because the ORKG is designed mainly for content creation, it lacks dedicated curation workflow...
+
+2. The spacetime/matter-dichotomy in the early universe: conventionalist temptation through idealization
+   作者: Ruward A. Mulder
+   链接: http://arxiv.org/abs/2611.41769v1
+   PDF: https://arxiv.org/pdf/2611.41769v1
+   摘要: Can the boundary between "spacetime" and "matter" be redrawn merely by changing mathematical representation? A striking case concerns the formal equivalences between f(R)-gravity and its Brans-Dicke scalar-tensor formulations - the (in)famous Jordan and Einstein frames. Under standard GR textbook coordinations, the theory's additional scalar degree of freedom is interpreted as representing spacetime curvature; after transformation to the Einstein frame, however, that same degree of freedom appea...
+
+3. ORCHID: A Semantic Extension of mCODE for Radiomics and Dosiomics in Radiotherapy
+   作者: Odette Rios-Ibacache, Gaetan Butault, Amal Zouaq, John Kildea
+   链接: http://arxiv.org/abs/2611.41590v1
+   PDF: https://arxiv.org/pdf/2611.41590v1
+   摘要: This project aimed to develop ORCHID (Ontology for Radiomics, Health, and Imaging Data), an ontology built based on the Minimal Common Oncology Data Elements (mCODE(R)) framework and designed to support the standardized semantic representation of clinical oncology data alongside medical imaging, radiomics, and dosiomics, with particular emphasis on data elements relevant to quantitative imaging and radiotherapy research. We first identified essential data elements for medical imaging, radiomics,...
+
+4. Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026
+   作者: Yannis Tzitzikas, Nikos Ntarmos, Nick Bassiliades, Diego Calvanese, Georgios Chalkiadakis 等 21 人
+   链接: http://arxiv.org/abs/2611.41223v1
+   PDF: https://arxiv.org/pdf/2611.41223v1
+   摘要: AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent remembers, in how its knowledge is grounded, in how it shares knowledge with other agents, and in how much we can trust its actions. This white paper is the joint statement of the speakers and panelists of the Olympia AI Data Infrastructure Summit 20...
+
+5. Conversation-as-Data RAG: Comparing Graph-Based Retrieval Architectures for Cross-Meeting Question Answering
+   作者: Fernando Perez Tapia, Hongyi Liu, Xue Jin
+   链接: http://arxiv.org/abs/2611.41208v1
+   PDF: https://arxiv.org/pdf/2611.41208v1
+   摘要: Modern project-based organizations record what happened but rarely capture "why": the rationale behind decisions is often lost when the people involved leave. This "Contextual Blind Spot" motivates the need for retrieval systems that preserve decision-making rationale across multiple related conversations, a scenario existing RAG evaluations rarely test. This report presents CAD-RAG, a Contextual Knowledge Graph-based RAG pipeline for cross-meeting question answering, evaluated against two basel...
+
+6. Tailoring EU AI Act Requirements from a System's Documentation: Evaluating TERE4AI on Two Open Source Systems
+   作者: José Siqueira de Cerqueira, Kai-Kristian Kemell, João Rossi, Edna Dias Canedo, Rebekah Rousi 等 8 人
+   链接: http://arxiv.org/abs/2611.41104v1
+   PDF: https://arxiv.org/pdf/2611.41104v1
+   摘要: [Context and motivation] Supporting regulatory compliance is a challenge for requirements engineering, yet translating regulations into software requirements remains largely manual. The EU AI Act sets requirements for high-risk AI systems that demand legal and technical knowledge. [Question/problem] We study how well a tool tailors the requirements of the Act to a system from its documentation. [Principal ideas/results] We evaluate TERE4AI, an open source tool that holds the Act as a knowledge g...
+
+7. BTAE: Bottom-Up Traceable Agentic Engineering via Deterministic Knowledge Graphs and Four-Dimensional Epistemic Governance
+   作者: Zhengshuai Yang, Changyun Li
+   链接: http://arxiv.org/abs/2611.40640v1
+   PDF: https://arxiv.org/pdf/2611.40640v1
+   摘要: Autonomous coding agents accelerate localized patch synthesis, yet sustaining repository-level software evolution across multi-turn edits requires preserving verifiable links among specifications, architectural boundaries, source symbols, and test executions. Existing scaffolds conflate self-reported metadata, static file checks, and historical test outcomes with currently valid evidence, letting stale test runs, silent architectural drift, risk self-downgrades, and unverified host claims pass c...
+
+--- PubMed (11 篇) ------------------------------
+
+1. Prototype-enhanced hierarchical graph neural network for gastrointestinal cancer analysis in whole slide images.
+   作者: Chen Yuanbin, Wu Zhida, Zhang Xinlin, Wang Jianchao, Wang Tao 等 11 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43112628/
+   PMID: 43112628
+   摘要: Accurate survival prediction and staging of gastrointestinal (GI) cancers from histopathology whole slide images (WSIs) remain highly challenging due to the extreme heterogeneity of tumor morphologies and tissue architectures. Existing multiple in stance learning (MIL), graph neural networks (GNNs), and heterogeneous-based approaches have achieved notable progress, but they often overlook cell-tissue hierarchical organization, rely on noise-sensitive pairwise affinities, and lack positional enco...
+
+2. WhatsApp-based drug information chatbot for patients with hypertension, hyperlipidaemia and hyperglycaemia in Hong Kong.
+   作者: Xu Lichen, Choi Horace C W, Wong Janet L Y, Chan Rebecca W Y, Chua Vera W L 等 9 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43112250/
+   PMID: 43112250
+   摘要: Hypertension, hyperlipidaemia, and hyperglycaemia require long‑term pharmacological treatment. To enhance patient empowerment, the Hospital Authority (HA) in Hong Kong has improved patients' access to drug information. While large language model (LLM)-powered chatbots provide convenient access, reliance on fully AI-driven systems risks compromising accuracy and safety. Therefore, careful design and validation are crucial....
+
+3. AgentHealer: Self-Healing Defense Against Tool-Invocation Hijacking in LLM Agents.
+   作者: Liu Bo, Zhu Peiwen, Hu Pingyi, Xu Zhaoyan, Zhao Shaofeng 等 10 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43112181/
+   PMID: 43112181
+   摘要: LLM agents are vulnerable to indirect prompt injection: malicious instructions hidden in untrusted external data sources, such as web pages, emails, or documents, can hijack agent behavior and induce unauthorized actions. Most existing defenses either rely on hardened prompts, which remain brittle against tool-aware payloads, or block suspicious executions, protecting security at the cost of task completion. Recent correction attempts, meanwhile, do not restore the execution state. These limitat...
+
+4. Expression of Concern: Semantic knowledge graph fusion for fake news detection: Unifying content-based features and evidence-based analysis in the COVID-19 infodemic.
+   作者: 
+   链接: https://pubmed.ncbi.nlm.nih.gov/43112172/
+   PMID: 43112172
+
+5. Exploring the mechanism of Astragaloside IV against ischemia-reperfusion injury: A network pharmacology and molecular docking‑based study.
+   作者: Song Ziqing, Han Yuhang, Zhang Di, Chen Yan, Zhang Lingyun 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43112115/
+   PMID: 43112115
+   摘要: Astragaloside IV (AS-IV) is a saponin compound extracted from Radix Astragali. AS-IV has been shown to confer protection against ischemia-reperfusion injury (IRI) in multiple organs. However, the specific molecular mechanisms for each effect have not been fully elucidated. This study investigates the mechanism of AS-IV in the treatment of IRI and explores its multi-target regulatory network using a network pharmacology-based approach combined with molecular docking. Common targets of AS-IV and I...
+
+6. Low Selenium Status Modulates Hepatic Cytochrome P450 and Carboxylesterase Enzymes in Mice.
+   作者: Da Weixuan, Zhao Yichen, Zhao Tong, Mao Tingting, Qin Lina 等 13 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43111489/
+   PMID: 43111489
+   摘要: Selenium is essential for maintaining hepatic redox homeostasis. How low selenium status affects hepatic cytochrome P450 (CYP) and carboxylesterase (CES) expression and activity remains poorly understood....
+
+7. NAP (davunetide) improves survival and remodels the hippocampal proteome in a mouse model of Dravet syndrome.
+   作者: Rubinstein Moran, Turk Shaked, Vilian Karni, Moalem Israel, Ben-Horin-Hazak Inbar 等 9 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43111306/
+   PMID: 43111306
+   摘要: Dravet syndrome (DS) is a severe developmental and epileptic encephalopathy caused primarily by loss-of-function mutations in SCN1A. Despite multiple antiseizure medications, DS remains associated with an increased risk of sudden unexpected death in epilepsy, highlighting the urgent need for novel therapeutic strategies. Here, we evaluated the therapeutic potential of davunetide (NAP), an investigational neuroprotective peptide derived from activity-dependent neuroprotective protein (ADNP), in a...
+
+8. Disentangle to Unify: Fusing Internal Data and External Semantics via Pathway Disentanglement for Imbalanced Multi-Omics.
+   作者: Zhang Peng, Song Jinmiao, Deng Lei, Yang Qimeng, Pei Xinjun 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43108475/
+   PMID: 43108475
+   摘要: Multi-omics integration supports cancer staging and prognostic assessment, but many representation disentanglement methods rely mainly on data-driven latent spaces and lack explicit biological structural constraints. As a result, cross-omics shared representations often remain abstract and difficult to link to pathway functions or tumor regulatory mechanisms. Moreover, limited use of external mechanistic priors and branch-level capacity discrepancies during fusion can restrict knowledge-guided l...
+
+9. Parameter-Efficient Multi-Modal Protein Representation Learning with CLASP.
+   作者: Bolouri Nicolas, Szymborski Joseph, Emad Amin
+   链接: https://pubmed.ncbi.nlm.nih.gov/43108457/
+   PMID: 43108457
+   摘要: Effectively integrating data modalities pertaining to proteins' amino acid sequences, three-dimensional structures, and curated text-based descriptions of their biochemical and functional properties can lead to informative representations capturing different views of proteins. Here, we introduce CLASP, a parameter-efficient tri-modal framework that combines the strengths of geometric deep learning, large language models (LLMs), protein language models (pLMs), and contrastive learning to learn in...
+
+10. ReMoD-Mol: reliability-aware multimodal learning with descriptor-guided knowledge distillation for molecular property prediction.
+   作者: Yang Yilin, Chen Shuqi, Zhao Qichang, Yan Cheng
+   链接: https://pubmed.ncbi.nlm.nih.gov/43037076/
+   PMID: 43037076
+   摘要: Accurate molecular property prediction (MPP) remains a central challenge in drug discovery. Given the limited availability of labeled molecular data, multimodal molecular representation learning offers a promising means of integrating complementary structural information for MPP. Existing multimodal models still face two limitations: (i) common fusion strategies, particularly direct concatenation, can introduce redundant information or signals that are weakly relevant to the target property; and...
+
+11. Exploring the Mechanism of Zhigancao Decoction in the Treatment of Chronic Heart Failure via Modulation of Oxidative Stress.
+   作者: Luo Ze, Huang Yan, Tian Yonggang, Huang Shi, Li Fangqiong
+   链接: https://pubmed.ncbi.nlm.nih.gov/42726082/
+   PMID: 42726082
+   摘要: Zhigancao decoction has shown therapeutic potential in the management of chronic heart failure (CHF); however, the molecular mechanisms underlying its pharmacological effects remain incompletely understood. This study aimed to investigate its potential mechanisms, with a particular focus on oxidative stress-related pathways....
+
