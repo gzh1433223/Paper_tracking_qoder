@@ -1,0 +1,61 @@
+Ontology 文献追踪报告 - 2026-12-01
+==================================================
+
+共发现 9 篇新论文
+
+--- arXiv (9 篇) ------------------------------
+
+1. Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations
+   作者: Weichen Winston Yin, Jacob M. Taylor, Dirk R. Englund, Frank H. L. Koppens
+   链接: http://arxiv.org/abs/2612.02353v1
+   PDF: https://arxiv.org/pdf/2612.02353v1
+   摘要: Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics b...
+
+2. Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining
+   作者: Yingtao Fang, Zhi Jin, Tiankuo Zhao, Anshun Hu, Jia Li 等 8 人
+   链接: http://arxiv.org/abs/2612.02053v1
+   PDF: https://arxiv.org/pdf/2612.02053v1
+   摘要: Software changes are often initiated by Software Change Intentions (SCIs), expressed as brief natural-language statements. Developers must clarify these intentions by consulting project documents to recover the implementation context required for code changes. This process is time-consuming and prone to misunderstanding. Large language models (LLMs), even with retrieval-augmented generation, struggle to ground SCIs in project-specific knowledge because relevant information is heterogeneous and s...
+
+3. MQTO: A Connector Ontology for Cross-Domain Manufacturing Quality Troubleshooting
+   作者: Stefan Bischof, Florian Rötzer, Erwin Filtz, Josiane Xavier Parreira, Simon Steyskal 等 6 人
+   链接: http://arxiv.org/abs/2612.01852v1
+   PDF: https://arxiv.org/pdf/2612.01852v1
+   摘要: Manufacturing quality troubleshooting in discrete production requires integrating knowledge and evidence from quality management, process data, and production context, which are typically isolated in separate information silos. This fragmentation makes root-cause analysis time-consuming, expert-dependent, and difficult to trace. We introduce MQTO, the Manufacturing Quality Troubleshooting Ontology, a connector ontology that semantically links these silos through a bridging metric concept. Derive...
+
+4. BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation
+   作者: Yang Cao, Wei Zhang
+   链接: http://arxiv.org/abs/2612.01761v1
+   PDF: https://arxiv.org/pdf/2612.01761v1
+   摘要: Knowledge graphs (KGs) enrich recommender systems with explicit item semantics, but their effectiveness depends on the coverage and distribution of item-side relational evidence. In real-world KGs, some items have rich semantic neighborhoods, whereas others receive few or no informative relations. Existing knowledge-aware recommenders improve the encoding of observed graph structures, but remain constrained by the relations available in the original KG. Content-based Semantic IDs (SIDs) provide ...
+
+5. Managing Specification. Not code: A feasibility study of Graph -> Contract -> Code Deployment and Maintenance
+   作者: Henry Yeung
+   链接: http://arxiv.org/abs/2612.01657v1
+   PDF: https://arxiv.org/pdf/2612.01657v1
+   摘要: Version control is built on source diffs, but a line diff does not say which logic changed or what it affects. We test, at feasibility scale, an agentic-AI development method in which the managed unit is the specification, not the code: a rulebook plus a few human rulings is turned into a typed knowledge graph; per-module contracts are generated from the graph mechanically, with zero model tokens; independent coder agents write code from the contracts only; and the result is judged by rule tests...
+
+6. Towards LLM-KG Symbiosis for Reducing Factual Hallucinations
+   作者: Tommaso Dolci, Milos Jovanovik, Katja Hose
+   链接: http://arxiv.org/abs/2612.01543v1
+   PDF: https://arxiv.org/pdf/2612.01543v1
+   摘要: The widespread adoption of Large Language Models (LLMs) has increased concerns about hallucinations, i.e., the generation of incorrect or nonsensical claims. While popular approaches to reduce hallucinations (e.g., RAG) are promising, they still suffer from intrinsic hallucinations and remain largely limited to closed-domain scenarios, where the external source of knowledge is complete and sufficient to generate a response. Recently, knowledge graphs (KGs) have emerged as trustworthy sources to ...
+
+7. Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs
+   作者: Tim Stelzner, Marian Renz, Felix Igelbrink, Martin Atzmueller
+   链接: http://arxiv.org/abs/2612.01472v1
+   PDF: https://arxiv.org/pdf/2612.01472v1
+   摘要: 3D Semantic Scene Graphs (3DSSGs) are an essential representation for embodied AI, effectively modeling environments by combining geometry, semantics, and relational information. Such 3DSSGs can be inferred using specialized heterogeneous Graph Neural Networks (Heterogeneous GNNs (H-GNNs)) by integrating complex, multi-modal sensory observations, which are increasingly augmented with external knowledge graphs (KGs) to improve relational reasoning. However, the black-box nature of these models ob...
+
+8. From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction
+   作者: Leye Zhang, Shijiao Tang, Hongjun Zhang
+   链接: http://arxiv.org/abs/2612.01462v1
+   PDF: https://arxiv.org/pdf/2612.01462v1
+   摘要: Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a frozen shoulder knowledge graph. Each extracted record takes a fixed four-field form (thing, disease, effect, record), in which 'thing' denotes drugs, foods, behaviors and other factors acting on the disease, 'disease' is confined to frozen shoulder and triceps brachii soreness, and 'effect' is confined ...
+
+9. Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios
+   作者: Gabrielle Caneval, Alex Gabriel
+   链接: http://arxiv.org/abs/2612.01304v1
+   PDF: https://arxiv.org/pdf/2612.01304v1
+   摘要: The growing adoption of eXtended Reality (XR) in the field of training has sparked interest in automating the creation of pedagogically grounded, semantically structured learning scenarios in order to overcome the technical limitations of users who do not have programming skills. As existing authoring tools often fall short of meeting the needs of educators, however the emergence of generative Artificial Intelligence (GenAI), when combined with structured data such as knowledge graphs and ontolo...
+

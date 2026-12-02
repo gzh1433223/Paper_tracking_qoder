@@ -1,0 +1,125 @@
+[
+  {
+    "title": "Autonomous formalisation of finite-dimensional quantum mechanics grounded in axiomatic foundations",
+    "summary": "Formalisation in a proof assistant gives mathematics machine-checked rigour, and artificial intelligence (AI) now performs this autoformalisation at scale. Physics has seen far less of this progress, although it arguably has more to gain. A formal physics library would trace every result back to its foundations, expose the assumptions and approximations that informal derivations leave implicit, catch errors reliably, and give AI-generated physics a verifier that checks not only its mathematics but its consistency with physical principles. Autoformalising a physics library requires more than certifying the mathematical correctness of individual results, as in the recent autoformalisation of new proofs of mathematical conjectures. It must also ensure that the mathematics captures the physical meaning of the source text, distinguish between a physical concept and its mathematical representation, and support practical use cases. We present an agentic AI system that, given only the source text, a mathematical foundation and the postulates of quantum mechanics, autonomously plans, writes, reviews and repairs a Lean 4 library of finite-dimensional quantum mechanics, coordinating its agents through live knowledge graphs. As a proof of concept, we applied the system to the textbook of Nielsen & Chuang. Without human intervention in the content of any item, it formalised 505 of the 509 items within its scope and corrected 24 errors in the book. The same library then served as the foundation for formalising research results beyond the book, including three research papers and 28 landmark theorems. To our knowledge, this is the first fully autonomous, textbook-scale autoformalisation of a field of physics, and the first physics library with a formally enforced postulate layer separating physics from mathematics. The system could be applied to any field of physics with a core of formal postulates.",
+    "authors": [
+      "Weichen Winston Yin",
+      "Jacob M. Taylor",
+      "Dirk R. Englund",
+      "Frank H. L. Koppens"
+    ],
+    "published": "2026-12-01T18:11:44Z",
+    "url": "http://arxiv.org/abs/2612.02353v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.02353v1"
+  },
+  {
+    "title": "Analyzing and Clarifying Software Change Intentions via Project Asset Dependency Mining",
+    "summary": "Software changes are often initiated by Software Change Intentions (SCIs), expressed as brief natural-language statements. Developers must clarify these intentions by consulting project documents to recover the implementation context required for code changes. This process is time-consuming and prone to misunderstanding. Large language models (LLMs), even with retrieval-augmented generation, struggle to ground SCIs in project-specific knowledge because relevant information is heterogeneous and scattered across multiple artifacts. We propose CIDER, a method for Clarifying SCIs with Domain knowledge graph-Enhanced Reasoning. CIDER first constructs a project-specific knowledge graph by semantically aligning knowledge from heterogeneous project documents and automatically generating a domain-adapted schema to guide entity and relation extraction. It then performs iterative graph-based retrieval and LLM-based clarification to transform brief SCIs into concrete implementation requirements. We evaluate CIDER on a manually annotated dataset of 267 instances from eight development projects. Compared with direct LLM-based clarification, CIDER improves correctness, completeness, and faithfulness by 110.25%, 119.70%, and 205.93%, respectively. These results demonstrate the value of organizing project-specific knowledge and iteratively retrieving evidence for SCI clarification.",
+    "authors": [
+      "Yingtao Fang",
+      "Zhi Jin",
+      "Tiankuo Zhao",
+      "Anshun Hu",
+      "Jia Li",
+      "Kui Liu",
+      "Dongming Jin",
+      "Linyu Li"
+    ],
+    "published": "2026-12-01T15:35:34Z",
+    "url": "http://arxiv.org/abs/2612.02053v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.02053v1"
+  },
+  {
+    "title": "MQTO: A Connector Ontology for Cross-Domain Manufacturing Quality Troubleshooting",
+    "summary": "Manufacturing quality troubleshooting in discrete production requires integrating knowledge and evidence from quality management, process data, and production context, which are typically isolated in separate information silos. This fragmentation makes root-cause analysis time-consuming, expert-dependent, and difficult to trace. We introduce MQTO, the Manufacturing Quality Troubleshooting Ontology, a connector ontology that semantically links these silos through a bridging metric concept. Derived from an industrial use case and developed using the Linked Open Terms methodology, MQTO aligns with established vocabularies for procedural knowledge, sensor data, and production context. Evaluation results, covering syntactic and logical validation, FAIRness assessment (FOOPS! score: 91%), and competency-question coverage, confirm the ontology's correctness and applicability. An application of MQTO in die-casting shows how troubleshooting procedures, data sources, and production context can be instantiated and queried in a realistic industrial scenario. MQTO is publicly available at https://w3id.org/mqto.",
+    "authors": [
+      "Stefan Bischof",
+      "Florian Rötzer",
+      "Erwin Filtz",
+      "Josiane Xavier Parreira",
+      "Simon Steyskal",
+      "Stephan Strommer"
+    ],
+    "published": "2026-12-01T14:06:33Z",
+    "url": "http://arxiv.org/abs/2612.01852v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.01852v1"
+  },
+  {
+    "title": "BASIS: Bridging Hard and Soft Semantic IDs for Graph-based Recommendation",
+    "summary": "Knowledge graphs (KGs) enrich recommender systems with explicit item semantics, but their effectiveness depends on the coverage and distribution of item-side relational evidence. In real-world KGs, some items have rich semantic neighborhoods, whereas others receive few or no informative relations. Existing knowledge-aware recommenders improve the encoding of observed graph structures, but remain constrained by the relations available in the original KG. Content-based Semantic IDs (SIDs) provide catalog-wide discrete representations, yet content-only quantization is not guaranteed to preserve KG-induced item relations. BASIS is a KG-guided hierarchical SID framework that treats the observed KG as a relational teacher and transfers the learned semantics to graph-based recommendation through a frozen--adaptive dual interface. BASIS first learns residual semantic codes from item content, while shared-entity consistency and graph-level alignment organize the discrete space according to KG evidence. It then converts selected hard codes into typed item-to-code edges and initializes the corresponding code entities with pretrained codebook vectors, which remain frozen as stable semantic anchors. In parallel, a differentiable SoftSID pathway adapts a separate codebook copy to recommendation supervision and injects the resulting semantic representation as a residual item feature. Experiments on MIND-F, Alibaba-iFashion-small, and KGRec-Sound with multiple knowledge-aware recommendation backbones show that BASIS consistently improves all three native backbones. The gains are most pronounced on MIND-F, where item-side KG coverage is sparse, and remain significant on Alibaba and KGRec-Sound under denser KG regimes.",
+    "authors": [
+      "Yang Cao",
+      "Wei Zhang"
+    ],
+    "published": "2026-12-01T13:09:56Z",
+    "url": "http://arxiv.org/abs/2612.01761v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.01761v1"
+  },
+  {
+    "title": "Managing Specification. Not code: A feasibility study of Graph -> Contract -> Code Deployment and Maintenance",
+    "summary": "Version control is built on source diffs, but a line diff does not say which logic changed or what it affects. We test, at feasibility scale, an agentic-AI development method in which the managed unit is the specification, not the code: a rulebook plus a few human rulings is turned into a typed knowledge graph; per-module contracts are generated from the graph mechanically, with zero model tokens; independent coder agents write code from the contracts only; and the result is judged by rule tests. A change request becomes a graph and contract diff rather than a line diff. We compare against ordinary AI-assisted development (same model, same rules, same tests, no graph or contract). On the rules engine of a commercial board game (374 rules, 116 tests), cloud coders pass 113/116 tests with interface nodes in the graph (86/116 without); an open-weight model (DeepSeek V4 Flash) passes 94/116 in one shot and 103/116 after a no-test repair loop, for under US$0.11, while a conventional coder passes 0/116 without interface names and 87/116 with them. Patching from the contract diff reproduced the reference pass/fail set in 4/4 changes using 7k-22k input tokens, against about 126k for uploading all source (also 4/4), and uploads no source code; regenerating whole modules matched in only 2/4. On a second, open test bed (D&D 5e SRD 5.1 combat rules, CC-BY-4.0, 299 tests) the contract pipeline passes 288/299 against 243/299 for a conventional build, but the maintenance token advantage over uploading source shrinks to about 3x with no accuracy gain. Contract diffs are longer than source diffs, so we claim addressability, not brevity. Not shown: fewer defects, easier debugging, lower CI/CD cost, local-model feasibility, and any benefit of a proposed hyperbolic layer.",
+    "authors": [
+      "Henry Yeung"
+    ],
+    "published": "2026-12-01T12:11:02Z",
+    "url": "http://arxiv.org/abs/2612.01657v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.01657v1"
+  },
+  {
+    "title": "Towards LLM-KG Symbiosis for Reducing Factual Hallucinations",
+    "summary": "The widespread adoption of Large Language Models (LLMs) has increased concerns about hallucinations, i.e., the generation of incorrect or nonsensical claims. While popular approaches to reduce hallucinations (e.g., RAG) are promising, they still suffer from intrinsic hallucinations and remain largely limited to closed-domain scenarios, where the external source of knowledge is complete and sufficient to generate a response. Recently, knowledge graphs (KGs) have emerged as trustworthy sources to detect and mitigate hallucinations either before or after generation, but their adoption remains challenging for open-domain questions and long responses containing a mixture of correct, incorrect, and opinionated claims. This paper discusses the main opportunities and limitations of current approaches for reducing LLM hallucinations by KG grounding, and presents a framework for LLM-KG symbiosis to address the following open challenges: factuality assessment of multiple-claim responses, KG-grounded retrieval under incomplete data, and uncertainty management.",
+    "authors": [
+      "Tommaso Dolci",
+      "Milos Jovanovik",
+      "Katja Hose"
+    ],
+    "published": "2026-12-01T11:10:46Z",
+    "url": "http://arxiv.org/abs/2612.01543v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.01543v1"
+  },
+  {
+    "title": "Explaining Knowledge Utilization in Heterogeneous GNNs for 3D Semantic Scene Graphs",
+    "summary": "3D Semantic Scene Graphs (3DSSGs) are an essential representation for embodied AI, effectively modeling environments by combining geometry, semantics, and relational information. Such 3DSSGs can be inferred using specialized heterogeneous Graph Neural Networks (Heterogeneous GNNs (H-GNNs)) by integrating complex, multi-modal sensory observations, which are increasingly augmented with external knowledge graphs (KGs) to improve relational reasoning. However, the black-box nature of these models obscures their internal decision-making processes, making it difficult to determine whether predictions genuinely rely on the integrated semantic priors or merely exploit sensor-data-based correlations. To address this transparency gap, we introduce a diagnostic evaluation framework for the systematic quantification of knowledge utilization in knowledge-augmented H-GNNs. We adapt existing Explainable AI (XAI) methods for heterogeneous graph structures and propose specialized metrics to quantify topological enrichment and semantic concept alignment. Our evaluation reveals a disconnect: without explicit architectural constraints, baseline models largely bypass the semantic structures of the Knowledge Graph (KG) in favor of learned, data-driven visual shortcuts. When we introduce architectural gating constraints to enforce semantic alignment, concept-level utilization drastically increases. Crucially, however, this enforcement triggers a substantial drop in relationship prediction performance. For the architecture and knowledge graph examined here, our findings question how effectively the integrated semantics are utilized, and they demonstrate that XAI can serve not only as a post-hoc descriptive tool but as a structural diagnostic instrument for examining symbolic knowledge integration in deep networks.",
+    "authors": [
+      "Tim Stelzner",
+      "Marian Renz",
+      "Felix Igelbrink",
+      "Martin Atzmueller"
+    ],
+    "published": "2026-12-01T10:19:26Z",
+    "url": "http://arxiv.org/abs/2612.01472v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.01472v1"
+  },
+  {
+    "title": "From Treatment Diary of Frozen Shoulder to Knowledge Graph: LLM-Based Information Extraction",
+    "summary": "Taking a ten-year treatment diary of frozen shoulder written by the third author as the data source, this paper uses a large language model(LLM) to perform information extraction and construct a frozen shoulder knowledge graph. Each extracted record takes a fixed four-field form (thing, disease, effect, record), in which 'thing' denotes drugs, foods, behaviors and other factors acting on the disease, 'disease' is confined to frozen shoulder and triceps brachii soreness, and 'effect' is confined to effective, ineffective and aggravating; each record quotes the corresponding original sentence verbatim so that it can be traced back manually. The 4232-character diary is split at paragraph boundaries into 6 chunks, each of which is sent to the cloud-based Doubao LLM to output a JSON array; the whole extraction takes 43 s and yields 127 records. The records are then written into the Neo4j graph database with MERGE statements, forming a knowledge graph of 103 nodes and 127 relationships. The results show that a colloquial treatment diary can be converted, through information extraction with a general-purpose LLM, into a visualizable and queryable knowledge graph.",
+    "authors": [
+      "Leye Zhang",
+      "Shijiao Tang",
+      "Hongjun Zhang"
+    ],
+    "published": "2026-12-01T10:15:53Z",
+    "url": "http://arxiv.org/abs/2612.01462v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.01462v1"
+  },
+  {
+    "title": "Hybridizing Large Language Models and Ontologies for the Automated Generation of XR Learning Scenarios",
+    "summary": "The growing adoption of eXtended Reality (XR) in the field of training has sparked interest in automating the creation of pedagogically grounded, semantically structured learning scenarios in order to overcome the technical limitations of users who do not have programming skills. As existing authoring tools often fall short of meeting the needs of educators, however the emergence of generative Artificial Intelligence (GenAI), when combined with structured data such as knowledge graphs and ontologies, offers a promising path toward the automated generation of XR learning scenarios prior to activity implementation. To investigate how this process can be conducted effectively, this study explores the hybridization of Large Language Models (LLMs) and ontologies as a means to automatically generate knowledge graphs tailored to XR training use cases. We compare three approaches, prompt engineering, retrieval-augmented generation, and fine-tuning, using structured prompts about the description of the learning context and a brief description of the output expectation. The generated ontologies are evaluated qualitatively (based on domain-specific modeling criteria). The results suggest retrieval-augmented generation improves semantic fidelity and structural coherence, with implications for AI-assisted authoring tools in immersive learning environments.",
+    "authors": [
+      "Gabrielle Caneval",
+      "Alex Gabriel"
+    ],
+    "published": "2026-12-01T08:59:34Z",
+    "url": "http://arxiv.org/abs/2612.01304v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.01304v1"
+  }
+]
