@@ -1,0 +1,75 @@
+Ontology 文献追踪报告 - 2026-12-03
+==================================================
+
+共发现 11 篇新论文
+
+--- arXiv (4 篇) ------------------------------
+
+1. Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot
+   作者: Maria-Teresa Segarra, Gr{é}gory Smits
+   链接: http://arxiv.org/abs/2612.05532v1
+   PDF: https://arxiv.org/pdf/2612.05532v1
+   摘要: As students increasingly rely on AI chatbots to support their learning, teachers lose visibility over classroom activities and struggle to detect when a student's questions drift from the ongoing activity. This paper proposes a transparent method to detect such misalignment between the topics of students' question and the current learning activity. A Knowledge Graph (KG) models the learning materials, their objectives as linked Knowledge Components (KCs), and prerequisite relations; misalignment...
+
+2. PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium
+   作者: Zhangming Niu, Li Fu, Xianglu Xiao, Wenfan Wu, Shenglong Deng 等 18 人
+   链接: http://arxiv.org/abs/2612.05509v1
+   PDF: https://arxiv.org/pdf/2612.05509v1
+   摘要: Large language models (LLMs) show promise for biomedical discovery but can generate plausible yet factually incorrect outputs, limiting their use in evidence-intensive biomedical research. Here, we develop PharmkGPT, a knowledge graph (KG)-enhanced retrieval-augmented generation (RAG) framework for complex disease research. We validate PharmkGPT using Alzheimer's disease and delirium, conditions with overlapping clinical presentations but distinct pathological mechanisms that require synthesis o...
+
+3. Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning
+   作者: Qunhui Zhang
+   链接: http://arxiv.org/abs/2612.05414v1
+   PDF: https://arxiv.org/pdf/2612.05414v1
+   摘要: Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages. We present Ontology-RAG, a generic retrieval architecture built purely on Entitir's executable OntologyWorld and receiver-typed Outline VirtualSet algebra. With zero offline LLM c...
+
+4. Qure-VL: Long-Tail Automated Radiology Report Generation
+   作者: Sahil Sahil, Janhavi Prabhu, Manoj Tadepalli
+   链接: http://arxiv.org/abs/2612.04873v1
+   PDF: https://arxiv.org/pdf/2612.04873v1
+   摘要: Automated chest radiograph reporting requires broad finding coverage and control over missed and unsupported abnormalities. We present Qure-VL, a compact vision-language model built on Qwen3.5-2B, for reporting across more than 100 finding concepts with explicit finding-level decision control. A three-stage curriculum beginning with 10.62 million training conversations integrates full-ontology JSON, RadThought long-form reasoning, hierarchical knowledge graphs, spatial grounding, and report synt...
+
+--- PubMed (7 篇) ------------------------------
+
+1. TRKG: Two-Stage LLM Retrieval and Reinforcement Reranking for Biomedical Knowledge Graph Completion.
+   作者: Li Linyu, Jin Zhi, Jin Dongming, Duan Haoran, Li Jiandong 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43133589/
+   PMID: 43133589
+   摘要: Biomedical knowledge graphs (KGs) record relationships among entities such as drugs, diseases, genes or proteins and phenotypes as triples, and support tasks such as drug repositioning and drug-drug interaction prediction. Many potential links are still missing from existing biomedical KGs, which limits these applications. Knowledge graph completion (KGC) infers such links from known triples. In biomedicine, it faces three challenges: the candidate space is large, semantically close candidates a...
+
+2. Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies.
+   作者: Kim Sunghwan, Cheng Tiejun, Li Qingliang, Yu Bo, Fu Gang 等 13 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43133529/
+   PMID: 43133529
+   摘要: PubChem BioAssay is a public repository that archives the descriptions of biological assay experiments and their test results against chemical substances. Semantic Web technologies and standards have the potential to facilitate the large-scale integration and reasoning of bioactivity data in PubChem BioAssay, fostering its sharing, reuse, and analysis across chemical, biological, and life science domains. This article describes the semantic annotation of PubChem BioAssay using Resource Descripti...
+
+3. Reactivation of the Complement - Coagulation cascades and energy metabolic dysregulation associate with the exacerbation of Xingnaojing Injection-induced pseudo-allergic reactions under LPS-induced inflammatory.
+   作者: Zheng Cheng-Bo, Xu Qi-Long, Hao Ya-Xin, Xie Dong-Mei, Qian Meng-Yu 等 11 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43132288/
+   PMID: 43132288
+   摘要: Adverse reactions restrict the clinical application of traditional Chinese medicine injections (TCMIs). Pseudo-allergic reactions (anaphylactoid reactions) are IgE-independent hypersensitivity events that can occur on first exposure and depend on dose and infusion rate. Clinical and preclinical evidence indicates that pre-existing inflammatory dysregulation elevates the risk of severe pseudo-allergy after injection. Xingnaojing Injection (XNJI), a commonly used TCMI, is reported to trigger pseud...
+
+4. AI-Assisted HPO-Based Phenotyping for Molecular Diagnosis in Genetic Epilepsies: Current Evidence and Clinical Perspectives.
+   作者: Pintilie Iustina Mihaela, Roza Eugenia, Perjoc Radu-Ștefan, Teleanu Raluca Ioana, Severin Emilia
+   链接: https://pubmed.ncbi.nlm.nih.gov/43132119/
+   PMID: 43132119
+   摘要: Genetic epilepsies are clinically and genetically heterogeneous, and their molecular diagnosis depends not only on genomic testing but equally on the depth and consistency of clinical phenotyping. Phenotype-driven gene prioritization requires structured input encoded in the Human Phenotype Ontology (HPO), yet free-text clinical narratives remain variable and difficult to integrate into these pipelines. Advances in artificial intelligence (AI), particularly natural language processing (NLP) and l...
+
+5. Socially structured workplace stigma: Egocentric and sociocentric network evidence from COVID-19 stigma-related attitudes in a Malaysian manufacturing workforce.
+   作者: Baharuddin Izyan Hazwani, Patterson Megan S, Yasin Siti Munira, Naing Nyi Nyi, Ibrahim Khalid 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43131727/
+   PMID: 43131727
+   摘要: Workplace stigma is often examined at the individual level, yet interpersonal relationships and organisational network structures may also shape it. Using COVID-19 stigma-related attitudes as an empirical case, this study examined associations between stigma, individual characteristics, personal networks, and whole-network structures among Malaysian manufacturing workers....
+
+6. Network Pharmacology and Molecular Docking Reveal the Multi-Target ​Anti-Diabetic Potential of Jasminum sambac Against Type 2 Diabetes Mellitus.
+   作者: Ghauri Qasim Ali, Saleem Zainab, Khan Imran Ahmad, Usman Muhammad, Khan Maliha Khalid 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43130905/
+   PMID: 43130905
+   摘要: Type 2 diabetes mellitus (T2DM) is a multifactorial metabolic disorder affecting hundreds of millions of people worldwide, and existing pharmacotherapies remain limited by tolerability and secondary failure, motivating interest in multi-target phytotherapeutic candidates. This study applied an integrated network pharmacology and molecular docking workflow to evaluate Jasminum sambac (jasmine) bioactive compounds against T2DM. Twenty-three literature-derived compounds were identified and computat...
+
+7. Ontological Analysis of Brain Proteostasis Highlights the Sex-Dependent Trajectory of ApoE Isoform-Specific Regulation.
+   作者: Denos Ariel E A, Clark Elise, Earls Noah E, Paymard Nazanin, Elison Jared M 等 22 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43127982/
+   PMID: 43127982
+   摘要: Apolipoprotein E (ApoE) is the strongest genetic risk factor for Alzheimer's disease (AD), where the ApoE4 isoform increases risk, and ApoE2 decreases risk relative to ApoE3. To characterize isoform-associated changes in proteostasis, we used global liquid chromatography-mass spectrometry (LC-MS) proteomics to measure protein abundance and turnover kinetics in human APOE knock-in mice at 3 and 18 months of age. We identified 6,052 proteins and quantified turnover rates for 3,986, then grouped th...
+

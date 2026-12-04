@@ -1,0 +1,209 @@
+[
+  {
+    "title": "Detecting Student Misalignment through the Analysis of Interactions with an Educational Chatbot",
+    "summary": "As students increasingly rely on AI chatbots to support their learning, teachers lose visibility over classroom activities and struggle to detect when a student's questions drift from the ongoing activity. This paper proposes a transparent method to detect such misalignment between the topics of students' question and the current learning activity. A Knowledge Graph (KG) models the learning materials, their objectives as linked Knowledge Components (KCs), and prerequisite relations; misalignment is then identified by extracting the KCs of a student query and comparing them to those expected by the current activity. While LLM-based methods have become the de facto standard for analyzing educational text, our experiments show that a formal KG-based approach reaches comparable accuracy at significantly lower computational cost, while providing explainable insight into the nature and origin of each misalignment. Acting as a structured bridge between student understanding and instructional intent, the KG supports teacher-in-the-loop supervision and targeted interventions, helping educators retain agency in AI-augmented classrooms.",
+    "authors": [
+      "Maria-Teresa Segarra",
+      "Gr{é}gory Smits"
+    ],
+    "published": "2026-12-03T11:49:52Z",
+    "url": "http://arxiv.org/abs/2612.05532v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.05532v1"
+  },
+  {
+    "title": "PharmkGPT A KG Enhanced RAG Framework for Reliable Biomedical Question Answering in Alzheimer's and Delirium",
+    "summary": "Large language models (LLMs) show promise for biomedical discovery but can generate plausible yet factually incorrect outputs, limiting their use in evidence-intensive biomedical research. Here, we develop PharmkGPT, a knowledge graph (KG)-enhanced retrieval-augmented generation (RAG) framework for complex disease research. We validate PharmkGPT using Alzheimer's disease and delirium, conditions with overlapping clinical presentations but distinct pathological mechanisms that require synthesis of fragmented biomedical literature. We constructed domain-specific KGs from 284,698 PubMed abstracts, comprising 61,356 entities and 1,424,760 relationships, and an expert-reviewed benchmark of 1,045 questions spanning five biological domains. On a curated retrieval corpus of 5,059 abstracts, PharmkGPT achieved 95.62% accuracy, exceeding the strongest evaluated RAG baseline, HippoRAG2 (88.38%), by 7.23 percentage points and the best locally deployed LLM, Gemma3-27B (81.91%), by 13.70 percentage points. Exact-source Recall@10 reached 97.13%. On the independently developed PubMedQA PQA-L subset, PharmkGPT-retrieved evidence increased accuracy from 14.4% under closed-book generation to 54.0% using the same generator, with exact-source Recall@10 of 88.2%. A candidate-gene case study illustrated literature-supported evidence synthesis from proteomics-derived gene lists. These results support PharmkGPT as an evidence-grounded framework for biomedical literature exploration and question answering.",
+    "authors": [
+      "Zhangming Niu",
+      "Li Fu",
+      "Xianglu Xiao",
+      "Wenfan Wu",
+      "Shenglong Deng",
+      "Ruixue Ai",
+      "Xiaofeng Wang",
+      "Xinyue Zhang",
+      "Jieen Deng",
+      "Nan Yang",
+      "Yingying Fang",
+      "Lingkang Kong",
+      "Yehani Wedatilake",
+      "Geir Selbaek",
+      "Leiv Otto Watne",
+      "David C. Rubinsztein",
+      "Evandro Fei Fang",
+      "Guang Yang"
+    ],
+    "published": "2026-12-03T11:30:53Z",
+    "url": "http://arxiv.org/abs/2612.05509v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.05509v1"
+  },
+  {
+    "title": "Ontology-RAG: Zero-LLM-Index Subject-Document Ontologies and Receiver-Typed VirtualSet Traversal for Multi-Hop Reasoning",
+    "summary": "Multi-hop retrieval-augmented generation confronts a sharp cost-accuracy dilemma: flat retrieval misses cross-document bridges, OpenIE Graph-RAG invokes tens of thousands of indexing LLM calls, parent-boosted containment trees monopolize single documents, and standard cross-encoders demote unstated second-hop passages. We present Ontology-RAG, a generic retrieval architecture built purely on Entitir's executable OntologyWorld and receiver-typed Outline VirtualSet algebra. With zero offline LLM calls, raw repositories compile into a normalized 12-definition subject-document ontology whose sentence-scoped SubjectMention incidences raise complete gold-chain connectivity to 88.1%, 69.1%, and 88.9% on MuSiQue, 2WikiMultiHopQA, and HotpotQA. Over this single ontology, Ontology-RAG exposes two modes: Light Mode evaluates one fixed VirtualSet expression across every corpus with zero query LLM calls via residual-gated bipartite propagation and lazy edge-sentence provenance in VirtualSet.rerank; Heavy Mode performs multi-round receiver-typed VirtualSet traversal with pre-execution Generic Constraints Projection (GCP) self-type (~this) inference and member-guided repair. Across 3,000 Wikipedia queries, Light Mode reaches 86.48% macro Recall@5 (+12.64 pp EM / +13.98 F1 in same-reader QA) and Heavy Mode reaches 94.81% Recall@5 (74.36 F1, 1,000 queries); on 2,255 MultiHop-RAG news queries, Light Mode transfers zero-shot at 78.45% Hits@4 (leading Inference at 83.33%) while ontology-free Entitir Hybrid+Rerank+Div. leads explicit-clause queries at 80.71%.",
+    "authors": [
+      "Qunhui Zhang"
+    ],
+    "published": "2026-12-03T10:18:10Z",
+    "url": "http://arxiv.org/abs/2612.05414v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.05414v1"
+  },
+  {
+    "title": "Qure-VL: Long-Tail Automated Radiology Report Generation",
+    "summary": "Automated chest radiograph reporting requires broad finding coverage and control over missed and unsupported abnormalities. We present Qure-VL, a compact vision-language model built on Qwen3.5-2B, for reporting across more than 100 finding concepts with explicit finding-level decision control. A three-stage curriculum beginning with 10.62 million training conversations integrates full-ontology JSON, RadThought long-form reasoning, hierarchical knowledge graphs, spatial grounding, and report synthesis. A fused 132-label ML-Decoder head shares visual features with the language decoder, enabling per-finding thresholds, calibration, and optional prediction context. Positive presence-token weighting adjusts the decoder's decision objective. On a retrospective 31,000-film cohort enriched for rare findings, the final head achieved macro AUROC 0.887 over 32 findings. Between Stage 2 and an intermediate Stage 3 checkpoint, decoder sensitivity increased from 0.233 to 0.533 and Youden's J from 0.220 to 0.447 over 45 ontology keys. Classification-first reporting achieved CheXbert micro-F1 0.539 (95% CI: 0.536-0.543), exceeding five open medical VLMs and four closed-source models under the evaluated protocols, with a report returned for every film. The paired gain over the strongest closed-source model was 0.011 (95% CI: 0.007-0.014). Head-derived context provided no detectable additional gain once an explicit classification turn was present. Qure-VL combines broad reporting, structured reasoning, grounding, and adjustable finding decisions within a 2.73-billion-parameter model, offering a compact foundation for potential deployment in resource-constrained environments.",
+    "authors": [
+      "Sahil Sahil",
+      "Janhavi Prabhu",
+      "Manoj Tadepalli"
+    ],
+    "published": "2026-12-03T02:57:23Z",
+    "url": "http://arxiv.org/abs/2612.04873v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.04873v1"
+  },
+  {
+    "title": "TRKG: Two-Stage LLM Retrieval and Reinforcement Reranking for Biomedical Knowledge Graph Completion.",
+    "summary": "Biomedical knowledge graphs (KGs) record relationships among entities such as drugs, diseases, genes or proteins and phenotypes as triples, and support tasks such as drug repositioning and drug-drug interaction prediction. Many potential links are still missing from existing biomedical KGs, which limits these applications. Knowledge graph completion (KGC) infers such links from known triples. In biomedicine, it faces three challenges: the candidate space is large, semantically close candidates are hard to separate by vector similarity alone, and the type of the target entity changes with the relation.",
+    "authors": [
+      "Li Linyu",
+      "Jin Zhi",
+      "Jin Dongming",
+      "Duan Haoran",
+      "Li Jiandong",
+      "Zhang Jin",
+      "Luosang Gadeng",
+      "Tashi Nyima"
+    ],
+    "published": "2026 Dec 03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133589/",
+    "pmid": "43133589",
+    "source": "PubMed"
+  },
+  {
+    "title": "Semantic annotation of bioactivity data in PubChem using the Resource Description Framework (RDF) and standard ontologies.",
+    "summary": "PubChem BioAssay is a public repository that archives the descriptions of biological assay experiments and their test results against chemical substances. Semantic Web technologies and standards have the potential to facilitate the large-scale integration and reasoning of bioactivity data in PubChem BioAssay, fostering its sharing, reuse, and analysis across chemical, biological, and life science domains. This article describes the semantic annotation of PubChem BioAssay using Resource Description Framework (RDF) statements. A set of standardized ontologies enhancing data integration and interoperability were selected to define the domain knowledge, including Basic Formal Ontology (BFO), Ontology for Biomedical Investigations (OBI), Information Artifact Ontology (IAO), BioAssay Ontology (BAO), Citation Typing Ontology (CiTO), Protein Ontology (PRO), and Gene Ontology (GO). Example RDF statements are provided to demonstrate the use cases. The readily available Semantic Web technologies, such as RDF triplestores, SPARQL query engines, and Web Ontology Language (OWL) reasoners, can be leveraged to explore PubChem BioAssay data in a more integrative and interoperable way. The PubChem BioAssay database has been semantically annotated and exposed to linked open data. The formulated RDF statements express the biological profiles of chemical substances with well-defined semantics. As a result, the chemical structures and biological activities can be retrieved, grouped, and reasoned based on the types and relations encoded in the existing biomedical ontologiesScientific contributionBioactivity data in PubChem was encoded in a machine-readable format using the RDF and a set of standard ontologies, enabling seamless data sharing and integration with data in other information resources across different scientific domains. The resulting RDF data allows users to discover hidden relationships between entities, through more sophisticated querying, grouping, and inference capabilities, which are often limited in traditional relational database systems.",
+    "authors": [
+      "Kim Sunghwan",
+      "Cheng Tiejun",
+      "Li Qingliang",
+      "Yu Bo",
+      "Fu Gang",
+      "Batchelor Colin",
+      "Dumontier Michel",
+      "Hastings Janna",
+      "McGinty Hande K",
+      "Schürer Stephan C",
+      "Vempati Uma D",
+      "Willighagen Egon L",
+      "Bolton Evan E"
+    ],
+    "published": "2026 Dec 03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43133529/",
+    "pmid": "43133529",
+    "source": "PubMed"
+  },
+  {
+    "title": "Reactivation of the Complement - Coagulation cascades and energy metabolic dysregulation associate with the exacerbation of Xingnaojing Injection-induced pseudo-allergic reactions under LPS-induced inflammatory.",
+    "summary": "Adverse reactions restrict the clinical application of traditional Chinese medicine injections (TCMIs). Pseudo-allergic reactions (anaphylactoid reactions) are IgE-independent hypersensitivity events that can occur on first exposure and depend on dose and infusion rate. Clinical and preclinical evidence indicates that pre-existing inflammatory dysregulation elevates the risk of severe pseudo-allergy after injection. Xingnaojing Injection (XNJI), a commonly used TCMI, is reported to trigger pseudo-allergic reactions; however, the pseudo-allergic response profile and its underlying mechanism under inflammatory priming remain poorly understood.",
+    "authors": [
+      "Zheng Cheng-Bo",
+      "Xu Qi-Long",
+      "Hao Ya-Xin",
+      "Xie Dong-Mei",
+      "Qian Meng-Yu",
+      "Yu Li",
+      "Cheng Xia-Ling",
+      "Cao Liang",
+      "Ding Ning",
+      "Peng Guo-Ping",
+      "Zheng Yun-Feng"
+    ],
+    "published": "2026 Dec 03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132288/",
+    "pmid": "43132288",
+    "source": "PubMed"
+  },
+  {
+    "title": "AI-Assisted HPO-Based Phenotyping for Molecular Diagnosis in Genetic Epilepsies: Current Evidence and Clinical Perspectives.",
+    "summary": "Genetic epilepsies are clinically and genetically heterogeneous, and their molecular diagnosis depends not only on genomic testing but equally on the depth and consistency of clinical phenotyping. Phenotype-driven gene prioritization requires structured input encoded in the Human Phenotype Ontology (HPO), yet free-text clinical narratives remain variable and difficult to integrate into these pipelines. Advances in artificial intelligence (AI), particularly natural language processing (NLP) and large language models (LLMs), may help automate HPO term extraction from unstructured records, with downstream implications for variant interpretation and genotype-phenotype correlation. This narrative review synthesizes current AI-based approaches for HPO term extraction-from rule-based systems and hybrid NLP pipelines to transformer encoders and generative LLMs-and maps where each intervenes along the diagnostic pathway. To make the strength of inference explicit, the evidence is appraised using a framework distinguishing direct, indirect, and inferential support for epilepsy-specific application. Recent work shows a shift toward retrieval-augmented generation, which reduces hallucinations and improves structured annotation. However, even low rates of erroneous HPO terms may degrade gene prioritization, and most tools have been validated in broad rare-disease rather than epilepsy-defined cohorts. Integration into genetic epilepsy diagnostics is therefore plausible but not yet established.",
+    "authors": [
+      "Pintilie Iustina Mihaela",
+      "Roza Eugenia",
+      "Perjoc Radu-Ștefan",
+      "Teleanu Raluca Ioana",
+      "Severin Emilia"
+    ],
+    "published": "2026 Dec 03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43132119/",
+    "pmid": "43132119",
+    "source": "PubMed"
+  },
+  {
+    "title": "Socially structured workplace stigma: Egocentric and sociocentric network evidence from COVID-19 stigma-related attitudes in a Malaysian manufacturing workforce.",
+    "summary": "Workplace stigma is often examined at the individual level, yet interpersonal relationships and organisational network structures may also shape it. Using COVID-19 stigma-related attitudes as an empirical case, this study examined associations between stigma, individual characteristics, personal networks, and whole-network structures among Malaysian manufacturing workers.",
+    "authors": [
+      "Baharuddin Izyan Hazwani",
+      "Patterson Megan S",
+      "Yasin Siti Munira",
+      "Naing Nyi Nyi",
+      "Ibrahim Khalid",
+      "Ismail Nurhuda"
+    ],
+    "published": "2026 Dec 03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43131727/",
+    "pmid": "43131727",
+    "source": "PubMed"
+  },
+  {
+    "title": "Network Pharmacology and Molecular Docking Reveal the Multi-Target ​Anti-Diabetic Potential of Jasminum sambac Against Type 2 Diabetes Mellitus.",
+    "summary": "Type 2 diabetes mellitus (T2DM) is a multifactorial metabolic disorder affecting hundreds of millions of people worldwide, and existing pharmacotherapies remain limited by tolerability and secondary failure, motivating interest in multi-target phytotherapeutic candidates. This study applied an integrated network pharmacology and molecular docking workflow to evaluate Jasminum sambac (jasmine) bioactive compounds against T2DM. Twenty-three literature-derived compounds were identified and computationally screened for drug-likeness and predicted oral bioavailability, retaining 14 compounds after ADME-based filtration. Predicted targets of the retained compounds were intersected with a type 2 diabetes-associated gene set from GeneCards (13,561 protein-coding genes). A protein-protein interaction network was constructed from the intersected targets and hub targets were identified by node degree. Gene Ontology and KEGG enrichment were performed, and the retained compounds were docked against the hub receptors and benchmarked against metformin, acarbose, and pioglitazone. Screening yielded 374 intersected target proteins with substantial cross-compound convergence, as 59% of targets were independently predicted by two or more compounds. The protein-protein interaction network (374 nodes, 5,258 edges, average degree 28.1) identified ten hub targets by node degree: AKT1, TNF, ALB, SRC, STAT3, BCL2, CTNNB1, EGFR, HSP90AA1, and ESR1. Gene Ontology and KEGG enrichment highlighted PI3K-Akt signaling, AGE-RAGE signaling in diabetic complications, insulin resistance, and apoptosis-related pathways as significantly enriched. Molecular docking identified kaempferol as the strongest-binding candidate (AKT1, -9.19 kcal/mol), followed by secoisolariciresinol (AKT1, -8.20 kcal/mol), with kaempferol showing higher predicted binding affinity at AKT1, ALB, and SRC than the benchmark drugs metformin, acarbose, and pioglitazone; however, in silico binding affinity does not predict clinical efficacy. Redocking validation confirmed pose reliability for 8 of the 10 hub receptors (RMSD range 0.362-1.808 Å); ALB and CTNNB1 were excluded owing to the absence of native co-crystallized ligands. These findings are computational and hypothesis-generating: they identify a mechanistically coherent, multi-target basis for the traditionally reported metabolic activity of jasmine and open a testable avenue for antidiabetic drug development; the favorable in silico comparison to standard drugs is not evidence of clinical efficacy and requires experimental confirmation.",
+    "authors": [
+      "Ghauri Qasim Ali",
+      "Saleem Zainab",
+      "Khan Imran Ahmad",
+      "Usman Muhammad",
+      "Khan Maliha Khalid",
+      "Rehman Abdul",
+      "Sattar Muzammal",
+      "Raza Muhammad Asif"
+    ],
+    "published": "2026 Dec 03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43130905/",
+    "pmid": "43130905",
+    "source": "PubMed"
+  },
+  {
+    "title": "Ontological Analysis of Brain Proteostasis Highlights the Sex-Dependent Trajectory of ApoE Isoform-Specific Regulation.",
+    "summary": "Apolipoprotein E (ApoE) is the strongest genetic risk factor for Alzheimer's disease (AD), where the ApoE4 isoform increases risk, and ApoE2 decreases risk relative to ApoE3. To characterize isoform-associated changes in proteostasis, we used global liquid chromatography-mass spectrometry (LC-MS) proteomics to measure protein abundance and turnover kinetics in human APOE knock-in mice at 3 and 18 months of age. We identified 6,052 proteins and quantified turnover rates for 3,986, then grouped these proteins by ontology. In young ApoE4 mice, we observed changes in vesicle trafficking and mitochondrial function, alongside elevated metabolic activity. Both electron microscopy and proteomics suggested that the assembled mitochondria are less affected. These metabolic changes diminished with age. Electron microscopy and proteomic analyses of assembled mitochondria suggest that their structures are relatively less affected by ApoE4, pointing instead to defects in protein trafficking and quality control. ApoE2 mice showed ontological profiles more similar to ApoE3 mice, suggesting that ApoE2 protection is not simply the inverse of ApoE4-associated dysfunction. Female ApoE4 mice also showed stronger isoform-associated ontological changes than male mice, providing insight into sex-dependent vulnerabilities. By integrating protein abundance with turnover kinetics, this global approach connects findings from independent studies and helps distinguish mechanisms underlying changes in protein abundance. Data are available through ProteomeXchange under identifier PXD079261.",
+    "authors": [
+      "Denos Ariel E A",
+      "Clark Elise",
+      "Earls Noah E",
+      "Paymard Nazanin",
+      "Elison Jared M",
+      "Jones Benjamin S",
+      "Smith Ethan G",
+      "Colman Esteban G",
+      "Nielsen Coleman O",
+      "Sorensen Martin",
+      "Moran Noah G",
+      "Wells Jason G",
+      "Burlett Rebecca S",
+      "Vickers Eleni S",
+      "Garrard Christian T",
+      "Brown Joshua R",
+      "Brown Katherine L",
+      "Matute Jossue D",
+      "Daouahi Wejdene",
+      "Poulson Mitchell F",
+      "Tolley H Dennis",
+      "Price John C"
+    ],
+    "published": "2026 Dec 03",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43127982/",
+    "pmid": "43127982",
+    "source": "PubMed"
+  }
+]
