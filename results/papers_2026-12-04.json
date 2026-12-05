@@ -1,0 +1,58 @@
+[
+  {
+    "title": "pFedAux: Personalizing Subgraph Federated Learning With Privacy-Preserving Projections.",
+    "summary": "In decentralized settings where subgraphs of a global network reside on different clients and cannot be shared due to privacy restrictions, the subgraph federated learning (FL) faces fundamental challenges arising from non-independent and identically distributed (non-i.i.d.) subgraph structures and feature distributions. The existing methods predominantly employ uniform aggregation strategies that fail to accommodate such inherent heterogeneity, resulting in degraded model performance when incompatible local knowledge is aggregated across diverse subgraphs. This article introduces a personalized subgraph federated learning with auxiliary projection (pFedAux) framework that enables effective collaboration among heterogeneous subgraph clients. In pFedAux, each client jointly optimizes a local graph neural network (GNN) and a learnable auxiliary projection vector (APV), which differentiably projects node embeddings onto a 1-D latent space. A soft-sorting operation followed by a lightweight 1-D convolution refines the projected representations, allowing the APV to capture client-specific structural and semantic characteristics. After local training, the APVs serve as compact, privacy-preserving signatures that the server leverages to compute interclient similarities and perform similarity-weighted model aggregation, achieving both personalization and knowledge transfer. We theoretically and empirically establish the representational validity of the APV mechanism and analyze its privacy guarantees. Extensive experiments on multiple graph benchmarks demonstrate that pFedAux consistently outperforms the state-of-the-art federated and graph federated baselines in both accuracy and personalization performance.",
+    "authors": [
+      "Zhuo Wei",
+      "Zhan Zhaohuan",
+      "Yu Han",
+      "Wang Shuaixian"
+    ],
+    "published": "2026 Dec 04",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43138094/",
+    "pmid": "43138094",
+    "source": "PubMed"
+  },
+  {
+    "title": "Evaluating the Quality of Clinical Terminology Standardization Using SNOMED CT Hierarchical Structure: Ontology-Based Framework Development Study.",
+    "summary": "Accurate mapping of diagnosis terms to Systematized Nomenclature of Medicine Clinical Terms (SNOMED CT) is essential for semantic interoperability and the reliable secondary use of clinical data in the Observational Medical Outcomes Partnership Common Data Model (OMOP CDM). However, existing quality assurance approaches focus on structural or vocabulary conformance rather than semantic correctness. This gap highlights the need for an automated, ontology-based framework for semantic quality assurance.",
+    "authors": [
+      "Park NaYoung",
+      "Jung Hyesil",
+      "Lee Ah Ra",
+      "Kim Seok",
+      "Baek Hyunyoung",
+      "Yoo Sooyoung"
+    ],
+    "published": "2026 Dec 04",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43137718/",
+    "pmid": "43137718",
+    "source": "PubMed"
+  },
+  {
+    "title": "VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease.",
+    "summary": "The Virtual Metabolic Human (VMH 2.0, https://vmh.life) has been rebuilt as an interconnected knowledge base of human and microbial metabolism, nutrition, drugs, and disease. Since the 2019 release, the human resource has moved from a single generic reconstruction to sex-specific, organ-resolved whole-body models of adults and infants. The microbial resource has grown 300-fold to over 255 000 reconstructions, each with predicted secretion and uptake fluxes, complemented by 14 451 sample-specific microbiome community models. The disease resource expanded 50-fold to 14 308 disease entities linked to 20 479 Human Phenotype Ontology terms, biomarkers, 2457 clinical case reports, and 44 inherited-metabolic-disease maps. The nutrition resource nearly doubled to 19 906 food items. A new drug layer adds 3575 drugs, microbial drug metabolism, and experimental drug-microbe growth data. Every entry is cross-linked within the VMH and to external databases. Search extends beyond keywords to molecular structure, mass spectra, and a conversational assistant that answers questions by querying the database. Analysis workflows run within the platform, including metabolomics upload and microbiome capability queries. Registered users can refine VMH content in a quality-controlled curation area. A redesigned REST API, a new SPARQL endpoint, and downloads in standard formats strengthen FAIR practice. VMH 2.0 serves systems biologists, (micro-)biologists, clinicians, and bioinformaticians alike.",
+    "authors": [
+      "Chenna Sandeep",
+      "Pasha Umera Wajeed",
+      "Alwer Saleh",
+      "Blazuk Stacey",
+      "Cooney Joanne",
+      "Fleming Maximillian",
+      "Hulshof Timothy",
+      "Martinelli Filippo",
+      "Makosa Natalia",
+      "McGoldrick Jack",
+      "Murphy Jadzia",
+      "Nap Bram",
+      "Shivamadhu Anusha",
+      "Thinnes Cyrille",
+      "Fleming Ronan M T",
+      "Thiele Ines"
+    ],
+    "published": "2026 Dec 04",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43134082/",
+    "pmid": "43134082",
+    "source": "PubMed"
+  }
+]

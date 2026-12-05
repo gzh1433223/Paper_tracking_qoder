@@ -1,0 +1,25 @@
+Ontology 文献追踪报告 - 2026-12-04
+==================================================
+
+共发现 3 篇新论文
+
+--- PubMed (3 篇) ------------------------------
+
+1. pFedAux: Personalizing Subgraph Federated Learning With Privacy-Preserving Projections.
+   作者: Zhuo Wei, Zhan Zhaohuan, Yu Han, Wang Shuaixian
+   链接: https://pubmed.ncbi.nlm.nih.gov/43138094/
+   PMID: 43138094
+   摘要: In decentralized settings where subgraphs of a global network reside on different clients and cannot be shared due to privacy restrictions, the subgraph federated learning (FL) faces fundamental challenges arising from non-independent and identically distributed (non-i.i.d.) subgraph structures and feature distributions. The existing methods predominantly employ uniform aggregation strategies that fail to accommodate such inherent heterogeneity, resulting in degraded model performance when incom...
+
+2. Evaluating the Quality of Clinical Terminology Standardization Using SNOMED CT Hierarchical Structure: Ontology-Based Framework Development Study.
+   作者: Park NaYoung, Jung Hyesil, Lee Ah Ra, Kim Seok, Baek Hyunyoung 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43137718/
+   PMID: 43137718
+   摘要: Accurate mapping of diagnosis terms to Systematized Nomenclature of Medicine Clinical Terms (SNOMED CT) is essential for semantic interoperability and the reliable secondary use of clinical data in the Observational Medical Outcomes Partnership Common Data Model (OMOP CDM). However, existing quality assurance approaches focus on structural or vocabulary conformance rather than semantic correctness. This gap highlights the need for an automated, ontology-based framework for semantic quality assur...
+
+3. VMH 2.0: a knowledge base connecting human and microbial metabolism with nutrition, drugs, and disease.
+   作者: Chenna Sandeep, Pasha Umera Wajeed, Alwer Saleh, Blazuk Stacey, Cooney Joanne 等 16 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43134082/
+   PMID: 43134082
+   摘要: The Virtual Metabolic Human (VMH 2.0, https://vmh.life) has been rebuilt as an interconnected knowledge base of human and microbial metabolism, nutrition, drugs, and disease. Since the 2019 release, the human resource has moved from a single generic reconstruction to sex-specific, organ-resolved whole-body models of adults and infants. The microbial resource has grown 300-fold to over 255 000 reconstructions, each with predicted secretion and uptake fluxes, complemented by 14 451 sample-specific...
+
