@@ -1,0 +1,13 @@
+Ontology 文献追踪报告 - 2026-12-05
+==================================================
+
+共发现 1 篇新论文
+
+--- PubMed (1 篇) ------------------------------
+
+1. Transfer learning-based multimodal prediction for efficient screening of afatinib co-amorphous systems.
+   作者: Li Yunxia, Liu Shiyuan, Xu Di, Ding Yuxing, Jiang Yanbin
+   链接: https://pubmed.ncbi.nlm.nih.gov/42858862/
+   PMID: 42858862
+   摘要: Most active pharmaceutical ingredients (APIs) are poorly water-soluble, limiting their pharmaceutical performance. Co-amorphous (CA) systems offer a promising formulation strategy, yet CA prediction remains constrained by limited labeled data and insufficient molecular representation. Here, a multimodal transfer-learning framework was developed by transferring molecular graph representations from a larger co-crystal dataset and integrating graph, DFT and SMILES information for small-sample CA pr...
+
