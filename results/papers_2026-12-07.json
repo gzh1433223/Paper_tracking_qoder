@@ -1,0 +1,152 @@
+[
+  {
+    "title": "Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations",
+    "summary": "The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and automate decision-making in a manner that optimizes for them. Building such systems at scale requires foundation models specifically designed for enterprise data, yet private enterprise tables are generally not accessible as training data for general-purpose foundation models. Moreover, enterprise tables are fragmented across clients, campaigns, and operational units, with heterogeneous and often non-overlapping schemas. We address this challenge through ontology renormalization; rather than forcing heterogeneous schemas into a shared feature vocabulary, we map each row into a fixed set of G persistent, objective-aligned groups. We pretrain a tabular backbone with self-supervised grouped tabular JEPA (GT-JEPA). We study this framework in healthcare engagement, where new programs frequently face severe cold-start and sparse feedback. On proprietary program tables, leave-one-program-out evaluation with a frozen backbone and label-only holdout shows that GT-JEPA improves engagement-propensity ranking relative to the same grouped encoder without SSL. This suggests that the learned representation can transfer across programs, even when their data schemas differ and they come from several clients, and that downstream decision-making can be effectively supported from the shared backbone.",
+    "authors": [
+      "Joongyeub Yeo",
+      "Christopher T. Symons"
+    ],
+    "published": "2026-12-07T16:43:11Z",
+    "url": "http://arxiv.org/abs/2612.11450v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.11450v1"
+  },
+  {
+    "title": "AHEAD: Association Hypergraph Enhanced Adaptive Dual-pathway Reasoning for Temporal Knowledge Graph Extrapolation",
+    "summary": "Temporal knowledge graph extrapolation predicts future events from historical snapshots. Existing methods rely on direct historical evidence under the query pattern, overlooking associative signals from semantically or behaviorally related relations that can also reveal latent tendencies, especially when direct historical context is limited. To exploit such associative evidence, we propose AHEAD, an Association Hypergraph Enhanced Adaptive Dual-pathway model for TKG extrapolation. AHEAD encodes recent entity-level behavioral profiles via a Local-context Encoder and aggregates full history evidence via a Global-context Encoder. An Association Hypergraph enhances the Global-context Encoder with subject-aware supplementary events and hypergraph-guided attention biases to calibrate their contributions. A Distillation-driven Hypergraph Updater further keeps the association structure adaptive by feeding reliable local relation co-occurrence signals back to continuously update the hypergraph. Experiments on three ICEWS benchmarks show that AHEAD consistently outperforms competitive baselines.",
+    "authors": [
+      "Wenlong Liu",
+      "Boyan Liu",
+      "Shiqi Fan",
+      "Wen Hua"
+    ],
+    "published": "2026-12-07T14:57:11Z",
+    "url": "http://arxiv.org/abs/2612.11236v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.11236v1"
+  },
+  {
+    "title": "Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task",
+    "summary": "The aim of this work is to demonstrate that executable ontologies (using the boldsea system as an example) are applicable to a complex temporal task typically addressed with specialized software. boldsea is an event-based engine designed to interpret executable models of business logic written in the declarative language BSL (boldsea Semantic Language). The task was selected from clinical practice for its high complexity and formal verifiability: from a stream of records that arrive late, the system must recognize two diseases and the link between them, revising conclusions it has already made. All the stated requirements are implemented in BSL models without domain-specific operators and without an external solver. The results were verified on the open MIMIC-IV Demo dataset and on synthetic patient histories. The BSL solution is compared with alternative implementations of the same task and with competing classes of technology. The advantages, limitations and computational cost of the approach are stated. The models, scripts and checks were written by LLM agents. This is an engineering study: it assesses the expressiveness of BSL and whether the requirements can be met on real data streams, not the clinical validity of the diagnoses.",
+    "authors": [
+      "Alexander Boldachev"
+    ],
+    "published": "2026-12-07T12:03:25Z",
+    "url": "http://arxiv.org/abs/2612.10909v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.10909v1"
+  },
+  {
+    "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
+    "summary": "Graph-based Retrieval-Augmented Generation (GraphRAG) supports Knowledge Graph Question Answering (KGQA) by retrieving relational evidence with a Graph Neural Network (GNN) for Large Language Model (LLM) reasoning. However, in most GraphRAG frameworks, retrievers and LLM reasoners often make key decisions at separate stages, which can leave evidence selection semantically misaligned with the reasoner's interpretation of the question. To this end, we propose MuR2 (Mutually Guided Retrieval and Reasoning), which uses language semantics to guide GNN retrieval and retrieved relations to guide LLM question decomposition. Specifically, to provide feature-level semantic supervision beyond answer-entity labels, MuR2 aligns projected final states of reachable correct-answer entities with frozen semantic features during training. Further, we combine entity scores with maximum accumulated path relevance in both the intermediate ranking loss and final candidate ranking. In turn, MuR2 constructs reference questions from retrieved path facts and selects them by question relevance and candidate rank, helping the LLM formulate subquestions that correspond to the available graph evidence. Extensive experiments on KGQA benchmarks demonstrate the effectiveness of MuR2, achieving state-of-the-art performance in both H@1 and F1 among the compared GraphRAG methods under identical settings.",
+    "authors": [
+      "Qian Guo",
+      "Yajing Wu",
+      "Yongqiang Tang",
+      "Wensheng Zhang"
+    ],
+    "published": "2026-12-07T07:15:50Z",
+    "url": "http://arxiv.org/abs/2612.10481v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.10481v1"
+  },
+  {
+    "title": "OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data",
+    "summary": "Enterprise data agents increasingly rely on an ontology (a structured semantic layer specifying physical schemas, column mappings, and domain concepts) to reason over heterogeneous enterprise data. Although recent work automates ontology construction with large language models (LLMs), no benchmark evaluates built ontologies against data-verified ground truth or measures their downstream impact. We introduce OntologyBench, a benchmark of 109 enterprise data units from four public sources (Power BI projects, SQLite databases, relational databases, and multi-domain data lakes), each paired with a human-verified, executable gold ontology in the three-layer Apache Ossie format. OntologyBench evaluates a closed loop of three tasks: constructing an ontology from raw data (T1), utilizing it to answer 311 audited analytical questions (T2), and refining it from downstream execution failures (T3). Across 1,308 construction runs, 9,641 downstream attempts, and nine repair configurations spanning four harnesses and four LLMs, we establish four main findings. First, human-verified gold ontologies consistently improve every solver by 8.2 to 13.2 points over raw data at negligible compute overhead. Second, automatically built ontologies reach an objective score of at most 0.59 (0.64 subjectively), yield no significant downstream gain, and cause negative transfer when physical quality or join precision is low, accounting for over one-third of the gap to gold. Third, general-purpose coding agents outperform dedicated builders across all configurations by flexibly writing code to parse raw files, verify data invariants, and self-check outputs. Fourth, in T3, even with unlimited repair time and leakage-free feedback, structural improvements remain localized to seen units: agents recover failed training questions yet fail to generalize significantly on held-out questions.",
+    "authors": [
+      "Yisen Gao",
+      "Boyi Zhang",
+      "Hong Ting Tsang",
+      "Runyu Zhou",
+      "Qiqi Wu",
+      "Lijinfen Wan",
+      "Qidi Kong",
+      "Minho Joh",
+      "Jinyu Wu",
+      "Jiawei Zhou",
+      "Haoyu Huang",
+      "Zhongwei Xie",
+      "Yufei Li",
+      "Qiao Xiao",
+      "Jiaxin Bai",
+      "Yangqiu Song"
+    ],
+    "published": "2026-12-07T02:42:59Z",
+    "url": "http://arxiv.org/abs/2612.10226v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.10226v1"
+  },
+  {
+    "title": "Combined fish oil and fermentable fiber supplementation substantially remodel the circulating lipidome in a randomized trial in older healthy adults.",
+    "summary": "Dietary fiber and long-chain n-3 polyunsaturated fatty acids (PUFA) may influence pathways implicated in colorectal cancer (CRC) risk through complementary effects on host metabolism and gut ecology. However, evidence from controlled human interventions remains limited.",
+    "authors": [
+      "Navarro Sandi L",
+      "Levy Lisa",
+      "Woods Phoebe",
+      "Ivanov Ivan V",
+      "Moosavi Darya",
+      "Djkovic Danijel",
+      "Partida-Aguilar Maria",
+      "Mullens Destiny A",
+      "Fan Yang-Yi",
+      "Kusuma Karthikeya",
+      "Zhang Zihan",
+      "Randolph Timothy W",
+      "Hullar Meredith A",
+      "Raftery Daniel",
+      "Chapkin Robert S",
+      "Lampe Johanna W"
+    ],
+    "published": "2026 Dec 07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148836/",
+    "pmid": "43148836",
+    "source": "PubMed"
+  },
+  {
+    "title": "Beyond the peel: SNP and SilicoDArT markers characterize genetic structure and functional annotation in",
+    "summary": "The",
+    "authors": [
+      "Britto Karolinni Bianchi",
+      "Oliveira Pablo Viana",
+      "de Almeida Francine Alves Nogueira",
+      "Guimarães Marianna Abdalla Prata",
+      "Alves Flávio de Lima",
+      "de Paula Heberth",
+      "Ventura José Aires",
+      "Paneto Greiciane Gaburro"
+    ],
+    "published": "2026 Dec 07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43148142/",
+    "pmid": "43148142",
+    "source": "PubMed"
+  },
+  {
+    "title": "SPARK-Signal Processing With Adaptive Reconstruction via Knowledge-Aware GNNs.",
+    "summary": "The graph signal processing (GSP) theory analyzes structured data from a variety of fields. Still, existing signal reconstruction algorithms suffer from scalability and adaptability issues, especially in large-scale and dynamic graphs. Classic approaches that use static clustering and spectral analysis are not appropriate for handling time-varying topologies as well as incomplete observations. To tackle these challenges, we present a dynamic graph signal reconstruction framework that integrates GNNs with time-aware representation learning. The method developed includes dynamic scoring of node importance and temporal graph embedding, which allows reconstruction of missing signals as the graph evolves. The proposed framework achieves significant improvement in the reconstruction accuracy over the baseline methods with efficient computational cost, as demonstrated by extensive experiments on real-world datasets. The method is a powerful solution for recovering signals in various applications, including sensor networks, social systems, and biological networks, allowing for scalable and adaptive dynamic graph processing.",
+    "authors": [
+      "Hasan Fahim",
+      "Shirin Najnin Sultana",
+      "Saha Sajeeb",
+      "Sharmin Selina",
+      "Ahammed Tanvir"
+    ],
+    "published": "2026 Dec 07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147755/",
+    "pmid": "43147755",
+    "source": "PubMed"
+  },
+  {
+    "title": "Knowledge Graph-Enabled Explainable Agentic Artificial Intelligence for Transparent Big Data Learning Analytics in Higher Education.",
+    "summary": "Large-scale learning analytics (LA) has been made possible by the adoption of big data technologies in higher education, but it also raises serious issues of transparency, interpretability, privacy, fairness, and trust in artificial intelligence (AI)-driven decisions. This article develops a conceptual system-design framework for knowledge graph (KG)-enabled explainable agentic AI in higher education; it does not report a deployed system or completed empirical trial. The framework connects heterogeneous educational data, an Educational Knowledge Graph, a graph-based reinforcement learning (RL) agent, an explanation service, a visual analytics layer, and human oversight in one end-to-end process. It specifies an RL state, action, transition, and multiobjective reward design that includes learning gains, efficiency, fairness, and hard safety constraints. RotatE is treated as a candidate embedding model whose practical value must be assessed against alternative embeddings rather than presumed. The degree of explainability (DoX) is discussed as a measure of the coverage and pertinence of answers to why, how, and what-if questions not as a substitute for factual correctness or explanation faithfulness. The framework further specifies provenance-aware graph construction, privacy and data-integrity controls, escalation and override procedures, and an evaluation protocol covering embedding benchmarks, expert-designed learning paths, ablation tests, safety testing, counterfactual scenarios, and human assessments. These are proposed design and evaluation elements; comparative performance, safety effectiveness, correlation between DoX and human ratings, and stakeholder trust remain empirical questions that must be tested before deployment.",
+    "authors": [
+      "Li Yuanyuan",
+      "Le Duc-Thuy",
+      "Thanh Le Luan",
+      "Wang Rui"
+    ],
+    "published": "2026 Dec 07",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43146702/",
+    "pmid": "43146702",
+    "source": "PubMed"
+  }
+]

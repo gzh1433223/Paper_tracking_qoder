@@ -1,0 +1,63 @@
+Ontology 文献追踪报告 - 2026-12-07
+==================================================
+
+共发现 9 篇新论文
+
+--- arXiv (5 篇) ------------------------------
+
+1. Rethinking Tabular Foundation Models for Decision Making with Enterprise Data: Ontology Renormalization for Transferable Representations
+   作者: Joongyeub Yeo, Christopher T. Symons
+   链接: http://arxiv.org/abs/2612.11450v1
+   PDF: https://arxiv.org/pdf/2612.11450v1
+   摘要: The next frontier for enterprise AI will include the development of flexible, pervasive systems that can take enterprise-level objectives and automate decision-making in a manner that optimizes for them. Building such systems at scale requires foundation models specifically designed for enterprise data, yet private enterprise tables are generally not accessible as training data for general-purpose foundation models. Moreover, enterprise tables are fragmented across clients, campaigns, and operat...
+
+2. AHEAD: Association Hypergraph Enhanced Adaptive Dual-pathway Reasoning for Temporal Knowledge Graph Extrapolation
+   作者: Wenlong Liu, Boyan Liu, Shiqi Fan, Wen Hua
+   链接: http://arxiv.org/abs/2612.11236v1
+   PDF: https://arxiv.org/pdf/2612.11236v1
+   摘要: Temporal knowledge graph extrapolation predicts future events from historical snapshots. Existing methods rely on direct historical evidence under the query pattern, overlooking associative signals from semantically or behaviorally related relations that can also reveal latent tendencies, especially when direct historical context is limited. To exploit such associative evidence, we propose AHEAD, an Association Hypergraph Enhanced Adaptive Dual-pathway model for TKG extrapolation. AHEAD encodes ...
+
+3. Executable Ontology: Assessing Applicability Limits on a Complex Temporal Task
+   作者: Alexander Boldachev
+   链接: http://arxiv.org/abs/2612.10909v1
+   PDF: https://arxiv.org/pdf/2612.10909v1
+   摘要: The aim of this work is to demonstrate that executable ontologies (using the boldsea system as an example) are applicable to a complex temporal task typically addressed with specialized software. boldsea is an event-based engine designed to interpret executable models of business logic written in the declarative language BSL (boldsea Semantic Language). The task was selected from clinical practice for its high complexity and formal verifiability: from a stream of records that arrive late, the sy...
+
+4. MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering
+   作者: Qian Guo, Yajing Wu, Yongqiang Tang, Wensheng Zhang
+   链接: http://arxiv.org/abs/2612.10481v1
+   PDF: https://arxiv.org/pdf/2612.10481v1
+   摘要: Graph-based Retrieval-Augmented Generation (GraphRAG) supports Knowledge Graph Question Answering (KGQA) by retrieving relational evidence with a Graph Neural Network (GNN) for Large Language Model (LLM) reasoning. However, in most GraphRAG frameworks, retrievers and LLM reasoners often make key decisions at separate stages, which can leave evidence selection semantically misaligned with the reasoner's interpretation of the question. To this end, we propose MuR2 (Mutually Guided Retrieval and Re...
+
+5. OntologyBench: Benchmarking How Agents Construct, Utilize, and Refine Ontologies for Enterprise Data
+   作者: Yisen Gao, Boyi Zhang, Hong Ting Tsang, Runyu Zhou, Qiqi Wu 等 16 人
+   链接: http://arxiv.org/abs/2612.10226v1
+   PDF: https://arxiv.org/pdf/2612.10226v1
+   摘要: Enterprise data agents increasingly rely on an ontology (a structured semantic layer specifying physical schemas, column mappings, and domain concepts) to reason over heterogeneous enterprise data. Although recent work automates ontology construction with large language models (LLMs), no benchmark evaluates built ontologies against data-verified ground truth or measures their downstream impact. We introduce OntologyBench, a benchmark of 109 enterprise data units from four public sources (Power B...
+
+--- PubMed (4 篇) ------------------------------
+
+1. Combined fish oil and fermentable fiber supplementation substantially remodel the circulating lipidome in a randomized trial in older healthy adults.
+   作者: Navarro Sandi L, Levy Lisa, Woods Phoebe, Ivanov Ivan V, Moosavi Darya 等 16 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43148836/
+   PMID: 43148836
+   摘要: Dietary fiber and long-chain n-3 polyunsaturated fatty acids (PUFA) may influence pathways implicated in colorectal cancer (CRC) risk through complementary effects on host metabolism and gut ecology. However, evidence from controlled human interventions remains limited....
+
+2. Beyond the peel: SNP and SilicoDArT markers characterize genetic structure and functional annotation in
+   作者: Britto Karolinni Bianchi, Oliveira Pablo Viana, de Almeida Francine Alves Nogueira, Guimarães Marianna Abdalla Prata, Alves Flávio de Lima 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43148142/
+   PMID: 43148142
+   摘要: The...
+
+3. SPARK-Signal Processing With Adaptive Reconstruction via Knowledge-Aware GNNs.
+   作者: Hasan Fahim, Shirin Najnin Sultana, Saha Sajeeb, Sharmin Selina, Ahammed Tanvir
+   链接: https://pubmed.ncbi.nlm.nih.gov/43147755/
+   PMID: 43147755
+   摘要: The graph signal processing (GSP) theory analyzes structured data from a variety of fields. Still, existing signal reconstruction algorithms suffer from scalability and adaptability issues, especially in large-scale and dynamic graphs. Classic approaches that use static clustering and spectral analysis are not appropriate for handling time-varying topologies as well as incomplete observations. To tackle these challenges, we present a dynamic graph signal reconstruction framework that integrates ...
+
+4. Knowledge Graph-Enabled Explainable Agentic Artificial Intelligence for Transparent Big Data Learning Analytics in Higher Education.
+   作者: Li Yuanyuan, Le Duc-Thuy, Thanh Le Luan, Wang Rui
+   链接: https://pubmed.ncbi.nlm.nih.gov/43146702/
+   PMID: 43146702
+   摘要: Large-scale learning analytics (LA) has been made possible by the adoption of big data technologies in higher education, but it also raises serious issues of transparency, interpretability, privacy, fairness, and trust in artificial intelligence (AI)-driven decisions. This article develops a conceptual system-design framework for knowledge graph (KG)-enabled explainable agentic AI in higher education; it does not report a deployed system or completed empirical trial. The framework connects heter...
+
