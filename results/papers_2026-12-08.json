@@ -1,0 +1,247 @@
+[
+  {
+    "title": "A standardized schema for automated meta-analysis of white-matter tracts literature",
+    "summary": "Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extraction framework featuring a harmonized tract vocabulary derived from atlases, pipelines (e.g., TractSeg), and biomedical ontologies (Uberon, SNOMED CT). Evaluated on a manually annotated dataset of PubMed articles on dementia, our framework significantly improved tract extraction F1 scores by up to 18% across four of five LLMs (all q < 0.001). This demonstrates that vocabulary-guided LLM extraction can scale WM research synthesis, advancing large-scale meta-analysis.",
+    "authors": [
+      "Stephen Kiilu",
+      "Kimberly L. Ray",
+      "Austin J. Leigh",
+      "Franco Pestilli"
+    ],
+    "published": "2026-12-08T18:40:24Z",
+    "url": "http://arxiv.org/abs/2612.13658v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.13658v1"
+  },
+  {
+    "title": "LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution",
+    "summary": "Generative writing requires models to infer objectives and constraints that are only partially expressed in a prompt and that vary across contexts while recurring across related tasks. Direct generation leaves these requirements implicit, while existing guidance commonly remains fixed in model parameters or confined to individual prompts. We formulate writing as requirement learning at two coupled levels and introduce LoopWriter, a closed loop framework that represents prompt specific objectives as instance keypoints and recurring requirements as meta keypoints organized in a task ontology. For each prompt, LoopWriter mines and retrieves instance keypoints, reconciles them with prior knowledge, and updates a reusable memory according to verification evidence. Validated regularities are incorporated into the ontology, which in turn supports prompt reinterpretation and missing keypoint construction when current guidance is incomplete. We further train LoopWriter-4B through reinforcement learning with reliability weighted keypoint rewards, enabling the model to reliably realize the selected requirements during generation. Experiments on WritingBench and HelloBench show that LoopWriter-4B achieves the highest overall scores among the evaluated systems. Further analyses show consistent model rankings across evaluators and performance comparable to human curated guidance across responders. These findings support the value of explicit, reusable task representations for generative writing.",
+    "authors": [
+      "Jihao Zhao",
+      "Shuaishuai Zu",
+      "Chunlai Zhou",
+      "Peng Liu",
+      "Biao Qin"
+    ],
+    "published": "2026-12-08T17:09:08Z",
+    "url": "http://arxiv.org/abs/2612.13521v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.13521v1"
+  },
+  {
+    "title": "When Negative Triples Aren't Completely False: A Schema Injection Approach for Link Prediction",
+    "summary": "Due to their semi-automatic construction process, Knowledge Graphs (KGs) inherently suffer from incompleteness. To tackle this issue, several approaches of link prediction have been proposed, the most promising of which are based on knowledge graph embedding models. However, the latter often disregard KG schemas, albeit containing relevant knowledge such as domain and range of relations. Recent approaches inject schema axioms into loss functions during training, but these are loss-specific. In this work, we introduce a new generic approach of schema injection in loss functions based on a share of truth granted to negative triples that are coherent with the schema. Compared with related work on realistic scenarios with incomplete schema (e.g., no domain or range for some relations), our proposal showcases significant improvements on both rank-based and semantic-based metrics.",
+    "authors": [
+      "Nicolas Robert",
+      "Pierre Monnin",
+      "Catherine Faron"
+    ],
+    "published": "2026-12-08T15:30:39Z",
+    "url": "http://arxiv.org/abs/2612.13369v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.13369v1"
+  },
+  {
+    "title": "Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction",
+    "summary": "Joint Information Extraction (IE) serves as a pivotal step in automated Knowledge Graph construction. Current joint IE methods focus on constructing dependency graphs with identified entities and triggers to capture cross-instance or cross-task dependencies, thereby facilitating accurate extraction of information. However, existing graph-based prediction models employ fully connected graphs to model interactions, neglecting positional awareness and global semantics, which leads to the loss of fine-grained information and inaccurate dependency modeling. To address these limitations, we propose a novel Dual-Scale Graph Learning framework that enhances instance representations at both fine-grained and coarse-grained levels. At the fine-grained level, we introduce Neural Ordinary Differential Equations to model continuous positional dynamics, generating position-sensitive node representations that inject directionality and distance-awareness into the graph structure. Concurrently, an adaptive distance decay mechanism is designed to dynamically adjust connection strengths between nodes based on relation types, enabling precise modeling of spatial dependencies at various scales. At the coarse-grained level, we construct a global information prompt library using a Large Language Model (LLM) and employ a density-adaptive fusion strategy to dynamically balance local positional information with global semantic knowledge. Extensive experiments on four benchmark datasets demonstrate that our proposed framework outperforms state-of-the-art baselines, validating the effectiveness of our framework.",
+    "authors": [
+      "Haolong Xiang",
+      "Jiayi Wan",
+      "Xiaolong Xu",
+      "Kun Yi",
+      "Lianyong Qi",
+      "Fanzhen Liu",
+      "Wei Fan"
+    ],
+    "published": "2026-12-08T12:59:42Z",
+    "url": "http://arxiv.org/abs/2612.13115v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.13115v1"
+  },
+  {
+    "title": "Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning",
+    "summary": "For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing approaches often struggle to combine low-level hardware descriptions with high-level multi-agent reasoning and human-understandable explainability. In this paper, we present a consolidated view of previous contributions that together form a neurosymbolic framework integrating hardware grounding, formal Description Logic reasoning, and explanation verbalization into an end-to-end affordance pipeline. First, raw robot hardware descriptions are automatically abstracted through an Large Language Model (LLM)-guided pipeline into a populated knowledge graph to capture embodiment morphology. Second, cascaded ontological rules and matching patterns infer single-agent functional affordances and multi-agent cooperative affordances. Third, to bridge formal logic with human operators, we leverage LLMs to translate raw Web Ontology Language (OWL) justification traces into fluent natural language explanations. By unifying hardware-grounded semantic models, single and multi-agent affordance reasoning, and natural language justification, our framework advances transparent, trustworthy knowledge-driven autonomy for collaborative robotics.",
+    "authors": [
+      "Bastien Dussard",
+      "Guillaume Sarthou"
+    ],
+    "published": "2026-12-08T12:23:27Z",
+    "url": "http://arxiv.org/abs/2612.13060v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.13060v1"
+  },
+  {
+    "title": "CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs",
+    "summary": "Recursive self-improvement (RSI) offers a promising paradigm for advancing video large language models (Video LLMs) through iterative task generation and self-training. However, self-generated supervision and sample-level feedback provide limited insight into the spatio-temporal reasoning structures underlying capability deficits, risking the reinforcement of familiar reasoning patterns rather than the development of underrepresented capabilities. To address this, we propose CAMEL, a capability-aware motif self-evolution framework that unifies task construction and capability diagnosis through shared spatio-temporal graph motifs. CAMEL constructs a hierarchical spatio-temporal knowledge graph and employs typed motifs to guide multi-hop task construction and fine-grained capability assessment. Motif-wise diagnosis directs supervision toward underdeveloped reasoning structures, while zero-frame blind probing filters language-prior shortcuts. Experiments across up to five recursive rounds, three model scales, and five long-video benchmarks show that CAMEL improves overall full-benchmark and shortcut-filtered Video-Oasis averages over the base models and prior self-evolution baselines. Under a matched 32-frame input budget on Qwen3-VL-8B, CAMEL outperforms Video-Zero and VisPlay across all five rounds, reaching peak gains of +0.57pp on the full-benchmark average and +1.30pp on the Video-Oasis average over the base model.",
+    "authors": [
+      "Yuchen Sun",
+      "Siyuan Cheng",
+      "Shi-Zhe Chen",
+      "Yixin Qin",
+      "Yifan Wang",
+      "Jinwen Luo",
+      "Bozhong Tian",
+      "Zheng Wei",
+      "Wei Xi"
+    ],
+    "published": "2026-12-08T11:23:17Z",
+    "url": "http://arxiv.org/abs/2612.12962v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.12962v1"
+  },
+  {
+    "title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+    "summary": "We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first knowledge-graph construction and question auditing. Supervised fine-tuning (SFT) aligns tool-use trajectories, while reinforcement learning improves task resolution and efficiency. Controlled 9B SFT comparisons show that our data yields higher average success than both original and refined open-source alter- natives, while its longer training trajectories do not lead to more evaluation rounds. Our context-management method VeriMax guides inference-time exploration with answer verification. We evaluate 4B, 9B, and 35B-A3B models across search benchmarks. Under AVG@8 evaluation, the 35B-A3B model with VeriMax achieves 86.9% on BrowseComp, 90.7 F1 on DeepSearchQA, and 48.3% on held-out LoHoSearch. Multi-agent search further improves performance across multiple benchmarks. MaxSail also achieves the fewest tool-use rounds and highest tool-call compression ratio among the compared agents. Reinforcement learn- ing reduces both rounds and tool calls relative to SFT",
+    "authors": [
+      "Mone Marina",
+      "Yuepeng Sheng",
+      "Yibo Liu",
+      "Tian Zhao",
+      "Xingye Chen",
+      "Xingran Zhao",
+      "Yongshun Zhang",
+      "Yizhang Chen",
+      "Yuwei Huang",
+      "Anxiang Zeng"
+    ],
+    "published": "2026-12-08T02:57:45Z",
+    "url": "http://arxiv.org/abs/2612.12367v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.12367v1"
+  },
+  {
+    "title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
+    "summary": "An accepted clause can leave several executions available. If one party chooses the execution after learning a future state, that flexibility can have economic value. We study whether language-model agents select such clauses in a controlled negotiation benchmark. Semantic option value (SOV) measures the expected-utility advantage of state-dependent choice over the best fixed interpretation; mathematically, it is the expected value of perfect information for the clause's permitted executions. Our primary experiment crosses three proposer-payoff conditions with interpretation control and information timing in 4,800 self-play sessions across four model routes. The controls preserve statewise proposer payoff distributions and adaptive value while changing cross-state preference alignment, fixed-option values, and dominance structure. The broad-clause agreement three-way interaction is +10.50 percentage points (95% game-cluster bootstrap interval [3.75,17.38]), with substantial model heterogeneity. This interaction does not establish a positive high-versus-zero contrast in the target cell or isolate scalar SOV. Secondary interactions include lower responder utility, but intervals for overall agreement, proposer utility, and welfare include zero. A complementary benchmark supplies proposal-stage evidence; cross-play tests a separate generalization comparison. Interpretation commit-and-reveal binds broad wording to a shared execution before state disclosure, eliminating the adaptive option within the represented ontology.",
+    "authors": [
+      "Akash Bonagiri",
+      "Akanksha Bonagiri",
+      "Navtej Gundelli",
+      "Krishna Chaitanya Balusu",
+      "Setareh Rafatirad",
+      "Houman Homayoun"
+    ],
+    "published": "2026-12-08T02:15:53Z",
+    "url": "http://arxiv.org/abs/2612.12333v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.12333v1"
+  },
+  {
+    "title": "Sepsis Prediction and Prognosis Using Common Machine Learning Feature Engineering Practices Driven by Public Intensive Care Unit Databases: Scoping Review.",
+    "summary": "Machine learning has been widely used in sepsis prediction and prognosis, but existing studies are limited by the significant differences in data sources in feature engineering and other aspects, which limit the comparability of research results and the clinical transferability of models.",
+    "authors": [
+      "Xu Yuxi",
+      "Chen Li",
+      "Liang Beibei",
+      "Li Guanggang",
+      "Cai Yun"
+    ],
+    "published": "2026 Dec 08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43153196/",
+    "pmid": "43153196",
+    "source": "PubMed"
+  },
+  {
+    "title": "Predicting Anticancer Peptides by Weighted Integration of Enhanced Structural Descriptors and ESM3-Based Semantic Representations with Multi-Scale Temporal Convolutional Networks.",
+    "summary": "Cancer remains a major global health concern and poses serious risks to humans. Conventional cancer therapies and laboratory-based approaches have been widely adopted; however, their high cost and associated side effects limit their overall effectiveness. Over the past decade, significant progress has been made in cancer treatment using anticancer peptides (ACPs), which offer a promising alternative for developing safer and more reliable therapies with minimal side effects. In this study, we propose an efficient computational model, pAntiCPs-ESM3, to accurately predict ACP samples. The input peptide sequences were transformed into a 2D structural matrix using RECM-based residual embedding. Subsequently, the generated RECM matrices were further processed using LPQ and DWT to produce new feature descriptors, namely RECM-LPQ and RECM-DWT. In addition, an ESM3-based protein language model was employed to extract contextual and semantic features. The extracted descriptors were integrated using differential evolution-based weighted feature fusion to form a multimodal representation. To further enhance performance, a two-tier feature selection technique was employed to select the optimal informative feature set. Finally, a multi-scale temporal convolution network (MsTCN) was trained using the optimized feature set. Our proposed pAntiCPs-ESM3 model achieved a training accuracy of 94.43% and an AUC of 0.98. To examine generalization performance, the model was tested on two independent datasets, achieving improved testing accuracies of approximately 9% and 5% for Ind-I and Ind-II, respectively. The generalized efficacy and stability of the pAntiCPs-ESM3 predictor highlight its potential as a valuable web server in academic research, diagnosis, and treating cancer diseases. Additionally, we provide a user-friendly web server of pAntiCPs-ESM3, which is available at https://panticpsesm3.pythonanywhere.com/, and code and datasets are available at https://github.com/shahidawkum/pAntiCPs-ESM3.",
+    "authors": [
+      "Raza Ali",
+      "Akbar Shahid",
+      "Zou Quan",
+      "Alghamdi Wajdi",
+      "Ahmad Arshad",
+      "Xu Lei"
+    ],
+    "published": "2026 Dec 08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152547/",
+    "pmid": "43152547",
+    "source": "PubMed"
+  },
+  {
+    "title": "The Drosophila secretome.",
+    "summary": "Secreted proteins are synthesized within the cell and actively transported outside, where they contribute to development, physiology, immunity, and cell-cell communication. In Drosophila melanogaster, many secreted proteins are evolutionarily conserved, making this species a powerful model for studying human development, cancer, neurobiology, and immune regulation. To assemble the Drosophila secretome, we systematically analyzed all fly protein sequences with computational tools, integrating FlyBase, UniProt, and Gene Ontology annotations, and incorporating large-scale proteomics datasets. We identified 5,280 genes encoding putative secreted proteins, assigned confidence ranks and scores based on the type and strength of supporting evidence, and generated an online resource (www.flyrnai.org/apps/fly_secretome/) for exploring these data. Comparison with the human secretome shows that 56% of Drosophila secretome genes are conserved in the human genome, and of these, 81% are annotated as secreted in humans. In addition, comparison with Drosophila single-cell transcriptomic data revealed that secreted proteins are more tissue-specific than other genes. Finally, we demonstrate the utility of this resource by analyzing changes in expression of genes encoding putative secreted proteins during aging based on snRNA-seq datasets from the Aging Fly Cell Atlas.",
+    "authors": [
+      "Hu Yanhui",
+      "Ausrafuggaman Nahid",
+      "Kalina Jenna",
+      "Veal Austin",
+      "Qadiri Mujeeb",
+      "Kim Ah-Ram",
+      "Perrimon Norbert"
+    ],
+    "published": "2026 Dec 08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152515/",
+    "pmid": "43152515",
+    "source": "PubMed"
+  },
+  {
+    "title": "UniProt: the Universal Protein Knowledgebase in 2027.",
+    "summary": "The aim of UniProt (https://www.uniprot.org/) is to provide users with a comprehensive, high-quality, and freely accessible set of protein sequences annotated with functional information. To address the rapid growth of sequence data, UniProt has implemented a scalable reference proteome selection workflow that reduces redundancy while maintaining broad taxonomic and protein diversity coverage. UniProt release 2026_03 (September 2026) contains 150 million protein entries from 184 thousand species. UniProtKB cross-links data from 190 selected external resources, while expert curation has expanded knowledge of human enzymes and transporters, microproteins, biological pathways, and genetic variants. Functional coverage is further extended by rule-based automatic annotation systems and the Protein Natural Language Model, which annotate 91 493 387 and 26 857 UniProtKB/TrEMBL entries, respectively. We also explore the usefulness of AI on a curation project focused on Alzheimer's disease variants. Large-scale integrations of genetic variation, proteomics, and immune epitopes further enrich annotations across human and other species. Finally, collaboration with the Common Fund Data Ecosystem has enabled protein-centric knowledge graph integration with other omics datasets, supporting cross-dataset analysis, hypothesis generation, and biological discovery.",
+    "authors": [],
+    "published": "2026 Dec 08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43150870/",
+    "pmid": "43150870",
+    "source": "PubMed"
+  },
+  {
+    "title": "Enabling Machine-Based Relationship Discovery between Exposures, Biomarkers, and Clinical Outcomes.",
+    "summary": "Causal assessments in environmental health as exemplified by the U.S. EPA's Integrated Science Assessments (ISAs) require reconciling toxicological and epidemiological evidence expressed in incompatible vocabularies and in quantitative terms. Ontologies, knowledge graphs, collaborative wikis, and large language models each address part of this problem, but there is a need for support for machine-based reasoning over exposure-biomarker-outcome relationships together with uncertainty. Working from the chapter of the PM2.5 ISA covering respiratory associations, a group spanning toxicology, exposure science, epidemiology, and biomedical informatics mapped each element of an exposure-to-outcome conceptual model onto existing semantic resources. There is sufficient coverage across exposures, molecular initiating events, phenotypes, and diseases and their relevant biomarkers; however, what is missing is the capacity to attach effect estimates, uncertainty intervals, study design, at-risk population, and provenance to the relationships among them. A path forward is an ontology-grounded probabilistic knowledge graph, populated by supervised machine-assisted extraction and curated by the domain community. We propose testable pilots, each with explicit validation against the PM2.5 ISA and each executable within a single assessment cycle.",
+    "authors": [
+      "Patel Chirag J",
+      "Ames Bren",
+      "Bell Shannon",
+      "Diaz Mireya",
+      "Donnay Albert",
+      "Edwards Stephen W",
+      "Faustman Elaine M",
+      "Fecho Karamarie",
+      "Habre Rima",
+      "Hartung Thomas",
+      "Jarabek Annie M",
+      "Masci Anna Maria",
+      "Narayan Hina",
+      "Reif David M",
+      "Romano Joseph D",
+      "Rooney Andrew",
+      "Schmitt Charles P",
+      "Shatz Maria",
+      "Wang Rong-Lin"
+    ],
+    "published": "2026 Dec 08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43125062/",
+    "pmid": "43125062",
+    "source": "PubMed"
+  },
+  {
+    "title": "Objective Evaluation of Untargeted Metabolomic Methods Based on Data-Dependent Acquisition and Public Spectral Databases.",
+    "summary": "Untargeted metabolomics based on Ultra High-Performance Liquid Chromatography coupled to High-Resolution Mass Spectrometry (UHPLC-HRMS) is a powerful tool widely used in various research domains, including large-scale clinical studies. However, current approaches for comparing untargeted metabolomic methods typically rely on a limited set of representative analytes due to their high cost and limited availability, potentially introducing bias given the vast chemical diversity of the detectable metabolome. This study proposes a data-driven strategy to systematically compare and rank untargeted UHPLC-HRMS methodologies by leveraging metabolite annotations from the public reference spectral libraries deposited in the Global Natural Products Social molecular network (GNPS) as a proxy for chemical coverage. We assessed 23 methodologies: 15 reverse-phase and 8 HILIC-phase from six metabolomic platforms using commercial human serum samples. Across all methods, a combined total of 2448 unique metabolites were annotated at MSI level 2, covering 57 chemical classes and 13 superclasses, as defined by the ClassyFire ontology. Methods were ranked using a weighted composite system incorporating reproducibility (RSD <30%), linearity (Pearson r > 0.9), and chemical diversity coverage quantified by the Shannon diversity index. The reliability of GNPS-based annotations was validated against 129 metabolites for which authentic standards were available in our in-house library, all of which were correctly confirmed, supporting the reliability of the MSI level 2 annotations. Applied to clinical serum samples from the PrevenDIAB study, the best-performing method combination (P1-H and P6-C18) detected 883 metabolites meeting both quality criteria, of which 98% were shared with the commercial serum results. Our findings demonstrate that this framework provides a practical, scalable, and cost-effective complementary approach to standard-based validation for the comparative evaluation of untargeted metabolomics methods.",
+    "authors": [
+      "Pacheco-Tapia Romina",
+      "Castro-Dionicio Inés",
+      "Chevalier Mickaël",
+      "Berthier Coralie",
+      "Lecerf Jean-Michel",
+      "Bonnefond Amélie",
+      "Froguel Philippe",
+      "Puig-Castellví Francesc",
+      "Dumas Marc-Emmanuel"
+    ],
+    "published": "2026 Dec 08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124313/",
+    "pmid": "43124313",
+    "source": "PubMed"
+  },
+  {
+    "title": "AptViralDB: A repository of experimentally validated antiviral aptamers.",
+    "summary": "In an era of increasing drug resistance, exploring alternative molecules is crucial for the efficient management and treatment of viral diseases. Nucleic acid aptamers have emerged as highly promising candidates due to their exceptional target specificity, low immunogenicity, and versatile mechanisms for viral blocking. This manuscript describes a manually curated database providing comprehensive information on experimentally validated antiviral aptamers. It contains 1,768 entries of antiviral aptamers, with detailed annotations for 40 viral species and 104 molecular targets, compiled from the literature and existing databases. We also provide predicted secondary structures and their corresponding minimum free energy (MFE) values. Additionally, a knowledge graph created using ArcadeDB/OpenCypher enables users to seamlessly explore connections among aptamers, viruses, molecular targets, and biological activities. Finally, the platform offers advanced search and browsing tools, BLAST-based sequence similarity searches, GC-content analysis, downloadable datasets, and REST API access to support computational applications.",
+    "authors": [
+      "Bajiya Nisha",
+      "Singh Shivansh",
+      "Gahlot Pushpendra Singh",
+      "Raghava Gajendra P S"
+    ],
+    "published": "2026 Dec 08",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42889724/",
+    "pmid": "42889724",
+    "source": "PubMed"
+  }
+]

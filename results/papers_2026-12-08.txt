@@ -1,0 +1,99 @@
+Ontology 文献追踪报告 - 2026-12-08
+==================================================
+
+共发现 15 篇新论文
+
+--- arXiv (8 篇) ------------------------------
+
+1. A standardized schema for automated meta-analysis of white-matter tracts literature
+   作者: Stephen Kiilu, Kimberly L. Ray, Austin J. Leigh, Franco Pestilli
+   链接: http://arxiv.org/abs/2612.13658v1
+   PDF: https://arxiv.org/pdf/2612.13658v1
+   摘要: Coordinated communication between cortical regions relies on white matter (WM) structural connectivity, which makes up half of human brain volume and is vital for understanding development, aging, and disease. Advances in diffusion MRI (dMRI) and tractography allow in vivo mapping of major WM tracts across individuals. However, rapid literature growth and a lack of standardized reporting hinder automated information extraction. To address this, we developed a schema-based, LLM-driven WM extracti...
+
+2. LoopWriter: Closed-Loop Requirement Learning for Generative Writing via Keypoint Mining and Ontology Evolution
+   作者: Jihao Zhao, Shuaishuai Zu, Chunlai Zhou, Peng Liu, Biao Qin
+   链接: http://arxiv.org/abs/2612.13521v1
+   PDF: https://arxiv.org/pdf/2612.13521v1
+   摘要: Generative writing requires models to infer objectives and constraints that are only partially expressed in a prompt and that vary across contexts while recurring across related tasks. Direct generation leaves these requirements implicit, while existing guidance commonly remains fixed in model parameters or confined to individual prompts. We formulate writing as requirement learning at two coupled levels and introduce LoopWriter, a closed loop framework that represents prompt specific objectives...
+
+3. When Negative Triples Aren't Completely False: A Schema Injection Approach for Link Prediction
+   作者: Nicolas Robert, Pierre Monnin, Catherine Faron
+   链接: http://arxiv.org/abs/2612.13369v1
+   PDF: https://arxiv.org/pdf/2612.13369v1
+   摘要: Due to their semi-automatic construction process, Knowledge Graphs (KGs) inherently suffer from incompleteness. To tackle this issue, several approaches of link prediction have been proposed, the most promising of which are based on knowledge graph embedding models. However, the latter often disregard KG schemas, albeit containing relevant knowledge such as domain and range of relations. Recent approaches inject schema axioms into loss functions during training, but these are loss-specific. In t...
+
+4. Bridging Local and Global Knowledge Gap: An LLM Augmented Dual-Scale Graph Learning Framework for Joint Information Extraction
+   作者: Haolong Xiang, Jiayi Wan, Xiaolong Xu, Kun Yi, Lianyong Qi 等 7 人
+   链接: http://arxiv.org/abs/2612.13115v1
+   PDF: https://arxiv.org/pdf/2612.13115v1
+   摘要: Joint Information Extraction (IE) serves as a pivotal step in automated Knowledge Graph construction. Current joint IE methods focus on constructing dependency graphs with identified entities and triggers to capture cross-instance or cross-task dependencies, thereby facilitating accurate extraction of information. However, existing graph-based prediction models employ fully connected graphs to model interactions, neglecting positional awareness and global semantics, which leads to the loss of fi...
+
+5. Grounded, Automated, and Explainable: A Neurosymbolic Framework for Robot Affordance Reasoning
+   作者: Bastien Dussard, Guillaume Sarthou
+   链接: http://arxiv.org/abs/2612.13060v1
+   PDF: https://arxiv.org/pdf/2612.13060v1
+   摘要: For autonomous robots to operate effectively in dynamic and social environments, they must possess an understanding of their physical capabilities and the objects they can interact with, to determine which action possibilities they afford (affordances). While ontologies provide an interpretable foundation for knowledge representation in robotics, existing approaches often struggle to combine low-level hardware descriptions with high-level multi-agent reasoning and human-understandable explainabi...
+
+6. CAMEL: Capability-Aware Motif Self-Evolution for Video LLMs
+   作者: Yuchen Sun, Siyuan Cheng, Shi-Zhe Chen, Yixin Qin, Yifan Wang 等 9 人
+   链接: http://arxiv.org/abs/2612.12962v1
+   PDF: https://arxiv.org/pdf/2612.12962v1
+   摘要: Recursive self-improvement (RSI) offers a promising paradigm for advancing video large language models (Video LLMs) through iterative task generation and self-training. However, self-generated supervision and sample-level feedback provide limited insight into the spatio-temporal reasoning structures underlying capability deficits, risking the reinforcement of familiar reasoning patterns rather than the development of underrepresented capabilities. To address this, we propose CAMEL, a capability-...
+
+7. MaxSail: Navigating the Sea of Web Information with Agentic Search
+   作者: Mone Marina, Yuepeng Sheng, Yibo Liu, Tian Zhao, Xingye Chen 等 10 人
+   链接: http://arxiv.org/abs/2612.12367v1
+   PDF: https://arxiv.org/pdf/2612.12367v1
+   摘要: We present MaxSail, an agentic search system for sustained, evidence-grounded open-web research. MaxSail combines capability-oriented mid-training with post-training on challenging, verifiable tasks built through answer-first knowledge-graph construction and question auditing. Supervised fine-tuning (SFT) aligns tool-use trajectories, while reinforcement learning improves task resolution and efficiency. Controlled 9B SFT comparisons show that our data yields higher average success than both orig...
+
+8. When "Agreed" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation
+   作者: Akash Bonagiri, Akanksha Bonagiri, Navtej Gundelli, Krishna Chaitanya Balusu, Setareh Rafatirad 等 6 人
+   链接: http://arxiv.org/abs/2612.12333v1
+   PDF: https://arxiv.org/pdf/2612.12333v1
+   摘要: An accepted clause can leave several executions available. If one party chooses the execution after learning a future state, that flexibility can have economic value. We study whether language-model agents select such clauses in a controlled negotiation benchmark. Semantic option value (SOV) measures the expected-utility advantage of state-dependent choice over the best fixed interpretation; mathematically, it is the expected value of perfect information for the clause's permitted executions. Ou...
+
+--- PubMed (7 篇) ------------------------------
+
+1. Sepsis Prediction and Prognosis Using Common Machine Learning Feature Engineering Practices Driven by Public Intensive Care Unit Databases: Scoping Review.
+   作者: Xu Yuxi, Chen Li, Liang Beibei, Li Guanggang, Cai Yun
+   链接: https://pubmed.ncbi.nlm.nih.gov/43153196/
+   PMID: 43153196
+   摘要: Machine learning has been widely used in sepsis prediction and prognosis, but existing studies are limited by the significant differences in data sources in feature engineering and other aspects, which limit the comparability of research results and the clinical transferability of models....
+
+2. Predicting Anticancer Peptides by Weighted Integration of Enhanced Structural Descriptors and ESM3-Based Semantic Representations with Multi-Scale Temporal Convolutional Networks.
+   作者: Raza Ali, Akbar Shahid, Zou Quan, Alghamdi Wajdi, Ahmad Arshad 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43152547/
+   PMID: 43152547
+   摘要: Cancer remains a major global health concern and poses serious risks to humans. Conventional cancer therapies and laboratory-based approaches have been widely adopted; however, their high cost and associated side effects limit their overall effectiveness. Over the past decade, significant progress has been made in cancer treatment using anticancer peptides (ACPs), which offer a promising alternative for developing safer and more reliable therapies with minimal side effects. In this study, we pro...
+
+3. The Drosophila secretome.
+   作者: Hu Yanhui, Ausrafuggaman Nahid, Kalina Jenna, Veal Austin, Qadiri Mujeeb 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43152515/
+   PMID: 43152515
+   摘要: Secreted proteins are synthesized within the cell and actively transported outside, where they contribute to development, physiology, immunity, and cell-cell communication. In Drosophila melanogaster, many secreted proteins are evolutionarily conserved, making this species a powerful model for studying human development, cancer, neurobiology, and immune regulation. To assemble the Drosophila secretome, we systematically analyzed all fly protein sequences with computational tools, integrating Fly...
+
+4. UniProt: the Universal Protein Knowledgebase in 2027.
+   作者: 
+   链接: https://pubmed.ncbi.nlm.nih.gov/43150870/
+   PMID: 43150870
+   摘要: The aim of UniProt (https://www.uniprot.org/) is to provide users with a comprehensive, high-quality, and freely accessible set of protein sequences annotated with functional information. To address the rapid growth of sequence data, UniProt has implemented a scalable reference proteome selection workflow that reduces redundancy while maintaining broad taxonomic and protein diversity coverage. UniProt release 2026_03 (September 2026) contains 150 million protein entries from 184 thousand species...
+
+5. Enabling Machine-Based Relationship Discovery between Exposures, Biomarkers, and Clinical Outcomes.
+   作者: Patel Chirag J, Ames Bren, Bell Shannon, Diaz Mireya, Donnay Albert 等 19 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43125062/
+   PMID: 43125062
+   摘要: Causal assessments in environmental health as exemplified by the U.S. EPA's Integrated Science Assessments (ISAs) require reconciling toxicological and epidemiological evidence expressed in incompatible vocabularies and in quantitative terms. Ontologies, knowledge graphs, collaborative wikis, and large language models each address part of this problem, but there is a need for support for machine-based reasoning over exposure-biomarker-outcome relationships together with uncertainty. Working from...
+
+6. Objective Evaluation of Untargeted Metabolomic Methods Based on Data-Dependent Acquisition and Public Spectral Databases.
+   作者: Pacheco-Tapia Romina, Castro-Dionicio Inés, Chevalier Mickaël, Berthier Coralie, Lecerf Jean-Michel 等 9 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43124313/
+   PMID: 43124313
+   摘要: Untargeted metabolomics based on Ultra High-Performance Liquid Chromatography coupled to High-Resolution Mass Spectrometry (UHPLC-HRMS) is a powerful tool widely used in various research domains, including large-scale clinical studies. However, current approaches for comparing untargeted metabolomic methods typically rely on a limited set of representative analytes due to their high cost and limited availability, potentially introducing bias given the vast chemical diversity of the detectable me...
+
+7. AptViralDB: A repository of experimentally validated antiviral aptamers.
+   作者: Bajiya Nisha, Singh Shivansh, Gahlot Pushpendra Singh, Raghava Gajendra P S
+   链接: https://pubmed.ncbi.nlm.nih.gov/42889724/
+   PMID: 42889724
+   摘要: In an era of increasing drug resistance, exploring alternative molecules is crucial for the efficient management and treatment of viral diseases. Nucleic acid aptamers have emerged as highly promising candidates due to their exceptional target specificity, low immunogenicity, and versatile mechanisms for viral blocking. This manuscript describes a manually curated database providing comprehensive information on experimentally validated antiviral aptamers. It contains 1,768 entries of antiviral a...
+
