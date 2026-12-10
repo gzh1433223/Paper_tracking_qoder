@@ -1,0 +1,157 @@
+[
+  {
+    "title": "Shared roots, national divides: Mapping the commercial data supply network for large language models",
+    "summary": "The structure of data supply chains for large language model (LLM) developers has not been analysed, limiting our understanding of critical dependencies in LLM supply chains. We reconstructed the commercial supply network from multiple public sources to assess risks from shared dependence and trace cross-border sourcing patterns. In our framework, research agents actively traced supply ties from both developers and suppliers, guided by an initial ontology of entities and relationships derived from a systematic scoping review of 341 works. We then applied ontology-based extraction, hierarchical attribution, entity resolution and independent source verification to the retrieved evidence, identifying 1,950 typed supply relationships among 1,386 nodes. These transactions yielded the first network-wide map of the main flows of data, annotation labour and models. Network analysis showed that leading developers, including OpenAI, Google and Anthropic, shared direct data and labour suppliers more extensively than expected given the number of trading partners on each side. Faulty inputs at a shared supplier could thus affect several LLMs, and contamination could spread downstream via model reuse. Community detection without geographic labels revealed clusters along national lines, the two largest centred on US and Chinese firms. Domestic labour and in-house or equity-linked sourcing were more common in mainland China, while US developers relied more on independent suppliers and overseas labour. Among the main communities, direct ties between US and Chinese firms were sparse. US firms mainly provided model access to Chinese buyers, while Chinese firms mainly supplied data or annotation to US buyers. The network not only offers a system-wide view of commercial data supply, its shared risks and geopolitical structure but also gives regulators a tool to set priorities and choose oversight methods.",
+    "authors": [
+      "Haolang Zhao",
+      "Yunbo Long",
+      "Alexandra Brintrup"
+    ],
+    "published": "2026-12-09T16:58:57Z",
+    "url": "http://arxiv.org/abs/2612.15301v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.15301v1"
+  },
+  {
+    "title": "ROPE: Relational Orchestration of Parallel Evidence for Multi-Hop RAG",
+    "summary": "Knowledge-graph-augmented RAG (KG-RAG) connects information across documents through entity--relation graphs, providing a natural mechanism for recovering evidence chains in multi-hop QA. However, existing KG-RAG methods tend to use relations at individual stages rather than throughout the retrieval process. During ranking, relation signals are often reduced to node or document scores and no longer guide evidence assembly across hops. Without such guidance, evidence can be highly relevant or graph-connected but still fail to follow the question's relation structure, producing an incomplete or incorrect chain. To address this, we present Relation-Driven Throughout, a design principle that makes relations the organizing structure of multi-hop retrieval, and implement it as ROPE. ROPE preserves and anchors corpus relations in a sentence-level implicit graph. It compiles the question into dependency-aware relation queries, retrieves candidate sentences for them in parallel, and uses controlled assembly to form compact evidence groups. Across HotpotQA, 2WikiMultihopQA, and MuSiQue, ROPE achieves 4.7% higher average accuracy than the strongest baseline under a common encoder and answer model. It also improves evidence density and complete-chain coverage under a fixed budget while maintaining low online latency and token consumption. Ablations confirm the contribution of relation-driven design at each evaluated stage.",
+    "authors": [
+      "Hangqi Ren",
+      "Zhaobo Zhang",
+      "Guowei Li",
+      "Yulong Han",
+      "Yunlong Hou",
+      "Hao Ya",
+      "Donggang Cao"
+    ],
+    "published": "2026-12-09T14:12:34Z",
+    "url": "http://arxiv.org/abs/2612.15038v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.15038v1"
+  },
+  {
+    "title": "GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding",
+    "summary": "Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large Language Models (LLMs). However, existing RAG frameworks predominantly focus on unimodal (text-only) retrieval, failing to fully exploit the implicit and relational features of multimodal data. To address this limitation, we propose GM-RAG, a novel Cross-Modal Retrieval-Augmented Generation Framework with Knowledge Graph Enhancement and Unified Multimodal Embedding. Within this framework, a novel Unified Multimodal Embedding module is introduced, which leverages state-of-the-art open-source multimodal embedding models to seamlessly map diverse modalities - including text, images, and videos - into a shared, high-dimensional semantic space. This unified representation effectively bridges the cross-modal semantic gap, enabling direct and precise similarity calculations between heterogeneous data types. Furthermore, we incorporate a graph enhancement mechanism to enrich the retrieved contexts with structured relational information, thereby significantly improving the model's reasoning capabilities. Extensive experiments demonstrate that our framework achieves superior performance compared to existing methods. The studies confirm the effectiveness of both the unified embedding strategy and the graph-enhanced retrieval. This work provides a robust and efficient MultiModal-RAG solution for next-generation multimodal AI systems.",
+    "authors": [
+      "Jie Wang",
+      "Honghua Huang",
+      "Xi Ge",
+      "Jianhui Su",
+      "Wen Liu",
+      "Shiguo Lian"
+    ],
+    "published": "2026-12-09T05:42:25Z",
+    "url": "http://arxiv.org/abs/2612.14382v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.14382v1"
+  },
+  {
+    "title": "Weaving Indigenous sciences and social-ecological governance through adaptive interscientific networks.",
+    "summary": "Accelerating climate and biodiversity crises require governance engaging diverse scientific traditions to strengthen global adaptive capacity. Indigenous territories support much of Earth's biodiversity, forest carbon, and ecosystem functions, yet Indigenous knowledges are often treated as supplementary data for academic theories. We propose a framework repositioning Indigenous knowledges as autonomous scientific systems with distinct ontologies, epistemologies, methods, technologies, governance structures, and validation and dissemination processes. Through complexity and pluriversality, we conceptualize the contact zone between Indigenous sciences and Western natural sciences as the adaptive backbone of interscientific networks, a relational space where knowledge systems can negotiate, exchange, and coadapt. A conceptual network model with six interconnected dimensions shows how Indigenous and academic sciences can interact while remaining autonomous. Adaptive rewiring across the contact zone recombines elements from both traditions into new methodological and epistemological constructs and generates emergent interscientific dynamics rather than absorbing Indigenous knowledge into Western frameworks. Experiences from Brazilian Indigenous territories illustrate how such rewiring already produces social-ecological solutions that require both systems, and the challenges it faces at the governance interface. We call for social-ecological governance to evolve into networks that connect Indigenous and Western worlds, and we identify central connections among these worlds that can strengthen its diversity, resilience, legitimacy, polycentricity, and responsiveness under accelerating global change.",
+    "authors": [
+      "Raimundo Rafael L G",
+      "Levis Carolina",
+      "Barreto Silvio S",
+      "Flores Borum-Kren Bárbara N",
+      "Felix Victor J L",
+      "Rezende Justino Sarmento",
+      "Baniwa Francy",
+      "Silva Elizângela C A",
+      "Pachamama Churiah Puri Aline Rochedo",
+      "Caldas Cristina",
+      "Cassino Mariana F",
+      "Costa Alyne",
+      "Junqueira André B",
+      "Potiguara Alex",
+      "Potiguara Ezequiel M",
+      "Sateré Clarinda",
+      "Tiago Terena Elison F",
+      "Barreto Yúpuri João Rivelino R",
+      "Dias Guilherme A",
+      "Berti-Equille Laure",
+      "Barreto João Paulo Lima"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159257/",
+    "pmid": "43159257",
+    "source": "PubMed"
+  },
+  {
+    "title": "EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery.",
+    "summary": "As biomedical datasets and knowledge graphs continue to grow in size, complexity, and heterogeneity, navigating and extracting actionable insights from them presents a major bottleneck for researchers. There is a clear need for autonomous analytical solutions that can utilize recent advancements in agentic AI such as agent harnessing and loop engineering without introducing hallucination or workflow fragmentation. Researchers, regardless of technical expertise, need tools that streamline complex data analysis and deliver meaningful, actionable insights grounded in both data and established biomedical knowledge. EcoXAI addresses this by introducing a modular, customizable, containerized multi-agent system that structures analysis into explicit pipeline execution stages, lowering the computational barrier for clinical and translational researchers.",
+    "authors": [
+      "Matsumoto Nicholas",
+      "Choi Hyunjun",
+      "Freda Philip J",
+      "Orlenko Alena",
+      "Venkatesan Mythreye",
+      "Hernandez Miguel E",
+      "Wang Zhiping Paul",
+      "Moore Jason H"
+    ],
+    "published": "2026 Dec 09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158317/",
+    "pmid": "43158317",
+    "source": "PubMed"
+  },
+  {
+    "title": "Proteoform Barcode: An Intuitive Visualization Framework for Top-Down Proteomics.",
+    "summary": "Top-down proteomics (TDP) advances biomedical research by providing a bird's eye view of proteoforms in cells, tissues, and biofluids. Thousands of proteoforms can be characterized using well-established TDP technologies, and potential proteoform biomarkers of diseases have been discovered. However, there is a lack of an easy and biologically informative approach to present quantitative global TDP data. Here, we present \"proteoform barcode\" as a straightforward visualization approach that simultaneously displays proteoform abundance and their associated Gene Ontology (GO) biological processes, converting a list of proteoforms into a biologically informative image. The proteoform barcode allows (1) a global view of proteoforms (i.e., relative abundance and functional information) in complex biological systems (i.e., bacteria, yeast, human cells, and human plasma) and (2) intuitive visualization of proteoform patterns across diverse biological conditions, particularly in early-stage disease (i.e., healthy controls versus early-stage cancer). A random forest model based on numerical proteoform intensities accurately distinguished healthy controls from patients with early-stage breast cancer, and the selected proteoforms were subsequently used to generate optimized proteoform barcodes. Hierarchical clustering of these proteoform barcode images separated the control and G1 samples into two distinct clusters. The data demonstrates the high potential of the proteoform barcode-based approach for early diagnosis of diseases in an easy and biologically informative manner.",
+    "authors": [
+      "Yue Yifan",
+      "Gao Guangyao",
+      "Fang Fei",
+      "Zhu Guijie",
+      "Sadeghi Seyed Amirhossein",
+      "Nimavard Reyhane Tabatabaeian",
+      "Sun Liangliang"
+    ],
+    "published": "2026 Dec 09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158004/",
+    "pmid": "43158004",
+    "source": "PubMed"
+  },
+  {
+    "title": "Spectrum of six recurrent beta-thalassemia variants in India: a systematic review and meta-analysis.",
+    "summary": "β-thalassemia is an autosomal-inherited haemoglobinopathy caused by a mutation of the HBB gene. It remains India's primary health concern, characterized by significant regional, ethnic, and genetic diversity shaping its variant profile. Despite numerous region-specific molecular studies, variant-specific prevalence data remains fragmented. This systematic review and meta-analysis aim to determine the pooled proportion of the six common variants among β-thalassemia cases across India.",
+    "authors": [
+      "Kasar Rinmi",
+      "Tanwar Ashutosh",
+      "Kumar Somesh",
+      "Polipalli Sunil Kumar",
+      "Kapoor Seema",
+      "Jetly Sunita"
+    ],
+    "published": "2026 Dec 09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43155362/",
+    "pmid": "43155362",
+    "source": "PubMed"
+  },
+  {
+    "title": "Hospital-Based Pediatric Care in US Rural Counties.",
+    "summary": "More than 12 million children live in rural US counties, yet characteristics distinguishing counties with and without hospital-based pediatric services are poorly understood. We aimed to describe rural county characteristics associated with hospital-based pediatric service availability.",
+    "authors": [
+      "Kragel Emily",
+      "House Samantha",
+      "Leyenaar Joanna K",
+      "Daniel Mark Ralston",
+      "McDaniel Corrie E"
+    ],
+    "published": "2026 Dec 09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43154304/",
+    "pmid": "43154304",
+    "source": "PubMed"
+  },
+  {
+    "title": "AI-guided discovery of mechanistic degeneracy in TiO",
+    "summary": "The rational design of TiO",
+    "authors": [
+      "Castillo Salvador",
+      "Valencia Diego"
+    ],
+    "published": "2026 Dec 09",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43075978/",
+    "pmid": "43075978",
+    "source": "PubMed"
+  }
+]

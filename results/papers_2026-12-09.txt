@@ -1,0 +1,63 @@
+Ontology 文献追踪报告 - 2026-12-09
+==================================================
+
+共发现 9 篇新论文
+
+--- arXiv (3 篇) ------------------------------
+
+1. Shared roots, national divides: Mapping the commercial data supply network for large language models
+   作者: Haolang Zhao, Yunbo Long, Alexandra Brintrup
+   链接: http://arxiv.org/abs/2612.15301v1
+   PDF: https://arxiv.org/pdf/2612.15301v1
+   摘要: The structure of data supply chains for large language model (LLM) developers has not been analysed, limiting our understanding of critical dependencies in LLM supply chains. We reconstructed the commercial supply network from multiple public sources to assess risks from shared dependence and trace cross-border sourcing patterns. In our framework, research agents actively traced supply ties from both developers and suppliers, guided by an initial ontology of entities and relationships derived fr...
+
+2. ROPE: Relational Orchestration of Parallel Evidence for Multi-Hop RAG
+   作者: Hangqi Ren, Zhaobo Zhang, Guowei Li, Yulong Han, Yunlong Hou 等 7 人
+   链接: http://arxiv.org/abs/2612.15038v1
+   PDF: https://arxiv.org/pdf/2612.15038v1
+   摘要: Knowledge-graph-augmented RAG (KG-RAG) connects information across documents through entity--relation graphs, providing a natural mechanism for recovering evidence chains in multi-hop QA. However, existing KG-RAG methods tend to use relations at individual stages rather than throughout the retrieval process. During ranking, relation signals are often reduced to node or document scores and no longer guide evidence assembly across hops. Without such guidance, evidence can be highly relevant or gra...
+
+3. GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding
+   作者: Jie Wang, Honghua Huang, Xi Ge, Jianhui Su, Wen Liu 等 6 人
+   链接: http://arxiv.org/abs/2612.14382v1
+   PDF: https://arxiv.org/pdf/2612.14382v1
+   摘要: Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large Language Models (LLMs). However, existing RAG frameworks predominantly focus on unimodal (text-only) retrieval, failing to fully exploit the implicit and relational features of multimodal data. To address this limitation, we propose GM-RAG, a novel Cross-Modal Retrieval-Augmented Generation Framework with Knowledge Graph Enhancement and Unified Multimodal Embed...
+
+--- PubMed (6 篇) ------------------------------
+
+1. Weaving Indigenous sciences and social-ecological governance through adaptive interscientific networks.
+   作者: Raimundo Rafael L G, Levis Carolina, Barreto Silvio S, Flores Borum-Kren Bárbara N, Felix Victor J L 等 21 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43159257/
+   PMID: 43159257
+   摘要: Accelerating climate and biodiversity crises require governance engaging diverse scientific traditions to strengthen global adaptive capacity. Indigenous territories support much of Earth's biodiversity, forest carbon, and ecosystem functions, yet Indigenous knowledges are often treated as supplementary data for academic theories. We propose a framework repositioning Indigenous knowledges as autonomous scientific systems with distinct ontologies, epistemologies, methods, technologies, governance...
+
+2. EcoXAI: Autonomous Agentic Ecosystem for Explainable Artificial Intelligence and Biomedical Discovery.
+   作者: Matsumoto Nicholas, Choi Hyunjun, Freda Philip J, Orlenko Alena, Venkatesan Mythreye 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43158317/
+   PMID: 43158317
+   摘要: As biomedical datasets and knowledge graphs continue to grow in size, complexity, and heterogeneity, navigating and extracting actionable insights from them presents a major bottleneck for researchers. There is a clear need for autonomous analytical solutions that can utilize recent advancements in agentic AI such as agent harnessing and loop engineering without introducing hallucination or workflow fragmentation. Researchers, regardless of technical expertise, need tools that streamline complex...
+
+3. Proteoform Barcode: An Intuitive Visualization Framework for Top-Down Proteomics.
+   作者: Yue Yifan, Gao Guangyao, Fang Fei, Zhu Guijie, Sadeghi Seyed Amirhossein 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43158004/
+   PMID: 43158004
+   摘要: Top-down proteomics (TDP) advances biomedical research by providing a bird's eye view of proteoforms in cells, tissues, and biofluids. Thousands of proteoforms can be characterized using well-established TDP technologies, and potential proteoform biomarkers of diseases have been discovered. However, there is a lack of an easy and biologically informative approach to present quantitative global TDP data. Here, we present "proteoform barcode" as a straightforward visualization approach that simult...
+
+4. Spectrum of six recurrent beta-thalassemia variants in India: a systematic review and meta-analysis.
+   作者: Kasar Rinmi, Tanwar Ashutosh, Kumar Somesh, Polipalli Sunil Kumar, Kapoor Seema 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43155362/
+   PMID: 43155362
+   摘要: β-thalassemia is an autosomal-inherited haemoglobinopathy caused by a mutation of the HBB gene. It remains India's primary health concern, characterized by significant regional, ethnic, and genetic diversity shaping its variant profile. Despite numerous region-specific molecular studies, variant-specific prevalence data remains fragmented. This systematic review and meta-analysis aim to determine the pooled proportion of the six common variants among β-thalassemia cases across India....
+
+5. Hospital-Based Pediatric Care in US Rural Counties.
+   作者: Kragel Emily, House Samantha, Leyenaar Joanna K, Daniel Mark Ralston, McDaniel Corrie E
+   链接: https://pubmed.ncbi.nlm.nih.gov/43154304/
+   PMID: 43154304
+   摘要: More than 12 million children live in rural US counties, yet characteristics distinguishing counties with and without hospital-based pediatric services are poorly understood. We aimed to describe rural county characteristics associated with hospital-based pediatric service availability....
+
+6. AI-guided discovery of mechanistic degeneracy in TiO
+   作者: Castillo Salvador, Valencia Diego
+   链接: https://pubmed.ncbi.nlm.nih.gov/43075978/
+   PMID: 43075978
+   摘要: The rational design of TiO...
+
