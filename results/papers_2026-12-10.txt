@@ -1,0 +1,141 @@
+Ontology 文献追踪报告 - 2026-12-10
+==================================================
+
+共发现 22 篇新论文
+
+--- arXiv (16 篇) ------------------------------
+
+1. Finite Characterizability of $\mathcal{E\mkern-2mu L}$ and $\mathcal{E\mkern-2mu LI}$ Ontologies
+   作者: Maurice Funk, Simon Hosemann, Carsten Lutz
+   链接: http://arxiv.org/abs/2612.17234v1
+   PDF: https://arxiv.org/pdf/2612.17234v1
+   摘要: We study finite characterizations of ontologies formulated in the description logics $\mathcal{E\mkern-2mu L}$ and $\mathcal{E\mkern-2mu LI}$ in terms of positive and negative examples. We consider examples in the form of finite interpretations and finite pointed interpretations, the latter exhibiting greater expressive power. We show that every non-tautological $\mathcal{E\mkern-2mu LI}$ concept inclusion or equivalence can be characterized by a finite set of pointed examples, while $\mathcal{E...
+
+2. Does quantum wave-particle duality relation warrant nonclassicality?
+   作者: Vishnu Purushothaman, Akarshit Baranwal, A. K. Pan
+   链接: http://arxiv.org/abs/2612.17136v1
+   PDF: https://arxiv.org/pdf/2612.17136v1
+   摘要: We answer this question affirmatively. Wave--particle duality captures quantum complementarity via a trade-off between which-path information and interference visibility. Although the standard quadratic duality relation is operationally valid, it does not certify the nonclassical nature of it. We address this question within the ontological models framework, taking preparation noncontextuality (PNC) as the criterion for classicality. We show that any PNC model satisfies a trade-off relation that...
+
+3. When Can One Medical Term Stand for Another?Sense and Substitution in a Language Model Audit of WHO-MeSH Pairs
+   作者: Ruiqi Liu, Yanlan Kang, William Cheng-Chung Chu
+   链接: http://arxiv.org/abs/2612.17121v1
+   PDF: https://arxiv.org/pdf/2612.17121v1
+   摘要: Whether one medical term can stand for another depends on the reading a passage supports. We formalize substitution on a specified reading, distinguish ontological collapse (conflating referents) from qualification erasure (dropping source conditions), and show how one exact link expands reachability in a terminology graph. We audit seven language-model checkpoints on links between the World Health Organization's traditional Chinese medicine terminology and Medical Subject Headings (MeSH). Of 11...
+
+4. Planning with Horn Inclusions under Coherence Update Semantics in DL-Lite (Extended Version)
+   作者: Stefan Borgwardt, Duy Nhu, Gabriele Röger
+   链接: http://arxiv.org/abs/2612.17000v1
+   PDF: https://arxiv.org/pdf/2612.17000v1
+   摘要: Combining automated planning with Description Logic (DL) ontologies facilitates the modelling of real-world domains, but raises the problem of updating an ontology during action application. Coherent explicit-input knowledge and action bases (ceKABs) address this by pairing epistemic action conditions with the coherence update semantics (CUS), ensuring that implicit consequences of an update are handled automatically. However, this approach is restricted to DL-Lite ontologies and cannot accommod...
+
+5. DataGEMS - Next Generation Intelligent Dataset Search
+   作者: Sihem Amer Yahia, Beatriz Flamia Azevedo, Beatrice Amico, Bianca Benelli, Antonis Bezes 等 33 人
+   链接: http://arxiv.org/abs/2612.16945v1
+   PDF: https://arxiv.org/pdf/2612.16945v1
+   摘要: Data is an asset that spurs innovation, drives decision making, improves operations and impacts science, environment, health, energy, education, industry, and society in general. Nevertheless, the expanding sea of data remains mostly unexplored and underutilized. The EU-funded DataGEMS project aims to change that by offering a next-generation dataset discovery and management ecosystem that will provide algorithms to make datasets discoverable, combinable and explorable. We introduce the main arc...
+
+6. The Knowledge-Context Protocol for Chemistry
+   作者: Matthew Hart, Théo A. Neukomm, Philippe Schwaller
+   链接: http://arxiv.org/abs/2612.16751v1
+   PDF: https://arxiv.org/pdf/2612.16751v1
+   摘要: Large language models are increasingly applied to diverse scientific tasks, but their performance degrades on knowledge outside their training data, and they rarely provide verifiable proof for their assertions. While retrieval-augmented generation supplies missing knowledge, it often returns disconnected text and offers little guarantee that a retrieved fact was actually used. We present the Knowledge- Context Protocol (KCP), a Model Context Protocol-based format that packages an ontology as a ...
+
+7. A Geometric Approach to Eulerian Vortex Dynamics: From Aristotelian Material Identity to Vortex-Filament Actions
+   作者: Demosthenes Kivotides
+   链接: http://arxiv.org/abs/2612.16623v1
+   PDF: https://arxiv.org/pdf/2612.16623v1
+   摘要: We develop a geometric and variational formulation of Eulerian vortex dynamics that connects the Aristotelian ontological principle of persistent numerical material identity with the dynamics and circulation topology of continuum Euler vortex tubes. For smooth continua, this principle leads to the material-redesignation group $\mathrm{Diff}(B)$. Combining the resulting symmetry with the variational principles of mechanics, we derive the material momentum equation, while the Raychaudhuri relation...
+
+8. SAHM: Semantic Arabic Hybrid Model for Optimized Query Expansion
+   作者: Azza Allahim, Asma Cherif, Abdessamad Imine
+   链接: http://arxiv.org/abs/2612.16540v1
+   PDF: https://arxiv.org/pdf/2612.16540v1
+   摘要: This paper presents SAHM (Semantic Arabic Hybrid Model), a novel framework that addresses these challenges through a multifaceted approach to Arabic semantic query expansion. SAHM seamlessly integrates the richness of English ontological knowledge with available Arabic linguistic resources while implementing mechanisms to mitigate query drift. At SAHM's core is a fine-tuned ARABERT model that identifies and extracts salient terms from original queries, effectively reducing drift potential. We co...
+
+9. Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling
+   作者: Kudakwashe Dube
+   链接: http://arxiv.org/abs/2612.16509v1
+   PDF: https://arxiv.org/pdf/2612.16509v1
+   摘要: As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural model...
+
+10. DTBrain: A Seven-Faculty Cognitive Substrate, Multi-Faculty Derivation, and Self-Model Architecture for Sovereign Digital Twins
+   作者: Kudakwashe Dube
+   链接: http://arxiv.org/abs/2612.16502v1
+   PDF: https://arxiv.org/pdf/2612.16502v1
+   摘要: As Digital Twins (DTs) evolve from virtual replicas of physical assets into autonomous counterparts for sovereign people, they must reason under uncertainty while obeying strict legal, safety, and privacy boundaries. Designing a minimal cognitive core for DTs that derives structured beliefs, causal inferences, and self-awareness without conflating empirical evidence with exogenous norms remains an open problem. Current DT and cognitive-architecture literature either relies on opaque neural model...
+
+11. From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG
+   作者: Jianfeng Ye
+   链接: http://arxiv.org/abs/2612.16401v1
+   PDF: https://arxiv.org/pdf/2612.16401v1
+   摘要: The non-determinism of large language models is the fundamental obstacle to deploying them in high-precision domains such as finance, law, medicine, and education, and no sampling parameter can remove it from inside a monolithic model. What these domains need is not a probably correct answer but a deterministic one that is deliverable, auditable, and accountable. On a tax-regulation knowledge graph, this paper builds a light tier with a single agent and a heavy tier that separates generation fro...
+
+12. SEEK-MATH: Engineering Long-Term Mathematical Research with Humans and AI
+   作者: Mingshuo Liu, Xiangwei Peng, Tianhao Wang, Xiaokang Wang, Xu Zhuang 等 7 人
+   链接: http://arxiv.org/abs/2612.16233v1
+   PDF: https://arxiv.org/pdf/2612.16233v1
+   摘要: AI agents can now prove hard theorems and find new constructions, but most are built to solve a single, fixed problem. Mathematical research runs for weeks or months: attempts fail, lemmas are shared and revised, and keeping track of what is established, what was tried, and what a revision affects becomes the main difficulty. We introduce SEEK (Science Exploration Engine Kernel), which applies software engineering principles to long-term research by humans and AI agents, and SEEK-MATH, its open-...
+
+13. A novel Toulmin knowledge graph framework for addressing ill-posed problems in geology: controlled experimental evaluation
+   作者: Yixin Wu, Haipeng Li, Jin Ning
+   链接: http://arxiv.org/abs/2612.16149v1
+   PDF: https://arxiv.org/pdf/2612.16149v1
+   摘要: Sedimentological interpretations are argumentative: a paper asserts that a facies association records a particular process, supports the assertion with field, core or experimental evidence, and often disagrees with earlier work. Literature search returns passages, not arguments, and a general-purpose language model asked the same question answers fluently while silently inventing or misattributing the underlying evidence, a failure mode familiar from hallucination studies (Ji et al., 2023). We b...
+
+14. A Four-Layer Neurosymbolic Hyperontology Architecture for Local Retrieval-Augmented Generation: Integrating Syntactic n-Grams, Soft Cosine Similarity, Meaning-Text Lexical Functions, and Arithmetic Congruence Indexing
+   作者: Christian Efraín Maldonado-Sifuentes, Olga Kolesnikova, Grigori Sidorov, Alexander Gelbukh, Ildar Batyrshin
+   链接: http://arxiv.org/abs/2612.16054v1
+   PDF: https://arxiv.org/pdf/2612.16054v1
+   摘要: Retrieval-Augmented Generation (RAG) with local language models faces a structural trade-off: flat lexical chunking preserves surface wording on single-document lookup but loses n-ary clinical co-occurrence and cross-study synthesis, whereas pairwise knowledge graphs fragment multi-argument mechanisms and conflate opposite polarities. We present a Four-Layer Neurosymbolic Hyperontology Architecture (auto-hyperontology v0.5.0) governed by a formal Orthogonality Invariant partitioning four symboli...
+
+15. CoMeL: Core Entity-Driven Medical Knowledge Extraction with Large Language Models
+   作者: Linkun Feng, Youwei Luo, Bijiang Wang, Yanhao Wang, Panfeng Chen 等 9 人
+   链接: http://arxiv.org/abs/2612.16005v1
+   PDF: https://arxiv.org/pdf/2612.16005v1
+   摘要: Constructing medical knowledge graphs (KGs) from textual corpora is important for clinical applications. However, existing methods present two major limitations: (1) heavy reliance on manual annotation and (2) insufficient capabilities in identifying complex medical relationships without specific training. In this paper, we propose CoMeL, a training-free framework that integrates the semantic understanding of large language models (LLMs) with core entity-driven subgraph expansion for medical kno...
+
+16. Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies
+   作者: Cheng Arn David Goh
+   链接: http://arxiv.org/abs/2612.15994v1
+   PDF: https://arxiv.org/pdf/2612.15994v1
+   摘要: Adaptive learning systems need to place learners at useful starting points without making them repeat material they already know or advancing them beyond unmet prerequisites. We study cold-start placement on generated prerequisite graphs, where the goal is to identify the set of skills currently available for study, the learner's mastery frontier, and estimate it without prior response history. Our uncertainty-minimization question selection (UMQS) method selects each question according to its e...
+
+--- PubMed (6 篇) ------------------------------
+
+1. Chromosome-scale genome of a twig-girdler longhorn beetle reveals clustered genomic organization of herbivory-linked functions.
+   作者: Souza Diego de S, Sepúlveda Tatiana A, French Rowan L K, de Medeiros Bruno A S, Silva Júnior José O 等 11 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43167566/
+   PMID: 43167566
+   摘要: Herbivorous insects have diversified through repeated interactions with host plants. However, the genomic organization and transcriptional deployment that enables host use and tolerance of chemically defended tissues remain poorly characterized in many phytophagous lineages. We present a chromosome-scale genome assembly and multi-tissue, multi-stage transcriptomes for the Neotropical twig-girdler Oncideres impluviata (Germar) (Cerambycidae: Lamiinae). This pest species girdles living branches pr...
+
+2. Artificial intelligence-based approaches to rare disease phenotyping in the context of early clinical diagnostic support: A scoping review.
+   作者: Souza Julio, Fontanelli Letícia, Yamada Diego, Bernardi Filipe Andrade, Cassão Victor 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43166846/
+   PMID: 43166846
+   摘要: Individuals with rare diseases (RDs) often face a prolonged diagnostic journey, as these conditions present nonspecific, often overlapping phenotypic features. Artificial intelligence (AI) may potentially support RD phenotyping and assist clinicians during initial evaluations, when advanced testing may yet not be available. This scoping review aimed to characterise AI-based approaches to RD phenotyping applicable to early diagnostic stages....
+
+3. Identification of novel NK cell-associated targets in severe asthma using integrated bioinformatics analysis.
+   作者: Xiang Jiayi, Wang Shuchang, Zhang Yuling
+   链接: https://pubmed.ncbi.nlm.nih.gov/43165620/
+   PMID: 43165620
+   摘要: Although there are standard treatments, severe asthma still imposes a substantial burden on global health. Natural killer (NK) cells are closely related to the severity of asthma, but the precise mechanisms of their action haven't been fully elucidated. This study aims to identify NK cell-related hub genes in severe asthma, providing a theoretical basis for understanding the immune mechanisms and finding potential therapeutic targets....
+
+4. Exploring Financial, Emotional, and Self-Management Concerns in Diabetes-Related Reddit Posts: Natural Language Processing and Network Analysis Study.
+   作者: Mashhadiagha Ghazal, Kethireddy Shravan, Davis Brian Lawton
+   链接: https://pubmed.ncbi.nlm.nih.gov/43165619/
+   PMID: 43165619
+   摘要: People with diabetes make daily decisions about insulin, diet, and glucose monitoring and discuss these decisions, along with cost and stress, on Reddit. Few studies have examined how financial, emotional, and self-management concerns appear in these discussions. It is also unclear whether discussions about insulin affordability changed after the 2023 Medicare US $35 insulin cap....
+
+5. Genome-Wide Characterization of Microsatellite Organization and SSR-Associated Genes in the Critically Endangered Baer's Pochard (Aythya baeri).
+   作者: Huang Jie, Yang Bo, Cao Sihan, Qiao Jiayi, Yang Chengzhong
+   链接: https://pubmed.ncbi.nlm.nih.gov/43165010/
+   PMID: 43165010
+   摘要: Microsatellites (simple sequence repeats, SSRs) are highly variable tandem repeats that are widely distributed across genomes and are useful molecular markers in population genetics and conservation genomics. However, their genome-wide organization remains poorly characterized in many threatened avian species. Here, we characterized perfect SSRs in the chromosome-level genome of the critically endangered Baer's pochard (Aythya baeri) and compared their genomic abundance and motif composition wit...
+
+6. Emerging therapies for synaptic dysfunction in Alzheimer's disease: clinical trials, biomarkers, agents in nonclinical development.
+   作者: Ortiz Andrew A, Mugosa MayaRae N, Omidiji Lateef O, Patel Hetvaben U, Cummings Jeffrey L
+   链接: https://pubmed.ncbi.nlm.nih.gov/43161682/
+   PMID: 43161682
+   摘要: Alzheimer's disease (AD) is increasingly viewed as a synaptopathy, with early and progressive synaptic dysfunction driving cognitive decline. This structured narrative review examines investigational approaches aimed at preserving or restoring synaptic structure and function, integrating nonclinical findings from animal models with clinical trial data. Agents are identified as having synaptic plasticity targets based on The Common Alzheimer's Disease Research Ontology (CADRO) framework. Synaptic...
+
