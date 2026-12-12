@@ -1,0 +1,31 @@
+Ontology 文献追踪报告 - 2026-12-11
+==================================================
+
+共发现 4 篇新论文
+
+--- PubMed (4 篇) ------------------------------
+
+1. Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation.
+   作者: Dutta Sayan, Hensel Jennifer A, Scott Alicia N, Mohallem Rodrigo, Rossitto Leigh-Ana M 等 17 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43173206/
+   PMID: 43173206
+   摘要: Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson's disease (PD) and related synucleinopathies. Although preclinical PD models show functional alterations in cortical circuits, the underlying molecular mechanisms remain unclear. Here, we present results from a multi-omics study of tissue-level changes in the cortex of rats and mice treated with alpha-synuclein (aSyn) seeds. Our data reveal significant phosphoproteomic changes, but not globa...
+
+2. VillageNet: Robust and scalable graph-based clustering for broad biomedical applications.
+   作者: Ballal Aditya, Hatano Asuka, DePaul Gregory A, Datta Esha, Carlsson Erik 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43171387/
+   PMID: 43171387
+   摘要: Clustering complex, large-scale biomedical data is essential for precision medicine applications. Because biomedical data may reveal latent biological patterns or subgroups with significant clinical outcomes, clustering these data is important for downstream tailoring of medical therapies for distinctive patient subgroups. Complexity in biomedical data may originate from inherently variable features of datasets and/or heterogeneous sources of information, such as electronic health records or phy...
+
+3. Physiological and transcriptomic insights into phosphate solubilization by
+   作者: Shi Xiang, Zhang Qin, Qi Qiusa, Zhang Huixin, Wang Xiyu 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43170455/
+   PMID: 43170455
+   摘要: In saline-alkali soil, higher salinity increases the fixation of phosphorus, leading to a decrease in the soil's available phosphorus content....
+
+4. BOAT: Boundary and Order Aware Transformer for Biomedical Named Entity Recognition.
+   作者: Zhou Chengjie, Ren Xiaoming, Liu Zhuoya, Che Chao
+   链接: https://pubmed.ncbi.nlm.nih.gov/43039360/
+   PMID: 43039360
+   摘要: Biomedical named entity recognition is essential for clinical information extraction and knowledge discovery. This study aims to address the persistent challenges of acronym ambiguity and incomplete extraction of long-span entities, which often impair model accuracy in real-world biomedical informatics applications....
+

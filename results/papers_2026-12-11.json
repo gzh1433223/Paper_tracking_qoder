@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation.",
+    "summary": "Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson's disease (PD) and related synucleinopathies. Although preclinical PD models show functional alterations in cortical circuits, the underlying molecular mechanisms remain unclear. Here, we present results from a multi-omics study of tissue-level changes in the cortex of rats and mice treated with alpha-synuclein (aSyn) seeds. Our data reveal significant phosphoproteomic changes, but not global proteomic or lipidomic changes, in rat sensorimotor cortex 3 months after intrastriatal injection of aSyn preformed fibrils (PFFs). Gene ontology analysis highlights pathways related to synaptic transmission and cytoskeletal organization. Similar phosphoproteomic perturbations are evident in the sensorimotor cortex of mice injected intrastriatally or intracortically with aSyn PFFs. Functional analyses demonstrate increased neuronal firing rates and enhanced spike-spike coherence, indicating cortical circuit dysfunction. Bioinformatics analysis implicates several kinases, including casein kinase 2 and protein kinase A. Enrichment of MAPK (ERK) phosphosites associated with ERK activation indicates engagement of the ERK signaling cascade, further supported by our identification of pERK1/2-positive granulovacuolar body-like structures in aggregate-bearing neurons. Collectively, these findings highlight phosphorylation-mediated signaling pathways as important components of the cortical response to aSyn pathology spread.",
+    "authors": [
+      "Dutta Sayan",
+      "Hensel Jennifer A",
+      "Scott Alicia N",
+      "Mohallem Rodrigo",
+      "Rossitto Leigh-Ana M",
+      "Khan Hammad F",
+      "Diehl Luke A",
+      "Johnson Teshawn",
+      "Colón Bryce D",
+      "Gold Jacob E",
+      "Ferreira Christina R",
+      "Franco Jackeline",
+      "Chen Xu",
+      "Jayant Krishna",
+      "Aryal Uma K",
+      "Volpicelli-Daley Laura A",
+      "Rochet Jean-Christophe"
+    ],
+    "published": "2026 Dec 11",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43173206/",
+    "pmid": "43173206",
+    "source": "PubMed"
+  },
+  {
+    "title": "VillageNet: Robust and scalable graph-based clustering for broad biomedical applications.",
+    "summary": "Clustering complex, large-scale biomedical data is essential for precision medicine applications. Because biomedical data may reveal latent biological patterns or subgroups with significant clinical outcomes, clustering these data is important for downstream tailoring of medical therapies for distinctive patient subgroups. Complexity in biomedical data may originate from inherently variable features of datasets and/or heterogeneous sources of information, such as electronic health records or physiological, cellular, or molecular assays. The more novel and complex a biomedical dataset is, the less is usually known at the offset about its inherent features, e.g., labels, linearity, etc. that can limit the initial selection of suitable clustering techniques. Building upon our previous work (i.e., MapperPlus), we introduce VillageNet, an unsupervised clustering framework that integrates topological principles, graph-based community detection, and random-walk analysis to derive data-driven knowledge in an unsupervised context. VillageNet autonomously infers the number of clusters directly from the data and demonstrates a robust ability to identify clusters with non-linear separation, thereby avoiding restrictive assumptions about cluster geometry, a commonly unknown feature of biomedical datasets. VillageNet was evaluated on an extensive suite of non-biomedical benchmark datasets with known ground-truth labels, as well as four heterogeneous biomedical datasets (flow cytometry, tissue imaging, single-cell gene expression, and image-derived data). VillageNet achieved overall superior performance when assessed using normalized mutual information and an adjusted Rand index, and favorable computational properties, with runtime scaling linearly with both dataset size and dimensionality-thereby eliminating the need for dimension-reduction procedures. Together, these findings establish VillageNet as a robust, scalable, topology-informed, and broadly generalizable framework for clustering complex biomedical datasets, especially during the discovery phase when most features about complex datasets may still be unknown.",
+    "authors": [
+      "Ballal Aditya",
+      "Hatano Asuka",
+      "DePaul Gregory A",
+      "Datta Esha",
+      "Carlsson Erik",
+      "Chen-Izu Ye",
+      "López Javier E",
+      "Izu Leighton T"
+    ],
+    "published": "2026 Dec ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43171387/",
+    "pmid": "43171387",
+    "source": "PubMed"
+  },
+  {
+    "title": "Physiological and transcriptomic insights into phosphate solubilization by",
+    "summary": "In saline-alkali soil, higher salinity increases the fixation of phosphorus, leading to a decrease in the soil's available phosphorus content.",
+    "authors": [
+      "Shi Xiang",
+      "Zhang Qin",
+      "Qi Qiusa",
+      "Zhang Huixin",
+      "Wang Xiyu",
+      "Li Xiaoning",
+      "Fan Shugao"
+    ],
+    "published": "2026 Dec 11",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43170455/",
+    "pmid": "43170455",
+    "source": "PubMed"
+  },
+  {
+    "title": "BOAT: Boundary and Order Aware Transformer for Biomedical Named Entity Recognition.",
+    "summary": "Biomedical named entity recognition is essential for clinical information extraction and knowledge discovery. This study aims to address the persistent challenges of acronym ambiguity and incomplete extraction of long-span entities, which often impair model accuracy in real-world biomedical informatics applications.",
+    "authors": [
+      "Zhou Chengjie",
+      "Ren Xiaoming",
+      "Liu Zhuoya",
+      "Che Chao"
+    ],
+    "published": "2026 Dec 11",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43039360/",
+    "pmid": "43039360",
+    "source": "PubMed"
+  }
+]
