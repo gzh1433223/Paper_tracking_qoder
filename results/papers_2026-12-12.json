@@ -1,0 +1,30 @@
+[
+  {
+    "title": "[Mechanism of acupuncture in improving ovarian function in mice with POR based on transcriptome sequencing].",
+    "summary": "To explore the effects and potential mechanism of \"Zhibian (BL54)-to-Shuidao (ST28)\"acupuncture method on improving ovarian function in mice with poor ovarian response (POR) based on transcriptome sequencing.",
+    "authors": [
+      "Chang Boya",
+      "Chen Long",
+      "Wu Yongli",
+      "Hao Jianheng",
+      "Xu Huichao",
+      "Wang Haijun"
+    ],
+    "published": "2026 Dec 12",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162210/",
+    "pmid": "43162210",
+    "source": "PubMed"
+  },
+  {
+    "title": "[From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture].",
+    "summary": "This article focuses on research on artificial intelligence (AI)-driven acupuncture therapy in the fields of acupoint optimization and quantification of acupuncture manipulation, and systematically elaborates on an intelligent acupoint selection system based on multi-source data fusion. Through the construction of knowledge graphs from ancient medical texts, association rule mining of clinical databases, and syndrome reasoning using large models of traditional Chinese medicine, the transition from experience-based acupoint selection to data-driven precision is summarized. The applications of computer vision, sensor technology, and machine learning algorithms in the quantification of acupuncture manipulation and monitoring of safe operations are also analyzed. Furthermore, the article proposes how iterative learning of AI algorithms could enable intelligent upgrading of the entire process of acupuncture diagnosis and treatment in the future, and how to construct a closed-loop system covering \"intelligent acupoint selection, quantified operation, multidimensional efficacy evaluation-dynamic optimization and feedback\", with the aim of promoting the transformation of acupuncture therapy from experience-based medicine to data-driven precision science.",
+    "authors": [
+      "Hu Yijun",
+      "Chen Yongjun"
+    ],
+    "published": "2026 Dec 12",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43162197/",
+    "pmid": "43162197",
+    "source": "PubMed"
+  }
+]

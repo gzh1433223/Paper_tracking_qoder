@@ -1,0 +1,19 @@
+Ontology 文献追踪报告 - 2026-12-12
+==================================================
+
+共发现 2 篇新论文
+
+--- PubMed (2 篇) ------------------------------
+
+1. [Mechanism of acupuncture in improving ovarian function in mice with POR based on transcriptome sequencing].
+   作者: Chang Boya, Chen Long, Wu Yongli, Hao Jianheng, Xu Huichao 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43162210/
+   PMID: 43162210
+   摘要: To explore the effects and potential mechanism of "Zhibian (BL54)-to-Shuidao (ST28)"acupuncture method on improving ovarian function in mice with poor ovarian response (POR) based on transcriptome sequencing....
+
+2. [From experience to data: integration and innovation of AI in acupoint optimization and quantification of acupuncture].
+   作者: Hu Yijun, Chen Yongjun
+   链接: https://pubmed.ncbi.nlm.nih.gov/43162197/
+   PMID: 43162197
+   摘要: This article focuses on research on artificial intelligence (AI)-driven acupuncture therapy in the fields of acupoint optimization and quantification of acupuncture manipulation, and systematically elaborates on an intelligent acupoint selection system based on multi-source data fusion. Through the construction of knowledge graphs from ancient medical texts, association rule mining of clinical databases, and syndrome reasoning using large models of traditional Chinese medicine, the transition fr...
+
