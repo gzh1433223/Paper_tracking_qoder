@@ -1,0 +1,13 @@
+Ontology 文献追踪报告 - 2026-12-13
+==================================================
+
+共发现 1 篇新论文
+
+--- PubMed (1 篇) ------------------------------
+
+1. Integrative transcriptomic analysis identifies a candidate breast cancer treatment-resistance signature using RUVIII-PRPS normalized data and DESeq2.
+   作者: Hafezi-Bakhtiari Ghazaleh, Mohamadi Farsani Farzaneh, Ganjalikhany Mohamad Reza
+   链接: https://pubmed.ncbi.nlm.nih.gov/43181200/
+   PMID: 43181200
+   摘要: The identification of transcriptomic signatures can be influenced by normalization strategy and unwanted technical variations. In this study, we investigated the impact of RUVIII-PRPS normalization on drug resistance signature discovery using RECIST-based clinical annotations from The Cancer Genome Atlas breast cancer cohort. RUVIII-PRPS normalized data were analyzed using limma framework While an independent DESeq2 analysis was performed on the corresponding raw count data. Concordance analysis...
+

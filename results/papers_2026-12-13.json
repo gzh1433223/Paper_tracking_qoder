@@ -1,0 +1,15 @@
+[
+  {
+    "title": "Integrative transcriptomic analysis identifies a candidate breast cancer treatment-resistance signature using RUVIII-PRPS normalized data and DESeq2.",
+    "summary": "The identification of transcriptomic signatures can be influenced by normalization strategy and unwanted technical variations. In this study, we investigated the impact of RUVIII-PRPS normalization on drug resistance signature discovery using RECIST-based clinical annotations from The Cancer Genome Atlas breast cancer cohort. RUVIII-PRPS normalized data were analyzed using limma framework While an independent DESeq2 analysis was performed on the corresponding raw count data. Concordance analysis identified differentially expressed genes across both models. Gene Set Enrichment Analysis and Gene Ontology enrichment analysis were performed to characterize the biological pathways and functional categories associated with the consensus signature. Differential expression and pathway analyses identified Epithelial Mesenchymal Transition (EMT) as the predominant associated pathway. Among the genes uniquely identified following RUVIII-PRPS/limma normalization, RGS4 also appeared within the EMT leading-edge genes, supporting its potential biological relevance. Concordance analysis revealed 23 upregulated resistance-associated consensus genes, including a stringent core set of 12 common genes. Functional enrichment analysis demonstrated significant enrichment of Extra Cellular Matrix (ECM) related components and functions. The resulting 23 gene consensus signature exhibited higher expression in resistant samples than in sensitives demonstrating good discriminatory performance (AUC = 0.907), which remained stable following bootstrap resampling (median bootstrap AUC ≈ 0.906, 95% CI: 0.86-0.95). PR-AUC was 0.481, and balanced accuracy was 85.03%. External evaluation using a 17 gene subset in GSE25065 showed limited discrimination (AUC = 0.466; 95% CI: 0.369-0.563; P = 0.5053). These findings identify a candidate resistance-associated signature with biological links to EMT and extracellular matrix remodeling, but further validation in clinically independent cohorts is required.",
+    "authors": [
+      "Hafezi-Bakhtiari Ghazaleh",
+      "Mohamadi Farsani Farzaneh",
+      "Ganjalikhany Mohamad Reza"
+    ],
+    "published": "2026 Dec 13",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43181200/",
+    "pmid": "43181200",
+    "source": "PubMed"
+  }
+]
