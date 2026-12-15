@@ -1,0 +1,347 @@
+[
+  {
+    "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+    "summary": "Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determines what to do next. Despite its importance, there is no benchmark designed to evaluate artificial diagnostic assistants for sequential diagnosis. To address this gap, we introduce an interactive simulation benchmark for evaluating diagnostic assistants across the symbolic to neural spectrum. The benchmark is grounded in an analysis of diagnostic difficulty factors drawn from the AI and maintenance engineering literature. Unlike existing benchmarks, which focus on fault detection, passive monitoring, or non-sequential diagnosis, ours explicitly models the iterative action-observation loop of reactive maintenance and supports fully programmatic execution. The benchmark comprises five engineered systems and 135 annotated diagnostic scenarios covering a range of fault types and difficulty factors, an interactive simulation layer, and a metric suite spanning success rate, time cost, stability, and qualitative aspects of diagnostic quality. We also evaluate two assistants - a knowledge-graph-based neuro-symbolic assistant and an LLM-based assistant instantiated across multiple models - showcasing complementary challenges of each paradigm.",
+    "authors": [
+      "Francesco Compagno",
+      "Daira Pinto Prieto",
+      "Jan-Christoph Kalo",
+      "Paul Groth"
+    ],
+    "published": "2026-12-14T18:01:33Z",
+    "url": "http://arxiv.org/abs/2612.22815v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.22815v1"
+  },
+  {
+    "title": "QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance",
+    "summary": "Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but seemingly reasonable facts (triples). Detecting these errors at scale is difficult because manual verification requires significant time. Although tri-embedding ensembles such as TREND (Tri-embedding Noise Detection) improve automated detection, they have various limitations: (i) they rely only on structural embedding signals and overlook the world knowledge captured by large language models (LLMs); (ii) they produce uncalibrated scores and cannot express uncertainty; and (iii) they require manual review of all flagged triples, keeping review costs proportional to the number of flagged triples. This study introduces QuERA, a neuro-symbolic detector that combines LLMs with KG reasoning. QuERA (a) combines KG embeddings with a retrieval-augmented LLM-based evidence verifier, (b) estimates the probability of noise and the level of uncertainty using a deep ensemble, and (c) uses a selective-routing strategy to forward only uncertain triples for further review. QuERA is evaluated on FB13 and WN11 using 10%, 20%, and 40% injected semantic noise. It achieves an average detection accuracy of 90.7%, outperforming TREND (87.1%) and KG-BERT (86.4%), with greater improvements at higher noise levels. It also reduces the Expected Reliability Error from 8.7% to 2.3%, nearly halves the Area Under the Risk-Coverage Curve (AURC) from 0.062 to 0.030 compared with a confidence-based approach, and reduces the number of triples requiring review by 60-68% while maintaining high KG accuracy after review. QuERA thus advances cost-aware, trustworthy KG quality assurance and operationalizes the LLM-based validation direction that prior work identified as future research.",
+    "authors": [
+      "Haji Gul",
+      "Piotr Koniusz"
+    ],
+    "published": "2026-12-14T15:20:49Z",
+    "url": "http://arxiv.org/abs/2612.22469v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.22469v1"
+  },
+  {
+    "title": "CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs",
+    "summary": "Knowledge graphs (KGs) are contaminated by erroneous triples that degrade downstream tasks such as Knowledge Graph Completion (KGC). Existing LLM-based cleaners rely on a single greedy judgment, accept uncalibrated answers, and refine triples using semantic similarity alone, neglecting uncertainty and graph structure. We propose CASCADE (Calibration-Aligned, Structure-Aware, Self-Consistent Adaptive Detection and rEfinement), a neuro-symbolic framework that (1) aggregates K stochastic self-consistency reasoning chains into a soft vote, using disagreement entropy as an uncertainty signal; (2) fuses the LLM vote with GNN-style structural plausibility and calibrates the result to minimise Expected Calibration Error (ECE); (3) uses an adaptive abstention gate to defer low-confidence decisions for review; and (4) refines flagged triples using semantic similarity, structural plausibility, and LLM agreement, committing a correction only when it clears an acceptance threshold. On WN18RR and FB15k-237 under 10%, 20%, and 30% injected noise, CASCADE improves noise-detection F1 over the strongest prior LLM-based detector (LLM_sim) by up to 2.7 points, reduces ECE by 70%, and lifts refinement accuracy by 4 to 6 points. It yields the best downstream KGC performance among all evaluated noise-handling baselines, most notably under high-noise conditions, where reliable uncertainty estimates matter most.",
+    "authors": [
+      "Haji Gul",
+      "Piotr Koniusz"
+    ],
+    "published": "2026-12-14T15:20:35Z",
+    "url": "http://arxiv.org/abs/2612.22468v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.22468v1"
+  },
+  {
+    "title": "Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs",
+    "summary": "Real-world complex logical query answering (CLQA) requires reasoning over arbitrarily structured existential first-order (EFO) queries on unseen knowledge graphs (KGs). However, existing methods are often restricted to tree-shaped queries or fixed KGs. Moreover, they often rely on link predictors designed to predict a missing entity for a single triplet, making them suboptimal for queries involving multiple atoms that form complex structures. We propose VASIL, the first foundation model for CLQA designed to directly answer EFO queries with arbitrary structures in a zero-shot manner. Given an EFO query on a KG, VASIL autoregressively infers probability distributions of the variables while jointly predicting mutually dependent variables. At each step, it labels the entities and relations in the KG based on the atoms involving the variables being resolved and performs message passing over the labeled KG. The resulting representations are used to resolve the variables, yielding predictions conditioned on both the KG and the query. To train VASIL across diverse query structures, we construct queries by merging multiple random walks, a procedure that theoretically covers all conjunctive EFO query structures. Because variables are predicted based solely on the structures of the query and the labeled KG, VASIL can perform CLQA on KGs containing unseen entities and relations. Experiments on 37 benchmarks show that VASIL outperforms baselines in answering queries requiring reasoning beyond simple link prediction, including non-tree-shaped or multi-free-variable queries.",
+    "authors": [
+      "Seheon Kim",
+      "Jaejun Lee",
+      "Joyce Jiyoung Whang"
+    ],
+    "published": "2026-12-14T14:09:15Z",
+    "url": "http://arxiv.org/abs/2612.22311v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.22311v1"
+  },
+  {
+    "title": "Automated Knowledge Graph Construction for Job Recommendation",
+    "summary": "Graph neural networks (GNNs) have become increasingly popular for job recommendation in recent years, due to their strong ranking performance and ability to incorporate structured and unstructured data. However, these models require graphs as input, which can be costly to create. To alleviate this downside, we introduce a pipeline that makes use of large language models (LLMs) to automatically generate knowledge graphs from textual data. We then train and evaluate a GNN on the graphs generated by three different LLMs using three different prompting strategies and compare its performance to traditional text-based models. We also evaluate the user- and provider-side fairness of the GNN trained on the different model-prompt combinations and again compare to text-only baselines. Our results show that a GNN trained on automatically generated knowledge graphs strongly outperforms text-only baselines in terms of ranking performance, while showing varying levels of user- and provider-side fairness depending on the configuration.",
+    "authors": [
+      "Roan Schellingerhout",
+      "Mesut Kaya",
+      "Toine Bogers",
+      "Francesco Barile",
+      "Nava Tintarev"
+    ],
+    "published": "2026-12-14T13:44:08Z",
+    "url": "http://arxiv.org/abs/2612.22270v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.22270v1"
+  },
+  {
+    "title": "Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs",
+    "summary": "This paper proposes a hybrid architecture for diagnosing cyber-physical systems that decouples structured symptom extraction from large language model (LLM) based reasoning. A timed automaton and deviation analysis produce severity-scored findings anchored in a knowledge graph combining AutomationML plant topology, Sensor, Observation, Sample, and Actuator/Semantic Sensor Network (SOSA/SSN) observation semantics, and behavioral state descriptions expressed via OpenMath. The LLM accesses this graph exclusively through a Model Context Protocol (MCP) server, issuing SPARQL queries on demand rather than receiving the graph as prompt context. Since the model operates solely on the plant model and a single run without prior fault examples, the approach constitutes a zero-shot diagnostic method. Evaluation on a simulated aircraft engine fuel system with nine fault scenarios yields a top-5 root cause accuracy of 76%, against a chance level of 23.8% over a hypothesis space of 21 candidates, with the exact failure mechanism identified in 32% of successful diagnoses, almost exclusively for the two sensor dropout faults. The results indicate that diagnostic performance is primarily driven by the expressiveness of the knowledge graph and the quality of the deviation annotations.",
+    "authors": [
+      "Franz Christopher Kunze",
+      "Felix Leonhard Janzen",
+      "Manjinder Singh",
+      "Tom Westermann",
+      "Alexander Diedrich",
+      "Gianluca Manca",
+      "Felix Gehlhoff",
+      "Oliver Niggemann",
+      "Alexander Fay"
+    ],
+    "published": "2026-12-14T13:19:06Z",
+    "url": "http://arxiv.org/abs/2612.22224v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.22224v1"
+  },
+  {
+    "title": "Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models",
+    "summary": "Hyper-relational knowledge graphs (HKGs) effectively represent complex facts. While inferring new knowledge in HKGs is a critical problem, current methods cast it as a simple link prediction, assuming that nearly all entities and relations within a fact are known, leaving only a single blank to be filled. However, this restricted assumption may not hold in real-world scenarios in which multiple, or even all, constituent components of a fact may be missing simultaneously. To bridge this gap, we introduce a task called fact generation: generating a valid hyper-relational fact from an arbitrarily masked query, i.e., completing a partially observed fact or generating a fact from scratch. We propose MUZE, the first generative representation learning method for HKGs that learns to model the probability distributions of missing components conditioned on the local fact components and global structure of HKGs via a masked discrete diffusion. MUZE models both the intra-fact dependencies by contextual message passing and inter-fact correlations by aggregating stochastically sampled contexts. MUZE seamlessly unifies link prediction and fact generation within a single training framework, achieving state-of-the-art performance on standard HKG link prediction benchmarks and outperforming LLM-based baselines in generating novel and correct facts.",
+    "authors": [
+      "Jaejun Lee",
+      "Joyce Jiyoung Whang"
+    ],
+    "published": "2026-12-14T11:48:20Z",
+    "url": "http://arxiv.org/abs/2612.22051v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.22051v1"
+  },
+  {
+    "title": "From OWL to Wikibase: Remodelling, Migration and Rule-Based Validation of a Knowledge Graph for Mathematical Models",
+    "summary": "Migrating a formally modelled OWL ontology into Wikidata or another Wikibase instance is often treated as a structural mapping problem: finding Wikibase items and properties, ideally aligned with Wikidata, that correspond to OWL classes and properties. This view overlooks harder challenges that determine whether the migration succeeds: deciding when a relation should become a qualifier rather than a separate statement, remodelling boolean properties as instances of specialized items, and preserving the ontology's semantic rigor once it is no longer enforced by OWL but maintained within an open, community-editable knowledge graph. We present a case study of such a migration for MathModDB, a research knowledge graph of mathematical models, into the MaRDI portal, a Wikibase instance for mathematical research data. We describe a general three-pass import strategy that reuses existing Wikidata items and properties wherever possible: first, creating one Wikibase item per OWL individual; second, attaching statements, reconstructing role-bearing relations via qualifiers; and third, normalizing inverse relations. Since Wikibase imposes no ontological constraints by default, and its standard property constraints apply to all uses of a property rather than to a class within a subgraph, we first expressed the constraints of the original ontology as ShEx-based EntitySchemas, then translated them into SPARQL-based validation rules, and extended these with rules mined from the knowledge graph, each effective only after approval by a domain expert. Applied to MathModDB, this raised the share of statements checked by at least one rule from 54% to 84%, and all reported violations were confirmed as errors in the data. The import strategy and validation framework are general and apply to any domain-specific ontology to be integrated into Wikidata or another Wikibase instance.",
+    "authors": [
+      "Aurela Shehu",
+      "Eloi Ferrer",
+      "Thomas Koprucki",
+      "Daniel Mietchen",
+      "Björn Schembera",
+      "Burkhard Schmidt",
+      "Karsten Tabelow"
+    ],
+    "published": "2026-12-14T11:10:04Z",
+    "url": "http://arxiv.org/abs/2612.21995v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.21995v1"
+  },
+  {
+    "title": "Epistemic Risk and Realism About String Theory",
+    "summary": "Scientific realism about string theory faces the problem that string dualities make it difficult to understand how ontic commitment can be associated with a realist view. In a recent paper, it was suggested to decouple realism about string theory from any endorsement of a particular ontology. To give substance to such a form of realism, one needs to spell out how realism still differs from empiricism. The present paper offers an answer to this question. We argue that realism about string theory is best understood in terms of epistemic risk, thereby relying on an idea that has been proposed in the context of effective realism.",
+    "authors": [
+      "Richard Dawid",
+      "Roukaya Dekhil"
+    ],
+    "published": "2026-12-14T09:40:18Z",
+    "url": "http://arxiv.org/abs/2612.21843v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.21843v1"
+  },
+  {
+    "title": "SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models",
+    "summary": "Entity alignment foundation models aim to align unseen knowledge graph (KG) pairs by using known seed alignments as anchors. However, existing anchor-conditioned models initialize active anchors uniformly, leaving their heterogeneous structural roles implicit in cross-KG reasoning. To make these roles explicit, we propose R2MP, a relational role-guided message-passing framework that uses query-conditioned role embeddings for anchor initialization and role-pair channels for cross-KG propagation. R2MP clusters all entities in each KG according to their relation-incidence patterns and summarizes each resulting role using a sparse role profile. Role guidance is incorporated at both the representation and propagation levels. At the representation level, a query-conditioned role instantiation module interprets each profile under the current relation context and produces role embeddings for anchor initialization. At the propagation level, a role-pair encoder transforms observed role correspondences into channels for cross-KG message passing. Extensive experiments on 29 EA datasets support the effectiveness and transferability of R2MP across diverse EA settings.",
+    "authors": [
+      "Yuanning Cui",
+      "Zequn Sun",
+      "Wei Hu",
+      "Kexuan Xin",
+      "Yanchun Xie",
+      "Ziniu Chen",
+      "Ming Li",
+      "Daoyong Fu"
+    ],
+    "published": "2026-12-14T06:27:36Z",
+    "url": "http://arxiv.org/abs/2612.21571v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.21571v1"
+  },
+  {
+    "title": "A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning",
+    "summary": "Memory lets an embodied agent that plans with a language model reuse what it learned in earlier tasks. Many memory designs exist, but each has been evaluated with its own agent, model, prompts and tasks, so the effect of the memory itself is hard to isolate. We present an evaluation framework in which only the memory architecture varies, and use it to compare a knowledge graph, a procedural memory and HomeWiki, a structured LLM wiki memory that we propose, on household tasks in text-based ALFWorld. In each of three replicates, a fresh memory learns from 500 training tasks, is frozen, and is tested on 134 tasks in unseen rooms. The knowledge graph and the wiki raise the success rate almost equally, from 11.4% with no memory to about 50%, and most of that gain comes from telling the agent where to look. The procedural memory gains far less. The wiki needs 7.1% of the graph's memory-side model calls to build, and after training a person can find and fix a faulty page by hand.",
+    "authors": [
+      "Raphael Schwalb",
+      "Duleesha Gunaratne",
+      "Lucas Cooper",
+      "Jeremia Yovinus",
+      "Leimin Tian",
+      "Dana Kulić",
+      "Madhawa Perera",
+      "Brandon Matthews",
+      "Kavindie Katuwandeniya"
+    ],
+    "published": "2026-12-14T06:06:01Z",
+    "url": "http://arxiv.org/abs/2612.21549v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.21549v1"
+  },
+  {
+    "title": "Ontology-Guided Memory for Consequence-Aware Visual Task Planning",
+    "summary": "Agentic systems are increasingly used across diverse applications. Among them, memory-augmented agents can retrieve relevant past experience to guide subsequent decisions, yet recalling knowledge and experience does not ensure reliable reasoning about action consequences. We study this challenge in visually grounded, cost-sensitive planning tasks, where recognizing object categories does not imply understanding decision-relevant attributes, and accumulating experience does not guarantee appropriate transfer. Therefore, we propose Ontology-Guided Agent Memory (OntoGAME), which uses a shared ontology to correct visual attributes and index past plans and outcomes by object category and task conditions. Retrieved outcomes calibrate a cost proxy for iterative plan refinement and selection, while new execution outcomes are stored for reuse in later tasks. We also construct PackGAME, a physics-based benchmark with 138,240 configurations that require agents to trade off breakage and urgency-weighted delivery time under capacity constraints. In our experiments, OntoGAME outperforms all seven baselines, achieving a normalized batch score of 53.66% compared with 48.17% for Self-Refine using the same planning model. Iterative refinement further improves the normalized batch score by 2.27 percentage points over using the initial drafts. On our test set, visual attribute correction improves Qwen-VL-8B's score by 13.56 percentage points. These findings show how a shared ontology-guided memory module connects experience recall to consequence-aware planning.",
+    "authors": [
+      "Wending Yan",
+      "Taiyu Jin",
+      "Qisen Wang",
+      "Peilin Zong",
+      "Kaihua Tang"
+    ],
+    "published": "2026-12-14T05:05:51Z",
+    "url": "http://arxiv.org/abs/2612.21501v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.21501v1"
+  },
+  {
+    "title": "Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory",
+    "summary": "Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from leftover related memories. We frame forgetting a fact as cutting every derivation route that reconstructs it, so the smallest deletion cutting them all is a minimum hitting set over those routes. We introduce Uproot, a black-box forgetting framework that discovers hidden inference pathways without pre-defined dependency schemas: it masks memory subsets, uses an adversarial LLM to test fact recoverability, isolates minimal derivation routes, deletes the smallest set blocking all routes, and re-probes until the tested adversary can no longer recover the target, flagging the requests it cannot resolve. We build a benchmark labelling every fact with all its derivation routes and optimal deletion set, evaluate Uproot on a retrieval-faithful vector-store simulation, replicate it on a live agent archival server, and audit native deletion on two knowledge-graph backends. First, the tradeoff between deletion completeness and minimal collateral damage is an artefact of using retrieval relevance as a proxy for logical entailment: greedy deletion by retrieval rank achieves comparable erasure rates but destroys a protected record on nearly one request in four, while Uproot matches completeness and destroys only one protected record. Second, native deletion on the two graph backends we tested left the data in graph storage, so retrieval audits falsely report success while target facts remain accessible via raw database queries. We conclude that redundant inferential links, not retrieval limits, break standard memory deletion, and that erasure should be validated by reconstructability testing rather than retrieval audits.",
+    "authors": [
+      "Muhammad Salman Al Farisi",
+      "Tian Huat Tan"
+    ],
+    "published": "2026-12-14T04:54:33Z",
+    "url": "http://arxiv.org/abs/2612.21492v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.21492v1"
+  },
+  {
+    "title": "LaboroAI at LLMs4OL 2026 Tasks Flagship and Reuse: Less is More for LLM-based Ontology Learning",
+    "summary": "This paper presents team LaboroAI's participation in the LLMs4OL 2026 Challenge, covering the Flagship task (end-to-end ontology learning from text) and the Reuse task (extending a given seed ontology). Both systems share one deliberately simple design: a single LLM call per document, grounded by few-shot exemplars retrieved from the training pool, followed by deterministic symbolic post-processing. We evaluated a range of more complex alternatives, including decomposing the task into specialist passes, LLM self-critique, and ensembling over model and prompt variants, and none outperformed the simple system on held-out data. Our best submissions achieved test exact graph similarity of 0.6440 on the Flagship task and 0.6989 on the Reuse task. We additionally perform a systematic ablation study across both tasks and analyze the remaining error modes.",
+    "authors": [
+      "Xinyi Zhao",
+      "Jiachen Xu"
+    ],
+    "published": "2026-12-14T03:12:59Z",
+    "url": "http://arxiv.org/abs/2612.21402v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.21402v1"
+  },
+  {
+    "title": "The Charité Outcomes Research Repository: An Integrated Real-World Data Framework for Retrospective Studies, Prospective Trials, and Bedside Applications.",
+    "summary": "Clinical real-world data (RWD) from intensive care units (ICUs) and operating rooms (ORs) are dense and granular. These RWD can support a continuous learning cycle, spanning retrospective studies, prospective trials, and bedside applications. Yet, making RWD usable remains slow, complex, and error-prone. We aimed to facilitate the full spectrum of RWD use through an integrated framework: computable clinical concepts (CCCs) with shared tools intended to extract analysis- and artificial intelligence-ready cohorts.",
+    "authors": [
+      "von Wedel Dario",
+      "Thiele Moritz",
+      "Hardenberg Jan-Hendrik",
+      "Felber Julian",
+      "Ramezani Pedram",
+      "Daum Nils",
+      "Grimm Aline M",
+      "Hollerbach Sophie",
+      "Nolte Emil",
+      "Kunz Julius V",
+      "Philipp Susanne",
+      "Hegermann Henriette",
+      "Kronenberg Noel",
+      "Fassbender Finn S",
+      "Grünewald Elias",
+      "Spies Claudia",
+      "Treskatsch Sascha",
+      "Witzenrath Martin",
+      "Eckardt Kai-Uwe",
+      "Mittermaier Mirja",
+      "Balzer Felix"
+    ],
+    "published": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186703/",
+    "pmid": "43186703",
+    "source": "PubMed"
+  },
+  {
+    "title": "A knowledge graph-grounded framework for faithful mechanistic explanation in computational drug repurposing.",
+    "summary": "Computational drug repurposing offers a cost- and time-efficient alternative to de novo drug development, yet existing graph neural network methods produce scalar ranking scores without mechanistic rationale, while large language model-based approaches suffer entity hallucination rates of 25 to 40% in biomedical settings. No existing framework simultaneously achieves high predictive accuracy through structured knowledge graph reasoning and generates faithful, clinician-readable mechanistic explanations grounded in molecular evidence.",
+    "authors": [
+      "Prabanand S C",
+      "Karthiga M",
+      "Dinesh P S",
+      "Shree K Dhana"
+    ],
+    "published": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186569/",
+    "pmid": "43186569",
+    "source": "PubMed"
+  },
+  {
+    "title": "Two geographically distant isolates of the same ribotype of Margalefidinium polykrikoides exhibit comparable acute ichthyotoxicity despite divergent proteomic profiles.",
+    "summary": "Margalefidinium polykrikoides is a widespread ichthyotoxic dinoflagellate triggering destructive harmful algal blooms and extensive marine ecological and economic losses. This work compared the acute ichthyotoxicity and data-independent acquisition (DIA) proteomes of two geographically separated temperate American (MP-A) and tropical Malaysian (MP-M) conspecific strains belonging to the identical American/Malaysian ribotype, to reveal intraspecific molecular divergence. Toxicity bioassays with rotifers and marine medaka demonstrated 100% 24-h mortality at 3000 cells·mL",
+    "authors": [
+      "Shang Lixia",
+      "Wei Ben",
+      "Deng Yunyan"
+    ],
+    "published": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43186505/",
+    "pmid": "43186505",
+    "source": "PubMed"
+  },
+  {
+    "title": "Hierarchical graph attention networks for spatiotemporal congestion prediction in multiregional railway networks.",
+    "summary": "Railway congestion propagates across interconnected stations in spatially asymmetric ways that depend on each station's functional role, yet existing spatiotemporal graph neural networks apply uniform neighbor aggregation that cannot distinguish the disproportionate influence of hub, high-speed, and regular stations. We propose MR-GAT, a Multiregional Graph Attention Network that embeds three forms of railway-specific domain knowledge into the graph learning architecture: a station-hierarchy-aware attention mechanism that conditions spatial influence weights on learnable station-type interaction embeddings; a composite edge weighting scheme that jointly encodes geospatial proximity, service frequency, and historical congestion correlation; and a temporal attention gate that selectively emphasizes periodically informative observations within a 24-hour historical window. The framework is validated on one full year of operational data (January-December 2023) from the Zhengzhou Railway Hub Network, a representative multiregional system in central China comprising 50 stations, 197 track connections, and approximately 36,000 annual service records from the Train Operation Management Information System, spanning urban, suburban, and rural subnetworks with a mean nodal degree of 7.9. On the held-out test period (November 16-December 31, 2023), MR-GAT achieves a mean absolute error (MAE) of 0.078 ± 0.005, root mean square error (RMSE) of 0.095 ± 0.007, and coefficient of determination (R2) of 0.785 ± 0.010, outperforming the strongest spatiotemporal baseline (ASTGCN) by 4.9% in MAE with statistical significance (p < 0.01, Wilcoxon signed-rank test). Performance generalizes consistently across subregions (urban MAE: 0.067, suburban: 0.076, rural: 0.089). Ablation studies suggest that graph structure, station-hierarchy-aware attention, temporal gate, and multi-head processing are among the most influential architectural components, with their removal resulting in MAE degradations of 43.6%, 21.8%, 17.9%, and 11.5%, respectively, with learned attention weights operationally interpretable in terms of known hub-station influence patterns. At an inference latency of 8.9 ms per batch, MR-GAT is computationally compatible with real-time dispatching support, suggesting that principled integration of domain-specific structural knowledge into graph attention architectures is a viable strategy for practical congestion forecasting in heterogeneous railway networks.",
+    "authors": [
+      "Wang Pengyu",
+      "Hang Xiaolan",
+      "Guo Wanqing"
+    ],
+    "published": "2026  ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185987/",
+    "pmid": "43185987",
+    "source": "PubMed"
+  },
+  {
+    "title": "Scalable Deep Multi-view Clustering with Adaptive Neighborhoods Exploration.",
+    "summary": "Deep multi-view clustering (DMVC) integrates complementary information from multiple views to reveal underlying data structures, yet existing methods often suffer from limited scalability for large-scale or dynamically expanding data. To address this, we propose ANGEL (adaptive neighborhoods exploration), a scalable inductive DMVC method. Specifically, ANGEL cascades a view-specific graph neural network (GNN) behind a multi-layer perceptron (MLP): the MLP first extracts deep representations, based on which a batch-wise graph is constructed; the GNN then encodes intra-view sample correlations into structured embeddings. The core idea is to distill the GNN-acquired neighborhood knowledge into the MLP via a maximum mean discrepancy (MMD) alignment between the structured embedding space and the deep representation space, enabling purely feed-forward inference without graph access at test time. Importantly, this distillation is deeply coupled with multi-view information, i.e., the target of alignment is not multiple view-specific deep representations but a consensus representation jointly derived from all views by modeling their semantic consistency; this consensus further back-propagates to enhance intra-view cluster compactness; and inter-view contrastive learning among the structured embeddings explicitly exploits complementary neighborhood information across views. Building on this design, ANGEL supports training on a subset of data and inductive inference on the remainder, ensuring both structural awareness and scalability. Experiments on seven benchmark datasets demonstrate the superiority of ANGEL over state-of-the-art DMVC methods, and scalability studies further validate its effectiveness on newly arriving samples.",
+    "authors": [
+      "Tang Yongqiang",
+      "Chen Rui",
+      "Yuan Ruiwen",
+      "Xie Yuan",
+      "Qu Yuxun",
+      "Zhang Wensheng"
+    ],
+    "published": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43185847/",
+    "pmid": "43185847",
+    "source": "PubMed"
+  },
+  {
+    "title": "The protein FABP4 regulates chicken adipogenesis partly by inducing NRF1 degradation.",
+    "summary": "1. Nuclear Respiratory Factor 1 (NRF1) acts as a pivotal transcriptional controller of mitochondrial activities. Previous studies confirmed that NRF1 suppresses",
+    "authors": [
+      "Cui T",
+      "Zhang A",
+      "Zhang W",
+      "Miao J",
+      "Zhang X",
+      "Yang Q",
+      "Chen H",
+      "Li X",
+      "Huang R",
+      "Zhang L",
+      "Sun F"
+    ],
+    "published": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43182675/",
+    "pmid": "43182675",
+    "source": "PubMed"
+  },
+  {
+    "title": "SPARK-Signal Processing With Adaptive Reconstruction via Knowledge-Aware GNNs.",
+    "summary": "The graph signal processing (GSP) theory analyzes structured data from a variety of fields. Still, existing signal reconstruction algorithms suffer from scalability and adaptability issues, especially in large-scale and dynamic graphs. Classic approaches that use static clustering and spectral analysis are not appropriate for handling time-varying topologies as well as incomplete observations. To tackle these challenges, we present a dynamic graph signal reconstruction framework that integrates GNNs with time-aware representation learning. The method developed includes dynamic scoring of node importance and temporal graph embedding, which allows reconstruction of missing signals as the graph evolves. The proposed framework achieves significant improvement in the reconstruction accuracy over the baseline methods with efficient computational cost, as demonstrated by extensive experiments on real-world datasets. The method is a powerful solution for recovering signals in various applications, including sensor networks, social systems, and biological networks, allowing for scalable and adaptive dynamic graph processing.",
+    "authors": [
+      "Hasan Fahim",
+      "Shirin Najnin Sultana",
+      "Saha Sajeeb",
+      "Sharmin Selina",
+      "Ahammed Tanvir"
+    ],
+    "published": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43147755/",
+    "pmid": "43147755",
+    "source": "PubMed"
+  },
+  {
+    "title": "Multiscale Drug-Cell Interaction Modeling via Hybrid Graph Architectures and Knowledge-Aware Fusion for Drug Synergy Prediction.",
+    "summary": "Accurate prediction of drug combination synergy remains challenging due to the vast combinatorial space and strong cellular context dependency of drug responses. To address these limitations, we present MILSyn, a multimodal interaction learning framework designed to capture multiscale drug-cell interactions through three integrated components: (1) relational modeling of heterogeneous graph structures using a hybrid RGCN-GATv2 architecture, (2) cross-modal fusion of biochemical features spanning SMILES, substructures, 3D conformations, and multiomic profiles, and (3) knowledge-aware reasoning via LLM-derived semantic embeddings. Evaluated on DrugComb and four benchmark data sets, MILSyn consistently outperforms state-of-the-art models, demonstrating robust generalization in cold-start scenarios and notable performance gains under few-shot fine-tuning for rare tumors. Attention-based analyses provide exploratory summaries of gene-, pathway-, and substructure-level features associated with the model's predictions, generating hypotheses for further investigation. By combining scalability with interpretability, MILSyn provides a practical framework for prioritizing candidate drug combinations in precision oncology.",
+    "authors": [
+      "Li Siqi",
+      "Quan Lijun",
+      "Wang Siyuan",
+      "Zhang Guozheng",
+      "Mao Yexuan",
+      "Chen Xiangyu",
+      "Jiang Yelu",
+      "Nie Liangpeng",
+      "Wu Tingfang",
+      "Lyu Qiang"
+    ],
+    "published": "2026 Dec 14",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124648/",
+    "pmid": "43124648",
+    "source": "PubMed"
+  }
+]

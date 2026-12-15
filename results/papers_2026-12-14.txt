@@ -1,0 +1,141 @@
+Ontology 文献追踪报告 - 2026-12-14
+==================================================
+
+共发现 22 篇新论文
+
+--- arXiv (14 篇) ------------------------------
+
+1. An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems
+   作者: Francesco Compagno, Daira Pinto Prieto, Jan-Christoph Kalo, Paul Groth
+   链接: http://arxiv.org/abs/2612.22815v1
+   PDF: https://arxiv.org/pdf/2612.22815v1
+   摘要: Diagnosis has a long and challenging history in AI. It is also of critical importance in the context of maintenance of equipment failures, where sequential diagnosis, identifying root causes through iterative probing of the failed system, is especially difficult as each test changes the information state that determines what to do next. Despite its importance, there is no benchmark designed to evaluate artificial diagnostic assistants for sequential diagnosis. To address this gap, we introduce a...
+
+2. QuERA: LLM-Augmented Selective Noise Detection for Cost-Aware Knowledge Graph Quality Assurance
+   作者: Haji Gul, Piotr Koniusz
+   链接: http://arxiv.org/abs/2612.22469v1
+   PDF: https://arxiv.org/pdf/2612.22469v1
+   摘要: Knowledge graphs (KGs) support many applications, such as question answering, recommendation systems, and retrieval-augmented generation. However, they often contain semantic noise, which refers to incorrect but seemingly reasonable facts (triples). Detecting these errors at scale is difficult because manual verification requires significant time. Although tri-embedding ensembles such as TREND (Tri-embedding Noise Detection) improve automated detection, they have various limitations: (i) they re...
+
+3. CASCADE: Calibration-Aligned, Structure-Aware, Self-Consistent Refinement of Noisy Knowledge Graphs
+   作者: Haji Gul, Piotr Koniusz
+   链接: http://arxiv.org/abs/2612.22468v1
+   PDF: https://arxiv.org/pdf/2612.22468v1
+   摘要: Knowledge graphs (KGs) are contaminated by erroneous triples that degrade downstream tasks such as Knowledge Graph Completion (KGC). Existing LLM-based cleaners rely on a single greedy judgment, accept uncalibrated answers, and refine triples using semantic similarity alone, neglecting uncertainty and graph structure. We propose CASCADE (Calibration-Aligned, Structure-Aware, Self-Consistent Adaptive Detection and rEfinement), a neuro-symbolic framework that (1) aggregates K stochastic self-consi...
+
+4. Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs
+   作者: Seheon Kim, Jaejun Lee, Joyce Jiyoung Whang
+   链接: http://arxiv.org/abs/2612.22311v1
+   PDF: https://arxiv.org/pdf/2612.22311v1
+   摘要: Real-world complex logical query answering (CLQA) requires reasoning over arbitrarily structured existential first-order (EFO) queries on unseen knowledge graphs (KGs). However, existing methods are often restricted to tree-shaped queries or fixed KGs. Moreover, they often rely on link predictors designed to predict a missing entity for a single triplet, making them suboptimal for queries involving multiple atoms that form complex structures. We propose VASIL, the first foundation model for CLQA...
+
+5. Automated Knowledge Graph Construction for Job Recommendation
+   作者: Roan Schellingerhout, Mesut Kaya, Toine Bogers, Francesco Barile, Nava Tintarev
+   链接: http://arxiv.org/abs/2612.22270v1
+   PDF: https://arxiv.org/pdf/2612.22270v1
+   摘要: Graph neural networks (GNNs) have become increasingly popular for job recommendation in recent years, due to their strong ranking performance and ability to incorporate structured and unstructured data. However, these models require graphs as input, which can be costly to create. To alleviate this downside, we introduce a pipeline that makes use of large language models (LLMs) to automatically generate knowledge graphs from textual data. We then train and evaluate a GNN on the graphs generated b...
+
+6. Zero-Shot Fault Diagnosis of an Aircraft Fuel System via Model Context Protocol-Based Knowledge Graph Querying and LLMs
+   作者: Franz Christopher Kunze, Felix Leonhard Janzen, Manjinder Singh, Tom Westermann, Alexander Diedrich 等 9 人
+   链接: http://arxiv.org/abs/2612.22224v1
+   PDF: https://arxiv.org/pdf/2612.22224v1
+   摘要: This paper proposes a hybrid architecture for diagnosing cyber-physical systems that decouples structured symptom extraction from large language model (LLM) based reasoning. A timed automaton and deviation analysis produce severity-scored findings anchored in a knowledge graph combining AutomationML plant topology, Sensor, Observation, Sample, and Actuator/Semantic Sensor Network (SOSA/SSN) observation semantics, and behavioral state descriptions expressed via OpenMath. The LLM accesses this gra...
+
+7. Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models
+   作者: Jaejun Lee, Joyce Jiyoung Whang
+   链接: http://arxiv.org/abs/2612.22051v1
+   PDF: https://arxiv.org/pdf/2612.22051v1
+   摘要: Hyper-relational knowledge graphs (HKGs) effectively represent complex facts. While inferring new knowledge in HKGs is a critical problem, current methods cast it as a simple link prediction, assuming that nearly all entities and relations within a fact are known, leaving only a single blank to be filled. However, this restricted assumption may not hold in real-world scenarios in which multiple, or even all, constituent components of a fact may be missing simultaneously. To bridge this gap, we i...
+
+8. From OWL to Wikibase: Remodelling, Migration and Rule-Based Validation of a Knowledge Graph for Mathematical Models
+   作者: Aurela Shehu, Eloi Ferrer, Thomas Koprucki, Daniel Mietchen, Björn Schembera 等 7 人
+   链接: http://arxiv.org/abs/2612.21995v1
+   PDF: https://arxiv.org/pdf/2612.21995v1
+   摘要: Migrating a formally modelled OWL ontology into Wikidata or another Wikibase instance is often treated as a structural mapping problem: finding Wikibase items and properties, ideally aligned with Wikidata, that correspond to OWL classes and properties. This view overlooks harder challenges that determine whether the migration succeeds: deciding when a relation should become a qualifier rather than a separate statement, remodelling boolean properties as instances of specialized items, and preserv...
+
+9. Epistemic Risk and Realism About String Theory
+   作者: Richard Dawid, Roukaya Dekhil
+   链接: http://arxiv.org/abs/2612.21843v1
+   PDF: https://arxiv.org/pdf/2612.21843v1
+   摘要: Scientific realism about string theory faces the problem that string dualities make it difficult to understand how ontic commitment can be associated with a realist view. In a recent paper, it was suggested to decouple realism about string theory from any endorsement of a particular ontology. To give substance to such a form of realism, one needs to spell out how realism still differs from empiricism. The present paper offers an answer to this question. We argue that realism about string theory ...
+
+10. SameAs Is Not Enough: Relational Role-Guided Message Passing for Entity Alignment Foundation Models
+   作者: Yuanning Cui, Zequn Sun, Wei Hu, Kexuan Xin, Yanchun Xie 等 8 人
+   链接: http://arxiv.org/abs/2612.21571v1
+   PDF: https://arxiv.org/pdf/2612.21571v1
+   摘要: Entity alignment foundation models aim to align unseen knowledge graph (KG) pairs by using known seed alignments as anchors. However, existing anchor-conditioned models initialize active anchors uniformly, leaving their heterogeneous structural roles implicit in cross-KG reasoning. To make these roles explicit, we propose R2MP, a relational role-guided message-passing framework that uses query-conditioned role embeddings for anchor initialization and role-pair channels for cross-KG propagation. ...
+
+11. A Controlled Evaluation of Memory Architectures for Embodied Long-Horizon Planning
+   作者: Raphael Schwalb, Duleesha Gunaratne, Lucas Cooper, Jeremia Yovinus, Leimin Tian 等 9 人
+   链接: http://arxiv.org/abs/2612.21549v1
+   PDF: https://arxiv.org/pdf/2612.21549v1
+   摘要: Memory lets an embodied agent that plans with a language model reuse what it learned in earlier tasks. Many memory designs exist, but each has been evaluated with its own agent, model, prompts and tasks, so the effect of the memory itself is hard to isolate. We present an evaluation framework in which only the memory architecture varies, and use it to compare a knowledge graph, a procedural memory and HomeWiki, a structured LLM wiki memory that we propose, on household tasks in text-based ALFWor...
+
+12. Ontology-Guided Memory for Consequence-Aware Visual Task Planning
+   作者: Wending Yan, Taiyu Jin, Qisen Wang, Peilin Zong, Kaihua Tang
+   链接: http://arxiv.org/abs/2612.21501v1
+   PDF: https://arxiv.org/pdf/2612.21501v1
+   摘要: Agentic systems are increasingly used across diverse applications. Among them, memory-augmented agents can retrieve relevant past experience to guide subsequent decisions, yet recalling knowledge and experience does not ensure reliable reasoning about action consequences. We study this challenge in visually grounded, cost-sensitive planning tasks, where recognizing object categories does not imply understanding decision-relevant attributes, and accumulating experience does not guarantee appropri...
+
+13. Uproot: Black-Box Discovery of Re-Derivation Routes for Fact Forgetting in LLM Agent Memory
+   作者: Muhammad Salman Al Farisi, Tian Huat Tan
+   链接: http://arxiv.org/abs/2612.21492v1
+   PDF: https://arxiv.org/pdf/2612.21492v1
+   摘要: Long-term memory is now standard for LLM agents, but current systems cannot reliably erase requested facts. Deleting records that explicitly state a target fact fails because memory stores redundant, inferentially connected information: removed values can still be deduced from leftover related memories. We frame forgetting a fact as cutting every derivation route that reconstructs it, so the smallest deletion cutting them all is a minimum hitting set over those routes. We introduce Uproot, a bla...
+
+14. LaboroAI at LLMs4OL 2026 Tasks Flagship and Reuse: Less is More for LLM-based Ontology Learning
+   作者: Xinyi Zhao, Jiachen Xu
+   链接: http://arxiv.org/abs/2612.21402v1
+   PDF: https://arxiv.org/pdf/2612.21402v1
+   摘要: This paper presents team LaboroAI's participation in the LLMs4OL 2026 Challenge, covering the Flagship task (end-to-end ontology learning from text) and the Reuse task (extending a given seed ontology). Both systems share one deliberately simple design: a single LLM call per document, grounded by few-shot exemplars retrieved from the training pool, followed by deterministic symbolic post-processing. We evaluated a range of more complex alternatives, including decomposing the task into specialist...
+
+--- PubMed (8 篇) ------------------------------
+
+1. The Charité Outcomes Research Repository: An Integrated Real-World Data Framework for Retrospective Studies, Prospective Trials, and Bedside Applications.
+   作者: von Wedel Dario, Thiele Moritz, Hardenberg Jan-Hendrik, Felber Julian, Ramezani Pedram 等 21 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43186703/
+   PMID: 43186703
+   摘要: Clinical real-world data (RWD) from intensive care units (ICUs) and operating rooms (ORs) are dense and granular. These RWD can support a continuous learning cycle, spanning retrospective studies, prospective trials, and bedside applications. Yet, making RWD usable remains slow, complex, and error-prone. We aimed to facilitate the full spectrum of RWD use through an integrated framework: computable clinical concepts (CCCs) with shared tools intended to extract analysis- and artificial intelligen...
+
+2. A knowledge graph-grounded framework for faithful mechanistic explanation in computational drug repurposing.
+   作者: Prabanand S C, Karthiga M, Dinesh P S, Shree K Dhana
+   链接: https://pubmed.ncbi.nlm.nih.gov/43186569/
+   PMID: 43186569
+   摘要: Computational drug repurposing offers a cost- and time-efficient alternative to de novo drug development, yet existing graph neural network methods produce scalar ranking scores without mechanistic rationale, while large language model-based approaches suffer entity hallucination rates of 25 to 40% in biomedical settings. No existing framework simultaneously achieves high predictive accuracy through structured knowledge graph reasoning and generates faithful, clinician-readable mechanistic expla...
+
+3. Two geographically distant isolates of the same ribotype of Margalefidinium polykrikoides exhibit comparable acute ichthyotoxicity despite divergent proteomic profiles.
+   作者: Shang Lixia, Wei Ben, Deng Yunyan
+   链接: https://pubmed.ncbi.nlm.nih.gov/43186505/
+   PMID: 43186505
+   摘要: Margalefidinium polykrikoides is a widespread ichthyotoxic dinoflagellate triggering destructive harmful algal blooms and extensive marine ecological and economic losses. This work compared the acute ichthyotoxicity and data-independent acquisition (DIA) proteomes of two geographically separated temperate American (MP-A) and tropical Malaysian (MP-M) conspecific strains belonging to the identical American/Malaysian ribotype, to reveal intraspecific molecular divergence. Toxicity bioassays with r...
+
+4. Hierarchical graph attention networks for spatiotemporal congestion prediction in multiregional railway networks.
+   作者: Wang Pengyu, Hang Xiaolan, Guo Wanqing
+   链接: https://pubmed.ncbi.nlm.nih.gov/43185987/
+   PMID: 43185987
+   摘要: Railway congestion propagates across interconnected stations in spatially asymmetric ways that depend on each station's functional role, yet existing spatiotemporal graph neural networks apply uniform neighbor aggregation that cannot distinguish the disproportionate influence of hub, high-speed, and regular stations. We propose MR-GAT, a Multiregional Graph Attention Network that embeds three forms of railway-specific domain knowledge into the graph learning architecture: a station-hierarchy-awa...
+
+5. Scalable Deep Multi-view Clustering with Adaptive Neighborhoods Exploration.
+   作者: Tang Yongqiang, Chen Rui, Yuan Ruiwen, Xie Yuan, Qu Yuxun 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43185847/
+   PMID: 43185847
+   摘要: Deep multi-view clustering (DMVC) integrates complementary information from multiple views to reveal underlying data structures, yet existing methods often suffer from limited scalability for large-scale or dynamically expanding data. To address this, we propose ANGEL (adaptive neighborhoods exploration), a scalable inductive DMVC method. Specifically, ANGEL cascades a view-specific graph neural network (GNN) behind a multi-layer perceptron (MLP): the MLP first extracts deep representations, bas...
+
+6. The protein FABP4 regulates chicken adipogenesis partly by inducing NRF1 degradation.
+   作者: Cui T, Zhang A, Zhang W, Miao J, Zhang X 等 11 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43182675/
+   PMID: 43182675
+   摘要: 1. Nuclear Respiratory Factor 1 (NRF1) acts as a pivotal transcriptional controller of mitochondrial activities. Previous studies confirmed that NRF1 suppresses...
+
+7. SPARK-Signal Processing With Adaptive Reconstruction via Knowledge-Aware GNNs.
+   作者: Hasan Fahim, Shirin Najnin Sultana, Saha Sajeeb, Sharmin Selina, Ahammed Tanvir
+   链接: https://pubmed.ncbi.nlm.nih.gov/43147755/
+   PMID: 43147755
+   摘要: The graph signal processing (GSP) theory analyzes structured data from a variety of fields. Still, existing signal reconstruction algorithms suffer from scalability and adaptability issues, especially in large-scale and dynamic graphs. Classic approaches that use static clustering and spectral analysis are not appropriate for handling time-varying topologies as well as incomplete observations. To tackle these challenges, we present a dynamic graph signal reconstruction framework that integrates ...
+
+8. Multiscale Drug-Cell Interaction Modeling via Hybrid Graph Architectures and Knowledge-Aware Fusion for Drug Synergy Prediction.
+   作者: Li Siqi, Quan Lijun, Wang Siyuan, Zhang Guozheng, Mao Yexuan 等 10 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43124648/
+   PMID: 43124648
+   摘要: Accurate prediction of drug combination synergy remains challenging due to the vast combinatorial space and strong cellular context dependency of drug responses. To address these limitations, we present MILSyn, a multimodal interaction learning framework designed to capture multiscale drug-cell interactions through three integrated components: (1) relational modeling of heterogeneous graph structures using a hybrid RGCN-GATv2 architecture, (2) cross-modal fusion of biochemical features spanning ...
+
