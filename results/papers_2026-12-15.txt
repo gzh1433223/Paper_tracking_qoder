@@ -1,0 +1,87 @@
+Ontology 文献追踪报告 - 2026-12-15
+==================================================
+
+共发现 13 篇新论文
+
+--- arXiv (6 篇) ------------------------------
+
+1. A Structural Depth Ordering of Human and AI Lexicons via Ontological Differentiation: A New Semantics-Based Analytical Framework
+   作者: Pablo Garcia-Cuadrillero, Fabio Revuelta, Jose A. Capitan
+   链接: http://arxiv.org/abs/2612.24619v1
+   PDF: https://arxiv.org/pdf/2612.24619v1
+   摘要: The structural analysis of linguistic corpora typically relies on graph-theoretic and statistical properties (e.g., degree distributions, centrality, clustering), which capture topological organization but miss the semantic depth encoded in compositional definitions. We introduce a complementary approach grounded in formalizing semantic distance, positing that a human lexicon forms a Linguistic Model with a measurable semantic signature revealed through recursive definitional analysis. Using a r...
+
+2. AISS: An Ontology for Aircraft Turnaround Operations and Event Confirmation
+   作者: Aiman Al Masoud, Marco Arazzi, Davide Gabrielli, Antonino Nocera, Matteo Zucchetti
+   链接: http://arxiv.org/abs/2612.24231v1
+   PDF: https://arxiv.org/pdf/2612.24231v1
+   摘要: During aircraft turnaround, airport partners need to know which operations can proceed, which resources they require, and what evidence confirms that their prerequisites have been met. We present the Airport Information Semantic Scheme (AISS), an OWL ontology that represents ground operations, their dependencies and resource requirements, and the sources that report events. Five competency queries returned the expected answers for a synthetic turnaround scenario. A separate comparison across ten...
+
+3. AUB-Wiki: Benchmarking Uncertainty Decomposition in Language Models under Controlled Ambiguity
+   作者: Azza Jenane, Nassim Walha, Florian Buettner
+   链接: http://arxiv.org/abs/2612.24203v1
+   PDF: https://arxiv.org/pdf/2612.24203v1
+   摘要: Uncertainty in Language Model (LM) answers is commonly decomposed into aleatoric uncertainty, arising from ambiguity in the question, and epistemic uncertainty, arising from missing model knowledge. Evaluating such decompositions requires a benchmark on which the two sources can be measured separately. Existing ambiguous-question datasets do not allow this: at best, they provide ground truth for ambiguity, and they lack an independent measure of knowledge difficulty for each clarification, so a ...
+
+4. HistGroup: Decomposing Ranking Gains in Temporal Knowledge Graph Forecasting
+   作者: Kaiyuan Hou, Jiahao Zhong, Hongdan Zheng, Hang Qi, Pei Yin
+   链接: http://arxiv.org/abs/2612.23951v1
+   PDF: https://arxiv.org/pdf/2612.23951v1
+   摘要: In temporal knowledge graph forecasting, even random tie breaking can improve mean reciprocal rank (MRR) under average-rank evaluation. Gains over historical baselines therefore do not establish whether a forecaster can distinguish among candidates that history leaves tied. We introduce HistGroup, a model-agnostic framework for evaluating within-group discrimination via conditional score reassignment. History determines which candidates can exchange scores, while the forecaster determines which ...
+
+5. Certified Wrong: How Knowledge Representation Shapes Cost and Silent Failure Under Drift
+   作者: Shivraj S. Bhatti, Harshal Nahane
+   链接: http://arxiv.org/abs/2612.23811v1
+   PDF: https://arxiv.org/pdf/2612.23811v1
+   摘要: Modern agent stacks compile organizational rules into symbolic verifiers, semantic layers, or ontology gates. On volatile operational rules, keeping those compiled artifacts synchronized with moving upstream systems is hard, and the gap introduces two under-studied behavioral failure modes: verifier complacency and alarm rubber-stamping. Holding one supplier's rules strictly identical across prose, Python, answer-set programming (ASP), and RDF/SHACL, we measure accuracy, upkeep cost, and silent ...
+
+6. LeakAudit: Auditing ML-for-EDA Benchmarks for Stage Leakage, Duplicate Leakage, and Tool-Noise Floors
+   作者: Jeffery Wu
+   链接: http://arxiv.org/abs/2612.23670v1
+   PDF: https://arxiv.org/pdf/2612.23670v1
+   摘要: A gain reported for a learned physical-design predictor can come from the evaluation instead of the model, yet machine learning for electronic design automation has, to our knowledge, no instrument that checks for this. Because the EDA data generator is a staged, re-runnable flow, three such artifacts can be checked mechanically: stage leakage, where a feature postdates the claimed prediction stage; duplicate leakage, where identical inputs fall on both sides of a split; and noise-floor violatio...
+
+--- PubMed (7 篇) ------------------------------
+
+1. Systematic biological opportunity mapping for biomimetics: A phylogenetically informed functional atlas.
+   作者: Zhang Jindong, Baeckens Simon, Van Damme Raoul, Wommer Kirsten, Wanieck Kristina
+   链接: https://pubmed.ncbi.nlm.nih.gov/43192194/
+   PMID: 43192194
+   摘要: Biomimetics translates biological strategies into technical solutions, but its biology-push approach remains shaped by organisms that happen to attract attention. Motivated by convergent-evolution thinking, we ask whether phylogenetic mapping of recurrent functional strategies can provide a more systematic starting point for biological exploration. We developed a functional-domain-anchored atlas for two pilot domains,...
+
+2. ActiveMel-KG: Executable Temporal Validity and Knowledge-Guided Agentic Reasoning for Auditing MAPK-Inhibitor Prognosis in Advanced Melanoma.
+   作者: Wang Xue, Gan Yichuan, Zeng Huijing, Su Yin, Peng Yawen 等 9 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43192011/
+   PMID: 43192011
+   摘要: Retrospective oncology studies routinely assert that post-treatment information was excluded, but the assertion is rarely executable. On MelanoDB, a public resource of 417 patients across nine cohorts of advanced melanoma treated with MAPK inhibitors, nearly half of the molecular records postdate the treatment decision. We make the exclusion executable and audit what it is worth. ActiveMel-KG couples an OWL 2 RL temporal oncology ontology to an 18-shape SHACL graph, validated at runtime inside a...
+
+3. Multi-Endpoint Toxic Effects of Acetyl Hexamethyl Tetralin (AHTN) and Its Potential Mechanisms in Caenorhabditis elegans.
+   作者: Zhou Xuanze, Hu Lifan, Ren Yingying, Liang Cancan, Li Liane 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43191493/
+   PMID: 43191493
+   摘要: Acetyl hexamethyl tetralin (AHTN), a synthetic musk with high environmental persistence and bioaccumulation potential, poses ecological and human health risks. Using Caenorhabditis elegans as a model, we investigated AHTN toxicity and potential mechanisms. Exposure to 0.025-25 mg/L AHTN significantly reduced lifespan, inhibited growth, and impaired reproduction. AHTN increased lipofuscin accumulation, reactive oxygen species (ROS) levels, and apoptosis. Behavioral assays showed decreased locomot...
+
+4. Toward Precision Connectomics: Individualized Parcellation Provides More Reliable and Behaviorally Relevant Brain Network Representations.
+   作者: Yang Chengxiao, Qian Li, Li Jialu, Wu Hongzhou, Biswal Bharat B 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43177714/
+   PMID: 43177714
+   摘要: Inter-individual variability in cortical functional architecture necessitates individualized brain parcellation to improve functional connectivity analysis and behavioral prediction accuracy. In this study, we systematically compared five individualized parcellation methods-the simple linear iterative clustering (SLIC), the homologous functional regions mapping (HFR), the group prior individual parcellation (GPIP), the multi-session hierarchical Bayesian model (MSHBM), and the multiscale brain p...
+
+5. Integration of publicly available datasets reveals pesticide-associated genetic variation in a wild non-target animal.
+   作者: Scholier Tiffany, Guignard Daniel, Kosnik Marissa B
+   链接: https://pubmed.ncbi.nlm.nih.gov/42906802/
+   PMID: 42906802
+   摘要: Pesticide use is ubiquitous. While pesticide resistance in target species such as insects is a well-known phenomenon, it is less known how pesticide exposures affect the genetics of non-target species. Here, we demonstrate the research value of integrating existing datasets to study the relationship between chemicals and biodiversity from the genetics perspective by analyzing spatial pesticide concentration data and genetic data from Europe that were not initially generated for toxicological pur...
+
+6. Proteomic insights into the mechanism of atmospheric cold plasma in reducing muscle protein degradation in Pacific white shrimp (Litopenaeus vannamei) during cold storage.
+   作者: Miao Wenhua, Lu Huiqi, Tang Lingling, Wang Yihong, Hatab Shaimaa 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/42874398/
+   PMID: 42874398
+   摘要: This study investigated the effectiveness of atmospheric cold plasma (ACP) treatments at different voltages (10-50 kV) in mitigating muscle protein degradation and maintaining the quality of Pacific white shrimp (Litopenaeus vannamei) during refrigerated storage at 4 °C. Shrimp samples were treated with ACP at various voltages, and physicochemical indices, including trichloroacetic acid (TCA)-soluble peptides, acid-soluble nitrogen (ASN), and free amino acid (FAA) contents, were monitored throug...
+
+7. Identification of common heme-coordinating polymorphisms in human intracellular and secreted proteomes.
+   作者: Tsiftsoglou Stefanos A, Tsiftsoglou Asterios S
+   链接: https://pubmed.ncbi.nlm.nih.gov/42777977/
+   PMID: 42777977
+   摘要: Heme (Iron II-Protoporphyrin IX) is the pigment of life among all organisms and as a prosthetic group in hemoproteins contributes to vital multifunctional processes. In plasma, free heme is scavenged by hemopexin, albumin and several other heme-binding proteins (HeBPs). Based on our earlier identification of human intracellular HeBPs with putative heme-binding motifs (HBMs) that exhibit pathology-associated encoded genetic variations, we expanded our efforts to cover hundreds of additional catal...
+
