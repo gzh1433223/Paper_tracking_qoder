@@ -1,0 +1,78 @@
+[
+  {
+    "title": "Semantic Layer in Health Care: 2 Decades of Evolving Semantic Health Data Infrastructure at a Swiss University Hospital.",
+    "summary": "Health data from individual hospitals are often inconsistently cataloged, stored in legacy systems, difficult to reuse, and exposed to changes. This viewpoint represents the experiences of authors working at a Swiss university hospital. It draws on 2 decades of institutional experience in semantic interoperability, clinical data warehousing, governance, and clinical information system transformation. Its aim is to share these experiences with institutions beginning or extending similar work. The article addresses both management involved in policy development and professionals working on the management of terminology. A semantic layer is not a single tool, standard, or project. It is a governed infrastructure that must be developed in parallel with institutional strategy, national requirements, policy developments, system migrations, and needs of clinical staff and researchers. Using a demonstrator project and a broader university hospital's journey as local examples, we show, from the perspective of 1 institution, how complex standards interact in real-world health care and how they can support findable, accessible, interoperable, and reusable (FAIR) data. The key message is that sustainable interoperability requires balance between standards, architecture, governance, and organizational commitment. Moreover, semantic work must be maintained over time as systems, standards, and regulations change.",
+    "authors": [
+      "Triep Karen",
+      "Endrich Olga"
+    ],
+    "published": "2026 Dec 16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198020/",
+    "pmid": "43198020",
+    "source": "PubMed"
+  },
+  {
+    "title": "Brain Glycoproteome-Wide Analysis of Associations With Decline in Different Cognitive Abilities in Older Adults.",
+    "summary": "Post-translational modifications of proteins may be related to cognitive decline. This study examined whether distinct glycopeptiforms are associated with longitudinal decline in specific cognitive abilities.",
+    "authors": [
+      "Schnaider Beeri Michal",
+      "Levin Yishai",
+      "Morgenstern David",
+      "Klein Hans-Ulrich",
+      "Tickotsky Nili",
+      "Wolf-Levy Hila",
+      "Cooper Itzik",
+      "Seyfried Nicholas",
+      "Uribarri Jaime",
+      "Zammit Andrea R",
+      "Bennett David A",
+      "Yu Lei",
+      "Buchman Aron S"
+    ],
+    "published": "2027 Jan 12",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43198013/",
+    "pmid": "43198013",
+    "source": "PubMed"
+  },
+  {
+    "title": "Distributed Prescribed-Time Formation Control for Multiagent Systems Under Actuator Faults and Directed Communication Graphs.",
+    "summary": "This article addresses the distributed prescribed-time formation control problem for nonlinear multi-agent systems in the presence of uncertain actuator faults and directed communication topologies. First, a distributed observer is designed for each follower to accurately estimate the leader's states using local neighborhood state information. Subsequently, a distributed formation control protocol is developed based on a novel extended Lyapunov stability lemma for prescribed-time convergence. In contrast to existing prescribed-time fault-tolerant formation strategies-which generally depend on undirected communication graphs or prior knowledge of actuator fault bounds or can only ensure bounded formation errors-the proposed approach guarantees exact zero-error formation as the operation time approaches the prescribed time under directed graphs and uncertain fault conditions. Both theoretical analysis and numerical simulations confirm the effectiveness of the proposed method.",
+    "authors": [
+      "Su Jie",
+      "Wen Changyun",
+      "Song Yongduan"
+    ],
+    "published": "2026 Dec 16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197795/",
+    "pmid": "43197795",
+    "source": "PubMed"
+  },
+  {
+    "title": "Medication Recommender Systems for Personalized Prescribing: Systematic Review and Critical Appraisal.",
+    "summary": "Medication-related harm affect approximately 9% of patients globally, making safe prescribing a critical clinical challenge. Medication recommender systems (MRSs) have emerged as a promising tool to assist clinicians, yet their methodological quality and clinical readiness remain uncharacterized.",
+    "authors": [
+      "Zhao Chao",
+      "Abu-Hanna Ameen",
+      "Vagliano Iacopo"
+    ],
+    "published": "2026 Dec 16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197718/",
+    "pmid": "43197718",
+    "source": "PubMed"
+  },
+  {
+    "title": "Umbilical cord plasma cholinesterase activity and birth weight in newborns delivered by mothers engaged in horticulture activities and those not engaged in agricultural activities.",
+    "summary": "There is limited knowledge regarding the potential adverse health effects of prenatal exposure to pesticides, particularly organophosphates, which act as cholinesterase inhibitors. Previous studies have reported a significantly increased risk of low birth weight among newborns of mothers engaged in agricultural work during pregnancy. This study aimed to investigate whether the umbilical cord blood of newborns of horticultural workers exhibits reduced plasma cholinesterase activity, whether these newborns present with low birth weight in comparison to non-agricultural workers, and whether suppressed umbilical cord plasma cholinesterase activity is associated with low birth weight.",
+    "authors": [
+      "Olirk Baldwina Tita",
+      "Mamuya Simon Henry",
+      "Tjalvin Gro",
+      "Moen Bente Elisabeth",
+      "Ngowi Aiwerasia Vera"
+    ],
+    "published": "2026 Dec 16",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43197085/",
+    "pmid": "43197085",
+    "source": "PubMed"
+  }
+]
