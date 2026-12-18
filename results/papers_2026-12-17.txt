@@ -1,0 +1,19 @@
+Ontology 文献追踪报告 - 2026-12-17
+==================================================
+
+共发现 2 篇新论文
+
+--- PubMed (2 篇) ------------------------------
+
+1. Beyond prediction: Toward explainable protein function annotation with ESM-2 and gradient-based saliency mapping.
+   作者: Esfandabadi Vahidodin Moghimi, Roknabadi Saeedeh Akbari, Koohi Somayyeh
+   链接: https://pubmed.ncbi.nlm.nih.gov/43204566/
+   PMID: 43204566
+   摘要: Predicting protein function from sequence is a central problem in computational biology. Although deep learning has advanced predictive accuracy, most models remain difficult to interpret, offering little insight into which residues drive a given functional prediction. We present a framework that jointly addresses performance and interpretability. First, protein sequences are encoded with embeddings from the ESM-2 protein language model and processed by a hybrid convolutional neural network (CNN...
+
+2. Associaion Between Circulating Amino Acids and Childhood Obesity: A Systematic Review and Meta-Analysis.
+   作者: Si Yingli, Zhang Tingting, Wang Xiangyu
+   链接: https://pubmed.ncbi.nlm.nih.gov/40304146/
+   PMID: 40304146
+   摘要: The aim of this systematic review and meta-analysis was to synthesize the existing recent literature to clarify the role of amino acids (AAs) as potential indicators or contributors to childhood obesity. The study followed the PRISMA 2020 guidelines. A comprehensive search was conducted across multiple electronic databases, including PubMed, Cochrane Library, Embase, Web of Science, Google Scholar, Semantic Scholar, and ResearchRabbit, using relevant keywords such as “childhood obesity,” “amino ...
+
