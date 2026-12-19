@@ -1,0 +1,127 @@
+[
+  {
+    "title": "Stigmasterol inhibits cervical cancer cell proliferation and invasion by upregulating PPARG signaling.",
+    "summary": "Cervical cancer remains the leading cause of cancer-related deaths in women worldwide, and low-toxicity natural products are an important source of new anti-cancer drugs. Stigmastol is a plant-derived sterol that has shown potential anti-cancer effects, but its role and underlying mechanisms in cervical cancer are still unclear. This study utilized network pharmacology and experimental verification to reveal the therapeutic effect and mechanism of stigmasterol on cervical cancer, providing an important theoretical basis for the treatment and prevention of cervical cancer. Network pharmacology was applied to identify stigmasterol-related targets and cervical cancer-associated genes from TCMSP, GeneCards, and TTD databases. Overlapping targets were subjected to protein-protein interaction (PPI) network analysis, Gene Ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) enrichment analyses, and molecular docking validation. Functional assays, including cell proliferation, apoptosis, migration, and invasion assays, as well as RT-qPCR and Western blotting, were conducted to experimentally verify the predicted targets. Forty-seven candidate targets of stigmasterol were identified, with PPI analysis highlighting AKT1, TNF-α, PPARG, and ESR1 as hub nodes. Molecular docking revealed strong binding affinities of stigmasterol to these proteins. Enrichment analyses suggested that stigmasterol acts through cancer-related pathways, including TNF, IL-17, and NF-κB signaling. In vitro experiments demonstrated that stigmasterol significantly inhibited proliferation, migration, and invasion of HeLa cells, while promoting apoptosis. Mechanistically, stigmasterol upregulated PPARG expression, thereby suppressing cervical cancer cell activity. This integrative study indicates that stigmasterol inhibits cervical cancer cell proliferation and invasion by upregulating PPARG expression and transcriptional activity. These findings identify PPARG as a key mediator of stigmasterol's anticancer effects and suggest that targeting PPARG may be a viable strategy for cervical cancer therapy.",
+    "authors": [
+      "Shi Ying",
+      "Liu Ying",
+      "Min Xiaoli",
+      "Yang Lijuan",
+      "Cai Zheng",
+      "He Shimei",
+      "Qi Ruihan",
+      "Ju Shiyuan",
+      "Zhang Yasha"
+    ],
+    "published": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43210287/",
+    "pmid": "43210287",
+    "source": "PubMed"
+  },
+  {
+    "title": "MR-KG: A knowledge graph of Mendelian randomization evidence powered by large language models.",
+    "summary": "The exponential growth of Mendelian randomization (MR) literature has created challenges for systematically organising and synthesising evidence, with key information fragmented across heterogeneous publications. We present MR-KG, a knowledge graph resource using large language models (LLMs) to systematically extract and structure published MR evidence at scale.",
+    "authors": [
+      "Liu Yi",
+      "Burton Joshua",
+      "Gatua Winfred",
+      "Hemani Gibran",
+      "Gaunt Tom R"
+    ],
+    "published": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209866/",
+    "pmid": "43209866",
+    "source": "PubMed"
+  },
+  {
+    "title": "[Sexuality: reflections on a possibility of understanding in light of Heideggerian ontology].",
+    "summary": "The aim of this article is to discuss the understanding of sexuality as an existential in light of Heideggerian phenomenology, in which an existential is any structure that is essentially constitutive of existence. The course of this discussion is the articulation of such understanding with studies on female aging, developed through reflections on corporeality and sexuality in older women. Thus, this is a theoretical discussion article, in which possible intersections between Heidegger's phenomenology and other perspectives will be explored, such as those of Butler and Beauvoir. Based primarily on the Zollikon Seminars, we understand sexuality as a dimension of corporeality, revealed in the Dasein's relationship with its body and with others, through pleasurable touches or memories of such experiences. This study points out that it is not possible to think about care approaches in the field of health and aging without considering sexuality, since it is an integral part of the entire course of existence, with its diverse possibilities of expression. Therefore, this article contributes to the improvement of healthcare for older women by fostering discussions that support professional approaches aligned with the multifaceted nature of aging-related issues.",
+    "authors": [
+      "França Amanda Karênina Galvão de",
+      "Azevedo Ana Karina Silva"
+    ],
+    "published": "2026  ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209712/",
+    "pmid": "43209712",
+    "source": "PubMed"
+  },
+  {
+    "title": "Physicians' perspectives on artificial intelligence in the Turkish healthcare system: An STS-informed qualitative study.",
+    "summary": "Drawing on 56 in-depth interviews with physicians from 27 specialties in Turkey, this study addresses a critical gap in existing scholarship. Although physicians' perspectives are central to understanding how artificial intelligence (AI) is negotiated in clinical contexts, most of the literature remains technologically deterministic or confined to certain geographies and healthcare systems. Adopting a critical Science and Technology Studies (STS) perspective, the study examines how physicians perceive their professional autonomy in relation to three interconnected concerns about responsibility for algorithmic decisions and recommendations, the datafication of healthcare, and the risks of devaluation, displacement and deskilling if AI becomes embedded in clinical decision making. The results are presented in four key themes. First, across specialty variations, physicians share a striking belief that they will be held responsible by default for AI-backed decisions in which they had no involvement. Second, participants view AI's potential integration into clinical practice as intensifying the threats of devaluation, deskilling, and displacement. While participants broadly rejected the notion of total AI replacement, specialty-based variations emerged in the intensity and nature of replacement concerns across laboratory, surgical, and internal medicine domains. Third, participants engage in boundary work to protect their professional autonomy against AI by highlighting experiential, affective, embodied, and cultural dimensions of clinical ontology as irreplaceable by AI. Finally, while physicians acknowledge AI's rapid and inevitable growth, they develop an adaptation strategy in which they collaborate with AI in clinical tasks while preserving their professional agency and control. Findings demonstrate that professional autonomy is actively renegotiated, shaped fundamentally by specialty-based differences in how clinical knowledge, tasks, and the core practice of medicine are understood and enacted within the Turkish healthcare context.",
+    "authors": [
+      "Kart Elife",
+      "Adaş Emin Baki",
+      "Aydemi̇r Mücahit"
+    ],
+    "published": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209077/",
+    "pmid": "43209077",
+    "source": "PubMed"
+  },
+  {
+    "title": "Informing target combinations in multispecific antibodies through a dynamic traceable patent landscape.",
+    "summary": "Multispecific antibodies are an increasingly used therapeutic format, and the targets selected are among the main determinants of their pharmacology. Patent databases allow document retrieval, and patent landscapes rank targets or assignees, but neither provides a standardized view at the level of target combinations. To fill this gap, we curated 20,347 publications from 1,850 core patent families and standardized 947 molecular target combinations involving 462 targets, with a cutoff of 1 June 2026. The distribution of target combinations is strongly uneven: 71.8% of the 947 target combinations were represented by a single patent family, whereas only 2.6% were linked to at least 10 families. Diversification of target combinations continued in two directions: horizontal, as the range of mechanisms and target functions widened over time; and vertical, as frequently used targets - including CD3, PD-L1, and PD-1 - were combined with new partners. We further integrated the curated evidence into MsAb-PatKG, a publicly accessible knowledge graph and reporting system (https://msab-patkg.org/). The platform enables users to compare precedents, examine sparsely represented target combinations, and evaluate target-combination strategies against the patent documents behind each summary.",
+    "authors": [
+      "Wang Mengyang",
+      "Cai Hong",
+      "Scherngell Thomas",
+      "Hu Yuanjia"
+    ],
+    "published": "2027 Dec ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43209001/",
+    "pmid": "43209001",
+    "source": "PubMed"
+  },
+  {
+    "title": "[Folic acid deficiency affects DNA 6mA methylation and neurodevelopment-related gene expression in embryonic stem cells].",
+    "summary": "To comprehensively investigate the genome-wide alterations and the subsequent regulation of key pathway genes within mouse embryonic stem cells (mESCs) under defined folate- deficient conditions, thereby establishing a mechanistic theoretical foundation for understanding the embryonic developmental abnormalities induced by folic acid deficiency.",
+    "authors": [
+      "Fu Y",
+      "He X",
+      "Wang S"
+    ],
+    "published": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43200743/",
+    "pmid": "43200743",
+    "source": "PubMed"
+  },
+  {
+    "title": "Predicting Anticancer Peptides by Weighted Integration of Enhanced Structural Descriptors and ESM3-Based Semantic Representations with Multi-Scale Temporal Convolutional Networks.",
+    "summary": "Cancer remains a major global health concern and poses serious risks to humans. Conventional cancer therapies and laboratory-based approaches have been widely adopted; however, their high cost and associated side effects limit their overall effectiveness. Over the past decade, significant progress has been made in cancer treatment using anticancer peptides (ACPs), which offer a promising alternative for developing safer and more reliable therapies with minimal side effects. In this study, we propose an efficient computational model, pAntiCPs-ESM3, to accurately predict ACP samples. The input peptide sequences were transformed into a 2D structural matrix using RECM-based residual embedding. Subsequently, the generated RECM matrices were further processed using LPQ and DWT to produce new feature descriptors, namely RECM-LPQ and RECM-DWT. In addition, an ESM3-based protein language model was employed to extract contextual and semantic features. The extracted descriptors were integrated using differential evolution-based weighted feature fusion to form a multimodal representation. To further enhance performance, a two-tier feature selection technique was employed to select the optimal informative feature set. Finally, a multi-scale temporal convolution network (MsTCN) was trained using the optimized feature set. Our proposed pAntiCPs-ESM3 model achieved a training accuracy of 94.43% and an AUC of 0.98. To examine generalization performance, the model was tested on two independent datasets, achieving improved testing accuracies of approximately 9% and 5% for Ind-I and Ind-II, respectively. The generalized efficacy and stability of the pAntiCPs-ESM3 predictor highlight its potential as a valuable web server in academic research, diagnosis, and treating cancer diseases. Additionally, we provide a user-friendly web server of pAntiCPs-ESM3, which is available at https://panticpsesm3.pythonanywhere.com/, and code and datasets are available at https://github.com/shahidawkum/pAntiCPs-ESM3.",
+    "authors": [
+      "Raza Ali",
+      "Akbar Shahid",
+      "Zou Quan",
+      "Alghamdi Wajdi",
+      "Ahmad Arshad",
+      "Xu Lei"
+    ],
+    "published": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43152547/",
+    "pmid": "43152547",
+    "source": "PubMed"
+  },
+  {
+    "title": "Gonadal PIP-seq reveals genes with enriched expression during germ cell development and sexual differentiation in sea lamprey (Petromyzon marinus Linnaeus).",
+    "summary": "The sea lamprey (Petromyzon marinus Linnaeus) is an extant jawless vertebrate that remains sexually labile in the larval stage. Their gonad contains bipotential, female, and male germ cells before metamorphosis. To examine the genetic programs during germ cell development and differentiation, we profiled transcriptomes of dissociated gonadal cells from larvae and metamorphosed transformers (sex determined) using fluorescence-activated cell sorting (BD FACSAria IIu) and PIPseq™ (Fluent BioSciences/Illumina). The detected primordial germ cells exhibited genes enriched in cell fate commitment, cellular response to lipopolysaccharide, protein folding, and regulation of gene expression and RNA splicing. The female germ cells we assessed differentially expressed aep1, cuzd1, s100a1, and zp genes from multiple loci. Pseudotime trajectory and Gene Ontology analyses of genes changing along the female differentiation pathway revealed enrichment in genes involved in the binding of sperm to the zona pellucida, egg coat formation, prevention of polyspermy, and positive regulation of acrosome reaction. On the other hand, genes enriched in the male differentiation pathway were involved in cell cycle; DNA replication and repair; transcription and mRNA splicing; rRNA maturation, ribosome assembly, and translation; and protein folding, modification, and catabolism. Sea lamprey germ cell development likely requires numerous genes that regulate germ cell specification and differentiation.",
+    "authors": [
+      "Chung-Davidson Yu-Wen",
+      "Hickey Stephanie L",
+      "Bernard Matthew P",
+      "Sarasamma Sreeja",
+      "Amato Ciro",
+      "Estermann Martin",
+      "Kimmel Jacob",
+      "Gorman Lily",
+      "Buchinger Tyler J",
+      "Idalski Braden A",
+      "Johnson Nicholas S",
+      "Yao Humphrey Hung-Chang",
+      "Li Weiming"
+    ],
+    "published": "2026 Dec 18",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43070185/",
+    "pmid": "43070185",
+    "source": "PubMed"
+  }
+]
