@@ -1,0 +1,33 @@
+[
+  {
+    "title": "MCFF-DDIE: a multi-channel feature fusion model for predicting drug-drug interaction events.",
+    "summary": "Our multi-channel feature fusion model for predicting drug-drug interaction events (MCFF-DDIE) integrates TrimNet embeddings with biomedical knowledge graph features. With matched Morgan fingerprints and no auxiliary inputs, it improved multilabel average precision (AP) and area under the receiver operating characteristic curve over a parameter-matched multilayer perceptron and an adapted multimodal deep learning model (DDIMDL). Differences from adapted multi-source drug fusion with self-attention (MDF-SA-DDI) were nonsignificant. Target-filtered auxiliary events improved AP given other known events for the same pair. Under scaffold separation, structure-only models outperformed MCFF-DDIE on AP.",
+    "authors": [
+      "Yang Xiaobo",
+      "Zou Changyuan",
+      "Chen Shuxu",
+      "Zhong Zhaoqian",
+      "Wei Xiaopeng"
+    ],
+    "published": "2026 Dec 20",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43217736/",
+    "pmid": "43217736",
+    "source": "PubMed"
+  },
+  {
+    "title": "4D-GVA: a global 4D graph volume attention framework for adaptive stereo matching in optical imaging applications.",
+    "summary": "Current learning-based stereo matching approaches usually integrate 4D cost volumes across different layers using a fixed and equiprobable strategy based on local convolutional operations. However, these approaches often fail to adaptively differentiate the significance of key cost information across layers and struggle to adequately aggregate global contextual information. In stereo matching, such limitations often result in inaccurate depth perception under challenging illumination or reflective conditions. Inspired by the global relational modeling capability of graph structures, we propose a novel 4D graph volume attention (4D-GVA) framework, to our knowledge, to adaptively aggregate multi-layer 4D cost volumes beyond fixed local connections. Specifically, we first map the multi-layer 4D cost volumes into separate front and back non-Euclidean channel graphs, treating channels as nodes while preserving their disparity profiles through spatial-only squeezing. Second, we design a bidirectional graph-based cross-interaction mechanism that enables the exchange of complementary 4D cost information between the front and back graphs. Combined with intra-layer self-aggregation, this mechanism captures global channel relationships within and across layers and learns attention weights to adaptively fuse coarse and refined cost volumes. Consequently, the proposed 4D-GVA can globally and adaptively leverage multi-layer 4D cost volumes, which encapsulate essential information from different perspectives, to achieve more accurate stereo matching. Finally, 4D-GVA is integrated into a stereo matching framework, and experimental results demonstrate strong performance on KITTI 2012/2015 and generalization ability on Middlebury Stereo Evaluation.",
+    "authors": [
+      "Feng Qianglong",
+      "Wang Xiaofeng",
+      "Yu Jun",
+      "Qi Tingfeng",
+      "Long Chenxi",
+      "Sun Baoguang"
+    ],
+    "published": "2026 Dec 20",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43191579/",
+    "pmid": "43191579",
+    "source": "PubMed"
+  }
+]

@@ -1,0 +1,19 @@
+Ontology 文献追踪报告 - 2026-12-20
+==================================================
+
+共发现 2 篇新论文
+
+--- PubMed (2 篇) ------------------------------
+
+1. MCFF-DDIE: a multi-channel feature fusion model for predicting drug-drug interaction events.
+   作者: Yang Xiaobo, Zou Changyuan, Chen Shuxu, Zhong Zhaoqian, Wei Xiaopeng
+   链接: https://pubmed.ncbi.nlm.nih.gov/43217736/
+   PMID: 43217736
+   摘要: Our multi-channel feature fusion model for predicting drug-drug interaction events (MCFF-DDIE) integrates TrimNet embeddings with biomedical knowledge graph features. With matched Morgan fingerprints and no auxiliary inputs, it improved multilabel average precision (AP) and area under the receiver operating characteristic curve over a parameter-matched multilayer perceptron and an adapted multimodal deep learning model (DDIMDL). Differences from adapted multi-source drug fusion with self-attenti...
+
+2. 4D-GVA: a global 4D graph volume attention framework for adaptive stereo matching in optical imaging applications.
+   作者: Feng Qianglong, Wang Xiaofeng, Yu Jun, Qi Tingfeng, Long Chenxi 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43191579/
+   PMID: 43191579
+   摘要: Current learning-based stereo matching approaches usually integrate 4D cost volumes across different layers using a fixed and equiprobable strategy based on local convolutional operations. However, these approaches often fail to adaptively differentiate the significance of key cost information across layers and struggle to adequately aggregate global contextual information. In stereo matching, such limitations often result in inaccurate depth perception under challenging illumination or reflecti...
+
