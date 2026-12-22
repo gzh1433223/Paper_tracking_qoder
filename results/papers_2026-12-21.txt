@@ -1,0 +1,25 @@
+Ontology 文献追踪报告 - 2026-12-21
+==================================================
+
+共发现 3 篇新论文
+
+--- PubMed (3 篇) ------------------------------
+
+1. Neural representations supporting reuse of abstract structural knowledge in humans.
+   作者: Luettgau Lennart, Chen Nan, Erdmann Tore, Veselic Sebastijan, Kurth-Nelson Zeb 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43222303/
+   PMID: 43222303
+   摘要: A human ability to adapt to the dynamics of novel environments relies on abstracting and generalizing from past experiences. Previous research has focused on generalization from isolated sequential processes, but how humans adapt to the complex dynamics governing much of everyday experience remains unclear. Here, using a sequence-learning task based on graph factorization and simultaneous magnetoencephalography recordings, we ask whether reuse of experiential 'building blocks' is reflected in ne...
+
+2. Deep Phenotyping and Updates on CTCF-Related Disorder.
+   作者: Mathwig Jenna, Garber Kathryn, Wang Hsiao-Lin, de Morales Hannah Gabriela Valverde, Rosen Ami R 等 9 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43219296/
+   PMID: 43219296
+   摘要: CTCF-related disorder (CRD) is a rare, autosomal dominant neurodevelopmental disorder caused by pathogenic variants in the CTCF gene. Since 2013, 127 individuals with CTCF variants have been reported. The broad phenotypic spectrum, including substantial inter- and intrafamilial variability, has made genotype-phenotype correlations difficult to establish, highlighting the need for further characterization of the clinical spectrum. We accomplished this with a detailed medical questionnaire that in...
+
+3. Regulatory role of AMPH in type 2 diabetes-related acute ocular inflammation: animal model and clinical relevance studies.
+   作者: Guo Zhe, Liu Jiangying, Tao Xiaomeng, Zhang Shengjuan
+   链接: https://pubmed.ncbi.nlm.nih.gov/43218430/
+   PMID: 43218430
+   摘要: Diabetes mellitus (DM) is the most prevalent chronic disease worldwide, with China having the highest incidence rate. DM is classified into type 1 diabetes mellitus (T1DM) and type 2 diabetes mellitus (T2DM). Over 90% of diabetes cases are T2DM, which can cause damage to multiple organs, with ocular tissue being one of the most affected. This study investigates key regulatory genes involved in acute ocular inflammation in T2DM, aiming to provide effective treatment strategies for diabetic ocular...
+

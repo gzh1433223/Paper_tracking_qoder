@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Neural representations supporting reuse of abstract structural knowledge in humans.",
+    "summary": "A human ability to adapt to the dynamics of novel environments relies on abstracting and generalizing from past experiences. Previous research has focused on generalization from isolated sequential processes, but how humans adapt to the complex dynamics governing much of everyday experience remains unclear. Here, using a sequence-learning task based on graph factorization and simultaneous magnetoencephalography recordings, we ask whether reuse of experiential 'building blocks' is reflected in neural representations that could support inference and generalization. Behavioral results were consistent with participants decomposing task experience into subprocesses, both abstracting dynamical structure away from their sensory specifics, and reusing these in a new task environment. Neurally, this was accompanied by a learning-induced, condition-specific increase in similarity among stimuli with shared structural roles in abstract subprocesses across distinct task phases. Consistent with this, a complementary decoding analysis showed enhanced neural decodability across contexts for stimuli sharing structural transition types, specifically when prior experience included the relevant graph structure. Decoding strength for these role representations was positively related to behavioral success in reuse of subprocess knowledge, a relationship that will require independent replication. The findings provide neural evidence suggesting that abstract role representations contribute to the reuse of experience within new contexts.",
+    "authors": [
+      "Luettgau Lennart",
+      "Chen Nan",
+      "Erdmann Tore",
+      "Veselic Sebastijan",
+      "Kurth-Nelson Zeb",
+      "Moran Rani",
+      "Dolan Raymond J"
+    ],
+    "published": "2026 Dec 21",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43222303/",
+    "pmid": "43222303",
+    "source": "PubMed"
+  },
+  {
+    "title": "Deep Phenotyping and Updates on CTCF-Related Disorder.",
+    "summary": "CTCF-related disorder (CRD) is a rare, autosomal dominant neurodevelopmental disorder caused by pathogenic variants in the CTCF gene. Since 2013, 127 individuals with CTCF variants have been reported. The broad phenotypic spectrum, including substantial inter- and intrafamilial variability, has made genotype-phenotype correlations difficult to establish, highlighting the need for further characterization of the clinical spectrum. We accomplished this with a detailed medical questionnaire that incorporated Human Phenotype Ontology (HPO) terminology to phenotype in detail a cohort of 31 previously unreported individuals with CRD. In total, this study describes the phenotypic spectrum of 158 individuals with 101 different CTCF variants. We confirm the core features of CRD, including intellectual disability/developmental delay, speech delay, behavioral abnormalities, and feeding difficulty/failure to thrive, and highlight emerging features, including sleep disturbances, high pain tolerance, and postural instability. This study provides the most comprehensive description to date of the genotypic and phenotypic spectrum of CRD, facilitating improved recognition, diagnosis, clinical management, and genetic counseling.",
+    "authors": [
+      "Mathwig Jenna",
+      "Garber Kathryn",
+      "Wang Hsiao-Lin",
+      "de Morales Hannah Gabriela Valverde",
+      "Rosen Ami R",
+      "Drachmann Danielle",
+      "Cheng Xiaodong",
+      "Corces Victor G",
+      "Li Hong"
+    ],
+    "published": "2026 Dec 21",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43219296/",
+    "pmid": "43219296",
+    "source": "PubMed"
+  },
+  {
+    "title": "Regulatory role of AMPH in type 2 diabetes-related acute ocular inflammation: animal model and clinical relevance studies.",
+    "summary": "Diabetes mellitus (DM) is the most prevalent chronic disease worldwide, with China having the highest incidence rate. DM is classified into type 1 diabetes mellitus (T1DM) and type 2 diabetes mellitus (T2DM). Over 90% of diabetes cases are T2DM, which can cause damage to multiple organs, with ocular tissue being one of the most affected. This study investigates key regulatory genes involved in acute ocular inflammation in T2DM, aiming to provide effective treatment strategies for diabetic ocular damage.",
+    "authors": [
+      "Guo Zhe",
+      "Liu Jiangying",
+      "Tao Xiaomeng",
+      "Zhang Shengjuan"
+    ],
+    "published": "2026 Dec 21",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43218430/",
+    "pmid": "43218430",
+    "source": "PubMed"
+  }
+]
