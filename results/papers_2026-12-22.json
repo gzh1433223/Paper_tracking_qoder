@@ -1,0 +1,176 @@
+[
+  {
+    "title": "KERVL: Knowledge-Evidenced Remote Vision-Language Reasoning for Evidence-Aware Earth Observation.",
+    "summary": "Remote-sensing vision-language models are used for retrieval and question answering over earth-observation imagery. High image-text similarity, however, does not ensure that a prediction is supported by visible regions, spatial relations, acquisition metadata, and domain priors. This paper studies evidence-aware remote vision-language reasoning: a prediction should be preferred only when its support can be traced through compact visual and nonvisual evidence and contradictory paths are suppressed. We propose KERVL, a framework that represents image regions, language claims, metadata, and geospatial priors as a typed evidence graph. Its core mechanism is contradiction-calibrated support scoring, which combines visual-language compatibility with support sufficiency, counterfactual evidence ordering, and contradiction penalties. At inference time, KERVL reranks retrieval candidates or candidate answers using both the task score and a compact support subgraph that passes an evidence gate. We evaluate the method on an evidence-annotated real-image diagnostic split and on public remote-sensing retrieval and VQA benchmarks, including RSICD, UCM-Captions, RSITMD, RSVQA-LR, RSVQA-HR, and VRSBench. The results indicate that evidence-aware scoring is most helpful for relation-sensitive retrieval, prior-sensitive questions, and near-miss cases where plausible geospatial priors conflict with the image.",
+    "authors": [
+      "Li Qian",
+      "Wang Yaheng",
+      "Wu Yifan",
+      "Wang Shangguang"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227406/",
+    "pmid": "43227406",
+    "source": "PubMed"
+  },
+  {
+    "title": "In Search of Hidden Contacts: Visual-Interactive Input and Implications of Temporal Uncertainty for Infection Control.",
+    "summary": "Effective infection control in hospitals relies on accurate patient location and infection status data to trace infections. However, real-world data is often imprecise, leading to missed infection contacts. While infection control specialists possess tacit knowledge, such as typical delays in data recording, current tools are limited in their ability to integrate this knowledge for an uncertainty-aware analysis. To enable such analysis, we present a novel visual-interactive approach. It allows specialists to externalize their knowledge about the temporal uncertainties in infection control data and to assess the impact of these uncertainties on infection spread. We characterize types of temporal uncertainty and develop specialized interactions for its input. The externalized uncertainty is utilized to compute and visualize additional potential contact patients, revealing the implications of the uncertain clinical data on infection spread. Two use cases with clinical experts illustrate how explicit temporal uncertainty can reveal additional candidate contacts and make its implications for contact tracing inspectable.",
+    "authors": [
+      "Muller Felix",
+      "Baumgartl Tom",
+      "Tominski Christian",
+      "Landesberger Tatiana von"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227397/",
+    "pmid": "43227397",
+    "source": "PubMed"
+  },
+  {
+    "title": "Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency.",
+    "summary": "Persistent latent HIV reservoirs constitute a major obstacle to viral eradication, despite advances in HIV treatment. Current latency reversal agents (LRAs) exhibit limited potency and safety, underscoring the need to identify novel compounds capable of targeting latency with improved efficacy. Endophytic fungi, such as Alternaria alternata, produce structurally diverse metabolites shaped by ecological adaptation, representing a promising yet underexplored source of bioactive molecules. Integrating computational approaches provides a cost-effective framework for predicting bioactivity, uncovering mechanisms, and guiding experimental validation.",
+    "authors": [
+      "Anyaneji Ugochukwu Jacob",
+      "Oduro-Kwateng Ernest",
+      "Kehinde Ibrahim Oluwatobi",
+      "Ndlovu Sizwe",
+      "Soliman Mahmoud E",
+      "Mkhwanazi Nompumelelo P"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43227204/",
+    "pmid": "43227204",
+    "source": "PubMed"
+  },
+  {
+    "title": "KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research.",
+    "summary": "Existing general-purpose biomedical knowledge graphs tend to focus on disease mechanisms and drug repurposing, leaving multiomic and wellness-relevant content underrepresented. KRAKEN (Knowledge Research & Analysis Kit for Evidence Networks) addresses this gap by integrating existing graphs (including Translator KG Open, RTX-KG2, and ROBOKOP) with specialized sources such as RefMet, LIPID MAPS, NIH Common Data Elements, Polygenic Score Catalog, and derived wellness measures including biological age and biological BMI. The resulting graph spans ∼26M nodes and ∼121M edges across 62 entity types. KRAKEN adopts the Biolink Model as its semantic layer, ensuring compatibility with standardized resources emerging from the NIH NCATS Biomedical Data Translator program. A lightweight, modular build system rebuilds the full graph (including entity resolution), with peak memory consumption <48 GB, and supports flexible inclusion or exclusion of sources, allowing the user to scope the graph to a domain of interest. Built-in analytical tools include multi-hop reasoning, subgraph extraction, text, vector and hybrid entity search, and enrichment analyses, all accessible through an interactive web interface, a REST API, and a Model Context Protocol server, the last enabling direct consumption by agentic and LLM-based systems. KRAKEN is freely available at https://app.krakenkg.com.",
+    "authors": [
+      "Glen Amy K",
+      "Bazarkulov Adilbek",
+      "Witherington Drew",
+      "Leslie Trent",
+      "Baumgartner Andrew",
+      "Fernando Ashen",
+      "Vemuri Bhargav",
+      "Nahman Ornit",
+      "Glusman Gwênlyn",
+      "Hood Leroy",
+      "Pflieger Lance",
+      "Rappaport Noa"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43225927/",
+    "pmid": "43225927",
+    "source": "PubMed"
+  },
+  {
+    "title": "Weaving Indigenous sciences and social-ecological governance through adaptive interscientific networks.",
+    "summary": "Accelerating climate and biodiversity crises require governance engaging diverse scientific traditions to strengthen global adaptive capacity. Indigenous territories support much of Earth's biodiversity, forest carbon, and ecosystem functions, yet Indigenous knowledges are often treated as supplementary data for academic theories. We propose a framework repositioning Indigenous knowledges as autonomous scientific systems with distinct ontologies, epistemologies, methods, technologies, governance structures, and validation and dissemination processes. Through complexity and pluriversality, we conceptualize the contact zone between Indigenous sciences and Western natural sciences as the adaptive backbone of interscientific networks, a relational space where knowledge systems can negotiate, exchange, and coadapt. A conceptual network model with six interconnected dimensions shows how Indigenous and academic sciences can interact while remaining autonomous. Adaptive rewiring across the contact zone recombines elements from both traditions into new methodological and epistemological constructs and generates emergent interscientific dynamics rather than absorbing Indigenous knowledge into Western frameworks. Experiences from Brazilian Indigenous territories illustrate how such rewiring already produces social-ecological solutions that require both systems, and the challenges it faces at the governance interface. We call for social-ecological governance to evolve into networks that connect Indigenous and Western worlds, and we identify central connections among these worlds that can strengthen its diversity, resilience, legitimacy, polycentricity, and responsiveness under accelerating global change.",
+    "authors": [
+      "Raimundo Rafael L G",
+      "Levis Carolina",
+      "Barreto Silvio S",
+      "Flores Borum-Kren Bárbara N",
+      "Felix Victor J L",
+      "Rezende Justino Sarmento",
+      "Baniwa Francy",
+      "Silva Elizângela C A",
+      "Pachamama Churiah Puri Aline Rochedo",
+      "Caldas Cristina",
+      "Cassino Mariana F",
+      "Costa Alyne",
+      "Junqueira André B",
+      "Potiguara Alex",
+      "Potiguara Ezequiel M",
+      "Sateré Clarinda",
+      "Tiago Terena Elison F",
+      "Barreto Yúpuri João Rivelino R",
+      "Dias Guilherme A",
+      "Berti-Equille Laure",
+      "Barreto João Paulo Lima"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43159257/",
+    "pmid": "43159257",
+    "source": "PubMed"
+  },
+  {
+    "title": "Proteoform Barcode: An Intuitive Visualization Framework for Top-Down Proteomics.",
+    "summary": "Top-down proteomics (TDP) advances biomedical research by providing a bird's eye view of proteoforms in cells, tissues, and biofluids. Thousands of proteoforms can be characterized using well-established TDP technologies, and potential proteoform biomarkers of diseases have been discovered. However, there is a lack of an easy and biologically informative approach to present quantitative global TDP data. Here, we present \"proteoform barcode\" as a straightforward visualization approach that simultaneously displays proteoform abundance and their associated Gene Ontology (GO) biological processes, converting a list of proteoforms into a biologically informative image. The proteoform barcode allows (1) a global view of proteoforms (i.e., relative abundance and functional information) in complex biological systems (i.e., bacteria, yeast, human cells, and human plasma) and (2) intuitive visualization of proteoform patterns across diverse biological conditions, particularly in early-stage disease (i.e., healthy controls versus early-stage cancer). A random forest model based on numerical proteoform intensities accurately distinguished healthy controls from patients with early-stage breast cancer, and the selected proteoforms were subsequently used to generate optimized proteoform barcodes. Hierarchical clustering of these proteoform barcode images separated the control and G1 samples into two distinct clusters. The data demonstrates the high potential of the proteoform barcode-based approach for early diagnosis of diseases in an easy and biologically informative manner.",
+    "authors": [
+      "Yue Yifan",
+      "Gao Guangyao",
+      "Fang Fei",
+      "Zhu Guijie",
+      "Sadeghi Seyed Amirhossein",
+      "Nimavard Reyhane Tabatabaeian",
+      "Sun Liangliang"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43158004/",
+    "pmid": "43158004",
+    "source": "PubMed"
+  },
+  {
+    "title": "A multi-layer, multi-species graph-based framework for comparative analysis of sRNA-mediated regulation.",
+    "summary": "Small RNAs (sRNAs) are central post-transcriptional regulators of bacterial gene expression, yet their evolutionary dynamics remain difficult to resolve due to limited sequence conservation. While sequence-homologous sRNAs can retain or diverge in function, unrelated sRNAs may independently evolve to regulate similar biological processes, making functional conservation invisible to sequence-based approaches. Here, we present a multi-layer, multi-species graph-based framework that integrates experimentally detected sRNA-messenger RNA interactions, orthology relationships, functional annotations, and semantic clustering of Gene Ontology biological process terms. The framework provides two complementary tools for assessing functional conservation among orthologous sRNAs and convergent regulation by distinct sRNAs across species, capturing functional signals that are weak in individual data sources, yet emerge from integrating multiple layers and species. Applied to six Gammaproteobacterial strains, our approach reveals that functional conservation is frequently maintained among orthologous sRNAs despite divergence in their target repertoires. We further identify lineage-specific regulatory modules and cases of convergent regulation, where non-homologous sRNAs from phylogenetically distant species independently regulate the same essential biological processes. These results demonstrate that sRNA-mediated regulation is both evolutionarily flexible and functionally constrained. The framework is modular, scalable, and adaptable to additional data sets and regulatory layers, establishing a generalizable and hypothesis-generating approach for studying the evolution of post-transcriptional regulatory networks across species.",
+    "authors": [
+      "Cohen Shani",
+      "Rokach Lior",
+      "Melamed Sahar",
+      "Veksler-Lublinsky Isana"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43049348/",
+    "pmid": "43049348",
+    "source": "PubMed"
+  },
+  {
+    "title": "Dsg2 truncation causes a severe intestinal epithelial barrier breakdown and alters microbiome and immune response.",
+    "summary": "Inflammatory bowel diseases (IBDs), including Crohn disease (CD), are characterized by impaired intestinal epithelial barrier (IEB) function. Alterations in desmosomal cadherin desmoglein 2 (Dsg2) have been linked to loss of IEB and intestinal inflammation in IBD. We investigated the pathogenic impact of a cytoplasmatic-truncating mutation in the DSG2 gene in a patient with IBD. Genetic analysis of a patient with CD revealed a likely pathogenic DSG2 mutation leading to a truncated protein lacking part of the intracellular domain. Generation of an enterocyte-specific mouse model to recapitulate the human mutation resulted in a lethal IEB defect that was evident in homozygous but not in heterozygous mice. In vitro, IEB defects correlated with changes in Dsg2 mobility and upregulation of pore-forming tight junction protein claudin-2. Organoids derived from heterozygous Dsg2-truncated mice exhibited increased epithelial susceptibility to proinflammatory cytokines. Bulk RNA-seq followed by Gene Ontology analysis in homozygous mice revealed a skewed IL-17/IL-23 response overlapping with transcriptional changes in patients with CD. Furthermore, 16S rRNA sequencing revealed alterations in microbiome composition in animals that carried the Dsg2 truncation. In summary, a patient-derived mutation in the DSG2 gene causing cytoplasmic truncation in the homozygous state induced a lethal IEB breakdown in mice paralleled by altered gut microbiota and intestinal immune response.",
+    "authors": [
+      "Kugelmann Daniela",
+      "García-Ponce Alexander",
+      "Thielemann Nadja",
+      "Radeva Mariya Y",
+      "Anders Maresa",
+      "Eun Kang Da",
+      "Siadjeu Christian",
+      "Burkard Natalie",
+      "Horn Anja Ke",
+      "Neubauer Jessica",
+      "Hiermaier Matthias",
+      "Egu Desalegn T",
+      "Schmitz Christoph",
+      "Kurzai Oliver",
+      "Vuopala Katri S",
+      "Kuismin Outi",
+      "Schlegel Nicolas",
+      "Waschke Jens"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43007723/",
+    "pmid": "43007723",
+    "source": "PubMed"
+  },
+  {
+    "title": "Muscle Tissue Remodeling Following Intramuscular Fat Grafting: Structural and Transcriptomic Insights.",
+    "summary": "Liposculpture with autologous fat grafting represents an advanced body contouring approach that enhances muscular definition and volume through selective extraction and anatomical redistribution of adipose tissue. Although these procedures are primarily used for aesthetic refinement, emerging evidence suggests autologous fat transfer may also induce significant biological adaptations within grafted muscle.",
+    "authors": [
+      "Mendanha Mário",
+      "Soares Raquel",
+      "Luís Carla",
+      "Pedrosa Sílvia Santos",
+      "Ferreira Carlos",
+      "Pinto-Ribeiro Inês",
+      "Madureira Ana Raquel",
+      "Queirós Lara"
+    ],
+    "published": "2026 Dec 22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42330138/",
+    "pmid": "42330138",
+    "source": "PubMed"
+  }
+]

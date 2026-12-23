@@ -1,0 +1,61 @@
+Ontology 文献追踪报告 - 2026-12-22
+==================================================
+
+共发现 9 篇新论文
+
+--- PubMed (9 篇) ------------------------------
+
+1. KERVL: Knowledge-Evidenced Remote Vision-Language Reasoning for Evidence-Aware Earth Observation.
+   作者: Li Qian, Wang Yaheng, Wu Yifan, Wang Shangguang
+   链接: https://pubmed.ncbi.nlm.nih.gov/43227406/
+   PMID: 43227406
+   摘要: Remote-sensing vision-language models are used for retrieval and question answering over earth-observation imagery. High image-text similarity, however, does not ensure that a prediction is supported by visible regions, spatial relations, acquisition metadata, and domain priors. This paper studies evidence-aware remote vision-language reasoning: a prediction should be preferred only when its support can be traced through compact visual and nonvisual evidence and contradictory paths are suppresse...
+
+2. In Search of Hidden Contacts: Visual-Interactive Input and Implications of Temporal Uncertainty for Infection Control.
+   作者: Muller Felix, Baumgartl Tom, Tominski Christian, Landesberger Tatiana von
+   链接: https://pubmed.ncbi.nlm.nih.gov/43227397/
+   PMID: 43227397
+   摘要: Effective infection control in hospitals relies on accurate patient location and infection status data to trace infections. However, real-world data is often imprecise, leading to missed infection contacts. While infection control specialists possess tacit knowledge, such as typical delays in data recording, current tools are limited in their ability to integrate this knowledge for an uncertainty-aware analysis. To enable such analysis, we present a novel visual-interactive approach. It allows s...
+
+3. Integrated network pharmacology and transcriptomic meta-analysis identifies Alternaria alternata metabolites and host targets relevant to HIV latency.
+   作者: Anyaneji Ugochukwu Jacob, Oduro-Kwateng Ernest, Kehinde Ibrahim Oluwatobi, Ndlovu Sizwe, Soliman Mahmoud E 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43227204/
+   PMID: 43227204
+   摘要: Persistent latent HIV reservoirs constitute a major obstacle to viral eradication, despite advances in HIV treatment. Current latency reversal agents (LRAs) exhibit limited potency and safety, underscoring the need to identify novel compounds capable of targeting latency with improved efficacy. Endophytic fungi, such as Alternaria alternata, produce structurally diverse metabolites shaped by ecological adaptation, representing a promising yet underexplored source of bioactive molecules. Integrat...
+
+4. KRAKEN: a provenance-tracked knowledge graph for multiomic and wellness research.
+   作者: Glen Amy K, Bazarkulov Adilbek, Witherington Drew, Leslie Trent, Baumgartner Andrew 等 12 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43225927/
+   PMID: 43225927
+   摘要: Existing general-purpose biomedical knowledge graphs tend to focus on disease mechanisms and drug repurposing, leaving multiomic and wellness-relevant content underrepresented. KRAKEN (Knowledge Research & Analysis Kit for Evidence Networks) addresses this gap by integrating existing graphs (including Translator KG Open, RTX-KG2, and ROBOKOP) with specialized sources such as RefMet, LIPID MAPS, NIH Common Data Elements, Polygenic Score Catalog, and derived wellness measures including biological ...
+
+5. Weaving Indigenous sciences and social-ecological governance through adaptive interscientific networks.
+   作者: Raimundo Rafael L G, Levis Carolina, Barreto Silvio S, Flores Borum-Kren Bárbara N, Felix Victor J L 等 21 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43159257/
+   PMID: 43159257
+   摘要: Accelerating climate and biodiversity crises require governance engaging diverse scientific traditions to strengthen global adaptive capacity. Indigenous territories support much of Earth's biodiversity, forest carbon, and ecosystem functions, yet Indigenous knowledges are often treated as supplementary data for academic theories. We propose a framework repositioning Indigenous knowledges as autonomous scientific systems with distinct ontologies, epistemologies, methods, technologies, governance...
+
+6. Proteoform Barcode: An Intuitive Visualization Framework for Top-Down Proteomics.
+   作者: Yue Yifan, Gao Guangyao, Fang Fei, Zhu Guijie, Sadeghi Seyed Amirhossein 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43158004/
+   PMID: 43158004
+   摘要: Top-down proteomics (TDP) advances biomedical research by providing a bird's eye view of proteoforms in cells, tissues, and biofluids. Thousands of proteoforms can be characterized using well-established TDP technologies, and potential proteoform biomarkers of diseases have been discovered. However, there is a lack of an easy and biologically informative approach to present quantitative global TDP data. Here, we present "proteoform barcode" as a straightforward visualization approach that simult...
+
+7. A multi-layer, multi-species graph-based framework for comparative analysis of sRNA-mediated regulation.
+   作者: Cohen Shani, Rokach Lior, Melamed Sahar, Veksler-Lublinsky Isana
+   链接: https://pubmed.ncbi.nlm.nih.gov/43049348/
+   PMID: 43049348
+   摘要: Small RNAs (sRNAs) are central post-transcriptional regulators of bacterial gene expression, yet their evolutionary dynamics remain difficult to resolve due to limited sequence conservation. While sequence-homologous sRNAs can retain or diverge in function, unrelated sRNAs may independently evolve to regulate similar biological processes, making functional conservation invisible to sequence-based approaches. Here, we present a multi-layer, multi-species graph-based framework that integrates expe...
+
+8. Dsg2 truncation causes a severe intestinal epithelial barrier breakdown and alters microbiome and immune response.
+   作者: Kugelmann Daniela, García-Ponce Alexander, Thielemann Nadja, Radeva Mariya Y, Anders Maresa 等 18 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43007723/
+   PMID: 43007723
+   摘要: Inflammatory bowel diseases (IBDs), including Crohn disease (CD), are characterized by impaired intestinal epithelial barrier (IEB) function. Alterations in desmosomal cadherin desmoglein 2 (Dsg2) have been linked to loss of IEB and intestinal inflammation in IBD. We investigated the pathogenic impact of a cytoplasmatic-truncating mutation in the DSG2 gene in a patient with IBD. Genetic analysis of a patient with CD revealed a likely pathogenic DSG2 mutation leading to a truncated protein lackin...
+
+9. Muscle Tissue Remodeling Following Intramuscular Fat Grafting: Structural and Transcriptomic Insights.
+   作者: Mendanha Mário, Soares Raquel, Luís Carla, Pedrosa Sílvia Santos, Ferreira Carlos 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/42330138/
+   PMID: 42330138
+   摘要: Liposculpture with autologous fat grafting represents an advanced body contouring approach that enhances muscular definition and volume through selective extraction and anatomical redistribution of adipose tissue. Although these procedures are primarily used for aesthetic refinement, emerging evidence suggests autologous fat transfer may also induce significant biological adaptations within grafted muscle....
+
