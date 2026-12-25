@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Deep-GLOC: a knowledge-guided graph framework for resolving cholesterol metabolic programs and quantifying free cholesterol loading.",
+    "summary": "Transcriptomic quantification of cholesterol dysregulation typically relies on a single composite gene set, conflating mechanistically distinct processes and obscuring biologically meaningful variation. Cholesterol biosynthesis, uptake, esterification and excretion can shift in opposing directions across disease contexts, necessitating process-resolved analytical frameworks.",
+    "authors": [
+      "Qiu Jiayue",
+      "Chang Xiyue",
+      "Wu Zheng",
+      "Li Xiangmei",
+      "Deng Min",
+      "Chen Xingyu",
+      "Huang Chen"
+    ],
+    "published": "2026 Dec 24",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43240068/",
+    "pmid": "43240068",
+    "source": "PubMed"
+  },
+  {
+    "title": "From explainability to justifiability in knowledge graph-based drug repurposing models: current advances and future perspectives.",
+    "summary": "Computational drug repurposing is transforming drug discovery by identifying new therapeutic applications for approved drugs while reducing the time and cost of drug development. By integrating heterogeneous biomedical data into knowledge graphs (KGs), computational models capture relationships between biological entities. However, accurate prediction alone is insufficient; understanding model decisions is essential for building trust and supporting clinical translation. Therefore, explainable artificial intelligence has become key component of KG-based drug repurposing.",
+    "authors": [
+      "Khodadadi AghGhaleh Marzieh",
+      "Gharaghani Sajjad"
+    ],
+    "published": "2026 Dec 24",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43237556/",
+    "pmid": "43237556",
+    "source": "PubMed"
+  }
+]

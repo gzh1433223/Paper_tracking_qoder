@@ -1,0 +1,19 @@
+Ontology 文献追踪报告 - 2026-12-24
+==================================================
+
+共发现 2 篇新论文
+
+--- PubMed (2 篇) ------------------------------
+
+1. Deep-GLOC: a knowledge-guided graph framework for resolving cholesterol metabolic programs and quantifying free cholesterol loading.
+   作者: Qiu Jiayue, Chang Xiyue, Wu Zheng, Li Xiangmei, Deng Min 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43240068/
+   PMID: 43240068
+   摘要: Transcriptomic quantification of cholesterol dysregulation typically relies on a single composite gene set, conflating mechanistically distinct processes and obscuring biologically meaningful variation. Cholesterol biosynthesis, uptake, esterification and excretion can shift in opposing directions across disease contexts, necessitating process-resolved analytical frameworks....
+
+2. From explainability to justifiability in knowledge graph-based drug repurposing models: current advances and future perspectives.
+   作者: Khodadadi AghGhaleh Marzieh, Gharaghani Sajjad
+   链接: https://pubmed.ncbi.nlm.nih.gov/43237556/
+   PMID: 43237556
+   摘要: Computational drug repurposing is transforming drug discovery by identifying new therapeutic applications for approved drugs while reducing the time and cost of drug development. By integrating heterogeneous biomedical data into knowledge graphs (KGs), computational models capture relationships between biological entities. However, accurate prediction alone is insufficient; understanding model decisions is essential for building trust and supporting clinical translation. Therefore, explainable a...
+
