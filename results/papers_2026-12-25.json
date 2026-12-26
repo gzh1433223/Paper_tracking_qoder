@@ -1,0 +1,44 @@
+[
+  {
+    "title": "VizPilot: Automated Onboarding for SVG-based Composite Visualizations using Multimodal LLMs.",
+    "summary": "Composite visualizations integrate multiple visualizations in a meaningful manner and show strong expressiveness in representing complex dataset. They have been widely proposed by visualization developers in different applications. However, they often impose a high initial cognitive load on novice users, due to their intrinsic composite designs. Existing visualization onboarding approaches have attempted to mitigate this issue, but they are typically platform-dependent, require substantial manual authoring effort, and struggle with the structural complexity of composite visualizations, making them unable to be used for general composite visualizations. In this paper, we present VizPilot, a novel automated visualization onboarding approach that reverse-engineers composite visualization structure to enable an interactive onboarding experience directly from raw visualization artifacts. The proposed approach consists of two primary modules: the Composite Visualization Analyzer and the Onboarding Interface. Leveraging Multimodal Large Language Models (MLLMs), the Analyzer employs a two-stage pipeline: The Semantic Inference stage decomposes the visualization into individual visual components and extracts structured knowledge using a five category taxonomy to generate atomic explanation units, and the Semantic Mapping stage anchors these explanations to precise SVG elements via hierarchical DOM traversal, enabling reliable highlighting and interactions. We implement VizPilot as a browser extension. To initiate the workflow, a visualization developer provides a brief description and optional interaction source code and VizPilot then automatically extracts the SVG and generates bitmap image to drive the multimodal reasoning. Then, the interactive Onboarding Interface will show the structured outputs from the Composite Visualization Analyzer, which supports both Narrative Scrollytelling, providing guided, step-by-step explanations with synchronized highlighting, and Free Exploration for on-demand inquiry by users. We extensively evaluate VizPilot through a comparative analysis of different input modalities to assess the pipeline robustness, a usage scenario to illustrate reduced authoring effort, and a user study to confirm its effect in reducing users' cognitive load. The overall results demonstrate the effectiveness and usability of VizPilot in facilitating an easy onboarding of composite visualizations.",
+    "authors": [
+      "Gnanavel Nishaanthini",
+      "Wang Yong"
+    ],
+    "published": "2026 Dec 25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241590/",
+    "pmid": "43241590",
+    "source": "PubMed"
+  },
+  {
+    "title": "Design Knowledge in Data Visualization: Mapping the Epistemic Landscape.",
+    "summary": "Data visualization research has developed many influential forms of design knowledge, including perceptual principles, design guidelines, process models, and formalized representations of design constraints. These contributions have been effective at articulating explicit, portable, and codified forms of knowledge. Yet the broader landscape on which visualization design depends remains less clearly articulated, especially with respect to intermediate-level knowledge, precedents, tacit repertoires, and situated forms of knowing. In this paper, we draw on design theory to map this broader landscape of design knowledge in data visualization. Through this lens, we show how visualization research has built substantial strengths in some regions while leaving others comparatively underarticulated. We further argue that visualization design depends not only on knowledge artifacts such as theories, guidelines, and patterns, but also on knowledge-in-use-the situated interpretation, adaptation, and coordination of multiple forms of knowing in concrete design situations. This broader account has implications for how the field conceptualizes design expertise, evaluates and develops scholarly contributions, and approaches AI-assisted design. Rather than treating visualization design as either fully formalizable or wholly resistant to computational support, we argue for a differentiated view in which computational systems can support some forms of design knowing, while others remain inseparable from human judgment, contextual interpretation, and the ongoing reorganization of design work in practice.",
+    "authors": [
+      "Parsons Paul C",
+      "Gray Colin M",
+      "Baigelenov Ali"
+    ],
+    "published": "2026 Dec 25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241586/",
+    "pmid": "43241586",
+    "source": "PubMed"
+  },
+  {
+    "title": "Human-Guided Causal Knowledge Injection for Virtual Cells.",
+    "summary": "Virtual cells employ machine learning models to simulate and predict cellular behaviors, serving as a critical computational framework for investigating health and disease. Injecting causal graphs into virtual cells can improve the interpretability, but such graphs are usually not available in real-world applications. Recently, many methods have been proposed to construct causal graphs from data, which group genes based on their similarities to form concepts and extract their causal relationships. However, since this automatic process is unsupervised, the causal graphs usually contain errors. In this paper, we propose a human-guided causal knowledge injection method for virtual cells. We developed a gene-similarity-aware causal graph visualization supported by a hybrid optimization algorithm to help explore both the causal relationships between concepts and the similarities between genes. Based on the exploration, we further developed a counterfactual analysis strategy supported by a counterfactual visualization and a causal path visualization to help validate and refine causal graphs. The effectiveness of our method is demonstrated through two real-world case studies, the extraction of scientifically meaningful causal insights, and positive feedback from domain experts.",
+    "authors": [
+      "Wang Pengcheng",
+      "Chen Changjian",
+      "Tang Zhuo",
+      "Wu You",
+      "Wang Long",
+      "Yu Feng",
+      "Li Kenli"
+    ],
+    "published": "2026 Dec 25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43241556/",
+    "pmid": "43241556",
+    "source": "PubMed"
+  }
+]

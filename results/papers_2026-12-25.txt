@@ -1,0 +1,25 @@
+Ontology 文献追踪报告 - 2026-12-25
+==================================================
+
+共发现 3 篇新论文
+
+--- PubMed (3 篇) ------------------------------
+
+1. VizPilot: Automated Onboarding for SVG-based Composite Visualizations using Multimodal LLMs.
+   作者: Gnanavel Nishaanthini, Wang Yong
+   链接: https://pubmed.ncbi.nlm.nih.gov/43241590/
+   PMID: 43241590
+   摘要: Composite visualizations integrate multiple visualizations in a meaningful manner and show strong expressiveness in representing complex dataset. They have been widely proposed by visualization developers in different applications. However, they often impose a high initial cognitive load on novice users, due to their intrinsic composite designs. Existing visualization onboarding approaches have attempted to mitigate this issue, but they are typically platform-dependent, require substantial manua...
+
+2. Design Knowledge in Data Visualization: Mapping the Epistemic Landscape.
+   作者: Parsons Paul C, Gray Colin M, Baigelenov Ali
+   链接: https://pubmed.ncbi.nlm.nih.gov/43241586/
+   PMID: 43241586
+   摘要: Data visualization research has developed many influential forms of design knowledge, including perceptual principles, design guidelines, process models, and formalized representations of design constraints. These contributions have been effective at articulating explicit, portable, and codified forms of knowledge. Yet the broader landscape on which visualization design depends remains less clearly articulated, especially with respect to intermediate-level knowledge, precedents, tacit repertoire...
+
+3. Human-Guided Causal Knowledge Injection for Virtual Cells.
+   作者: Wang Pengcheng, Chen Changjian, Tang Zhuo, Wu You, Wang Long 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43241556/
+   PMID: 43241556
+   摘要: Virtual cells employ machine learning models to simulate and predict cellular behaviors, serving as a critical computational framework for investigating health and disease. Injecting causal graphs into virtual cells can improve the interpretability, but such graphs are usually not available in real-world applications. Recently, many methods have been proposed to construct causal graphs from data, which group genes based on their similarities to form concepts and extract their causal relationship...
+
