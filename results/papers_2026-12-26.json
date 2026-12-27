@@ -1,0 +1,42 @@
+[
+  {
+    "title": "The Portable Microhaplotype Object and Tools.",
+    "summary": "The rapid increase in the generation of amplicon and molecular inversion probe (MIP) targeted sequencing data offers immense potential for research, medicine, and public health, however the lack of an established standard for these data has led to disparate solutions for data storage. A widely accepted standard is essential for data sharing, reuse, and the coordinated development of interoperable analysis tools.",
+    "authors": [
+      "Hathaway Nicholas J",
+      "Murie Kathryn",
+      "Murphy Maxwell",
+      "Simkin Alfred",
+      "Amaya-Romero Jorge",
+      "Hubbard Alfred",
+      "Briggs Jessica",
+      "Aranda-Díaz Andrés",
+      "Early Angela M",
+      "Wesolowski Amy",
+      "Neafsey Daniel E",
+      "Bailey Jeffrey A",
+      "Greenhouse Bryan"
+    ],
+    "published": "2026 Dec 26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242748/",
+    "pmid": "43242748",
+    "source": "PubMed"
+  },
+  {
+    "title": "MAGIC-Imputed Gene Correlation Networks as a Platform for Graph-Based Analysis of Time-Series Single-Cell Transcriptome.",
+    "summary": "Comprehensive single-cell transcriptome analysis has enabled detailed exploration of gene expression at the single-cell level and has already been applied to investigate the mechanisms underlying presymptomatic stages of chronic diseases. To further support early detection and understanding of disease progression, we propose a graph-theoretic screening method that can be applied without prior biological knowledge. Specifically, we construct MAGIC-imputed gene correlation networks (MGCNs) from time-series single-cell transcriptome data and analyze them using three types of graph-based methods. The first method visualizes changes in network structure over time, particularly focusing on the balance between positive and negative correlation edges. The second method applies PageRank to prioritize genes with high importance within each network and those whose importance changes significantly over time. The third method uses Louvain clustering to detect groups of genes that may perform similar roles. Using a mouse model of silica-induced pulmonary fibrosis, we demonstrate that these analyses capture characteristic features of early disease progression, particularly in network structures based on negative correlations. These results support the effectiveness of our approach as a screening method that does not rely on prior biological knowledge and can be applied to time-series single-cell transcriptome data.",
+    "authors": [
+      "Asano Yasuhito",
+      "Endo Miku",
+      "Ogawa Tatsuro",
+      "Shichino Shigeyuki",
+      "Ueha Satoshi",
+      "Matsushima Kouji",
+      "Ogura Atsushi"
+    ],
+    "published": "2026 Dec 26",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43242411/",
+    "pmid": "43242411",
+    "source": "PubMed"
+  }
+]
