@@ -1,0 +1,43 @@
+Ontology 文献追踪报告 - 2026-12-28
+==================================================
+
+共发现 6 篇新论文
+
+--- PubMed (6 篇) ------------------------------
+
+1. Association between prenatal exposure to antiseizure medications and DNA methylation in cord blood.
+   作者: Kinge-Rasmussen Mathilde, Bjørk Marte-Helene, Olstad Emilie Willoch, Cappelletti Chiara, Nordeng Hedvig 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43245345/
+   PMID: 43245345
+   摘要: Prenatal exposure to certain antiseizure medications, particularly valproate, is associated with an increased risk of adverse neurodevelopmental outcomes. Epigenetic mechanisms, including altered DNA methylation, may contribute to these effects. We conducted an epigenome-wide association study of prenatal exposure to antiseizure medication in cord blood from the Norwegian Mother, Father, and Child Cohort Study. Participants included children of i) women with epilepsy using antiseizure medication...
+
+2. Affective Portraiture: Emotionally Expressive Portrait Stylisation.
+   作者: Deng Yang, Rosin Paul L, Mould David, Lai Yu-Kun
+   链接: https://pubmed.ncbi.nlm.nih.gov/43245316/
+   PMID: 43245316
+   摘要: Personalised portrait stylisation has attained remarkable quality and stylistic versatility. However, existing portrait stylisation methods do not seek to evoke any particular emotional response from the viewer. In this work, we introduce a novel task, Affective Portraiture Stylisation (APS), to synthesise portraits that elicit intended emotions in the audience. We use neutral images (without a specific emotional orientation) guided by textual emotion prompts. Due to the lack of paired emotional...
+
+3. Touching or Chatting: The Utility of LLMs and Tactile Charts for Learning about Complex Chart Types by BLV Individuals.
+   作者: He Tingying, McCracken Maggie, Hajas Daniel, Creem-Regehr Sarah, Lex Alexander
+   链接: https://pubmed.ncbi.nlm.nih.gov/43245308/
+   PMID: 43245308
+   摘要: Visualizations are central to communicating data, yet blind and low-vision (BLV) people often lack support for understanding chart types-knowledge that is essential for interpreting new visualizations and collaborating with sighted peers. Prior work found that BLV individuals viewed example tactile charts as more helpful than text-only approaches and preferred them for learning advanced chart types, particularly for understanding spatial layouts and shapes. Meanwhile, large language models (LLMs...
+
+4. Keratin 7 protein presence in stool is associated with active pediatric-onset inflammatory bowel disease.
+   作者: Ilomäki Maria A, Kotharkar Ekta, Rovapalo Jannika, Lehtonen Noora, Nikkonen Anne 等 11 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43244720/
+   PMID: 43244720
+   摘要: Inflammatory bowel disease (IBD) is associated with early structural changes in intestinal epithelial cells. The cytoskeletal protein keratin (K) 7 was recently found to be focally expressed in the colonic epithelium in IBD, while absent in the healthy colon. Here, we explored the detectability of fecal K7 and its association with pediatric IBD....
+
+5. Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts.
+   作者: Thilanka Uvindu, Sarker Drishty B, Xue Yu, Pabasara Dilan, Azad Md Al 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43142449/
+   PMID: 43142449
+   摘要: Drug repurposing offers a cost-effective and accelerated strategy for oncology drug discovery, yet the complexity and heterogeneity of cancer exceed the capabilities of conventional computational and experimental approaches. Artificial intelligence (AI) has emerged as a powerful tool for extracting therapeutic insights from diverse biomedical data sources, enabling repurposing strategies that can adapt to different levels of prior knowledge. We organize AI-driven cancer drug repurposing approach...
+
+6. Atom-Wise Allocation of Message-Passing Scale for Molecular Property Prediction.
+   作者: Zhang Regina Qianru, Wen Honggang, Li Zongru, Ouyang Jinsong, Chu Zhiqin 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43124565/
+   PMID: 43124565
+   摘要: Molecular properties depend on chemical structure at different ranges, from local polar groups governing solvation to extended substructures shaping bioactivity, yet graph neural networks usually fix one propagation scale for every atom. We present PRISM (Per-atom Routing over Intermediate States of Message Passing), in which each atom's encoded features produce a bounded scalar that positions a unimodal distribution over retained message-passing states and matching circular-fingerprint radii. B...
+

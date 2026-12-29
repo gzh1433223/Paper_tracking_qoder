@@ -1,0 +1,103 @@
+[
+  {
+    "title": "Association between prenatal exposure to antiseizure medications and DNA methylation in cord blood.",
+    "summary": "Prenatal exposure to certain antiseizure medications, particularly valproate, is associated with an increased risk of adverse neurodevelopmental outcomes. Epigenetic mechanisms, including altered DNA methylation, may contribute to these effects. We conducted an epigenome-wide association study of prenatal exposure to antiseizure medication in cord blood from the Norwegian Mother, Father, and Child Cohort Study. Participants included children of i) women with epilepsy using antiseizure medications (n=319), ii) women with epilepsy not using antiseizure medications (n=149), and iii) healthy controls (n=594). Antiseizure medication-exposed subgroups comprised valproate monotherapy (n=41), carbamazepine monotherapy (n=99), lamotrigine monotherapy (n=75), and valproate polytherapy (n=18). Linear regression models were used to assess differential DNA methylation between groups. We further performed Gene Ontology and targeted enrichment analyses to test whether antiseizure medication-associated genes were overrepresented in neurodevelopmental pathways, among genes expressed during prenatal brain development and among genes identified in valproate-exposed brain organoids. Cis-methylation quantitative trait locus mapping was used to assess genetic regulation of associated cytosine-phosphate-guanine (CpG) sites. Among 1,062 children (50.8% male), no CpGs reached statistical significance when any antiseizure medication exposure was compared with epilepsy without antiseizure medications or healthy controls. In contrast, valproate exposure in mono- and polytherapy was associated with extensive DNA methylation differences. DNA methylation at 2,468 CpGs differed for valproate monotherapy versus epilepsy without antiseizure medications, and at 4,909 CpGs versus healthy controls. Valproate polytherapy was associated with differential DNA methylation at 130 and 224 CpGs compared with the same groups, respectively. Only one differentially methylated CpG was detected for lamotrigine monotherapy and none for carbamazepine monotherapy. Enrichment analyses showed that valproate-associated CpGs mapped to genes involved in neurodevelopment and expressed during prenatal brain development, and in valproate exposed brain organoids. Cis-methylation quantitative trait locus mapping identified 1,618 valproate-associated CpGs under genetic regulation, but for most single nucleotide polymorphisms, allele frequencies did not differ between groups. Prenatal valproate exposure is associated with differential DNA methylation in cord blood at genes involved in neurodevelopment. These findings suggest a potential epigenetic contribution to the adverse neurodevelopmental effects of valproate.",
+    "authors": [
+      "Kinge-Rasmussen Mathilde",
+      "Bjørk Marte-Helene",
+      "Olstad Emilie Willoch",
+      "Cappelletti Chiara",
+      "Nordeng Hedvig",
+      "Selmer Kaja Kristine",
+      "Gervin Kristina"
+    ],
+    "published": "2026 Dec 28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245345/",
+    "pmid": "43245345",
+    "source": "PubMed"
+  },
+  {
+    "title": "Affective Portraiture: Emotionally Expressive Portrait Stylisation.",
+    "summary": "Personalised portrait stylisation has attained remarkable quality and stylistic versatility. However, existing portrait stylisation methods do not seek to evoke any particular emotional response from the viewer. In this work, we introduce a novel task, Affective Portraiture Stylisation (APS), to synthesise portraits that elicit intended emotions in the audience. We use neutral images (without a specific emotional orientation) guided by textual emotion prompts. Due to the lack of paired emotional and neutral portraits for training, we construct AffectArt, the first dataset specifically designed for affective portrait stylisation, featuring high-quality emotional portraits paired with identity-consistent neutral counterparts. We further propose the first multimodal generative framework for APS. Our approach introduces the following innovations: (i) integration of a large language model (LLM) to enhance emotional semantics beyond discrete labels, adding richness not only to the subject but also additional items and background to produce coherent, emotionally expressive portrait images; (ii) a cross-modal, cross-stage alignment strategy to align the mismatched inputs between training and inference phases, using destylisation to obtain artifact-free paired images; and (iii) a novel Emotion Encoder that embeds both visual and text descriptions in a common token domain, effectively enabling the knowledge learned from real emotional portraits to be incorporated in portrait stylisation. These complementary contributions address our proposed APS task, creating portraits that trigger specific emotional responses in viewers rather than merely depicting the subject. The source code and dataset of our method will be released to facilitate future research.",
+    "authors": [
+      "Deng Yang",
+      "Rosin Paul L",
+      "Mould David",
+      "Lai Yu-Kun"
+    ],
+    "published": "2026 Dec 28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245316/",
+    "pmid": "43245316",
+    "source": "PubMed"
+  },
+  {
+    "title": "Touching or Chatting: The Utility of LLMs and Tactile Charts for Learning about Complex Chart Types by BLV Individuals.",
+    "summary": "Visualizations are central to communicating data, yet blind and low-vision (BLV) people often lack support for understanding chart types-knowledge that is essential for interpreting new visualizations and collaborating with sighted peers. Prior work found that BLV individuals viewed example tactile charts as more helpful than text-only approaches and preferred them for learning advanced chart types, particularly for understanding spatial layouts and shapes. Meanwhile, large language models (LLMs) are increasingly used by BLV individuals for chart explanation and question answering (QA), but have been studied primarily for dataset exploration rather than chart-type learning. Existing LLM-based chart QA also shows that users frequently ask about layout and structure, yet struggle with spatial concepts and misdirect questions when mental models are weak. We investigate how LLMs infuence chart-type learning and whether tactile learning improves subsequent LLM-supported exploration. We extend our tactile chart learning tools with an LLM chatbot that provides interactive explanations and supports follow-up questions. In an interview study with 12 BLV participants, we compare two learning formats: (1) a tactile chart, a textual explanation, and an LLM chatbot; and (2) a textual explanation and an LLM chatbot. The learning phase was followed by exploration of an unfamiliar dataset using alt text and an LLM. Thematic analysis shows that tactile templates support BLV participants' formation of chart-type mental models, which scaffolds subsequent LLM-mediated data exploration. Text+LLM explanations without tactile support show weaknesses for spatial-reasoning tasks.",
+    "authors": [
+      "He Tingying",
+      "McCracken Maggie",
+      "Hajas Daniel",
+      "Creem-Regehr Sarah",
+      "Lex Alexander"
+    ],
+    "published": "2026 Dec 28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43245308/",
+    "pmid": "43245308",
+    "source": "PubMed"
+  },
+  {
+    "title": "Keratin 7 protein presence in stool is associated with active pediatric-onset inflammatory bowel disease.",
+    "summary": "Inflammatory bowel disease (IBD) is associated with early structural changes in intestinal epithelial cells. The cytoskeletal protein keratin (K) 7 was recently found to be focally expressed in the colonic epithelium in IBD, while absent in the healthy colon. Here, we explored the detectability of fecal K7 and its association with pediatric IBD.",
+    "authors": [
+      "Ilomäki Maria A",
+      "Kotharkar Ekta",
+      "Rovapalo Jannika",
+      "Lehtonen Noora",
+      "Nikkonen Anne",
+      "Ventin-Holmberg Rebecka",
+      "Merilahti Johannes",
+      "Kauko Otto",
+      "Kolho Kaija-Leena",
+      "Polari Lauri",
+      "Toivola Diana M"
+    ],
+    "published": "2026 Dec 28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43244720/",
+    "pmid": "43244720",
+    "source": "PubMed"
+  },
+  {
+    "title": "Artificial Intelligence in Drug Repurposing for Cancer across Knowledge Contexts.",
+    "summary": "Drug repurposing offers a cost-effective and accelerated strategy for oncology drug discovery, yet the complexity and heterogeneity of cancer exceed the capabilities of conventional computational and experimental approaches. Artificial intelligence (AI) has emerged as a powerful tool for extracting therapeutic insights from diverse biomedical data sources, enabling repurposing strategies that can adapt to different levels of prior knowledge. We organize AI-driven cancer drug repurposing approaches into four complementary knowledge contexts. In the known target context, AI prioritizes candidate therapeutics for established molecular targets by using drug-target interaction modeling. In the known cancer biology context, machine learning and deep learning leverage multiomics, interactome, and single-cell data to decode disease mechanisms and identify therapeutically feasible targets. In the known drug effect context, drug perturbation signatures, pharmacogenomic profiles, and network relationships functionally match drugs to cancer states and uncover previously unrecognized therapeutic opportunities. In the known biomedical evidence context, knowledge graphs, biomedical language models, and graph learning methods integrate biomedical and clinical knowledge to identify latent drug-disease associations and generate repurposing hypotheses on a large scale. Across these contexts, AI shifts repurposing from isolated association testing toward integrated inference across molecular, cellular, pharmacological, and clinical evidence layers. Finally, we discuss the current limitations and future directions to facilitate translational success.",
+    "authors": [
+      "Thilanka Uvindu",
+      "Sarker Drishty B",
+      "Xue Yu",
+      "Pabasara Dilan",
+      "Azad Md Al",
+      "Sang Qing-Xiang Amy"
+    ],
+    "published": "2026 Dec 28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43142449/",
+    "pmid": "43142449",
+    "source": "PubMed"
+  },
+  {
+    "title": "Atom-Wise Allocation of Message-Passing Scale for Molecular Property Prediction.",
+    "summary": "Molecular properties depend on chemical structure at different ranges, from local polar groups governing solvation to extended substructures shaping bioactivity, yet graph neural networks usually fix one propagation scale for every atom. We present PRISM (Per-atom Routing over Intermediate States of Message Passing), in which each atom's encoded features produce a bounded scalar that positions a unimodal distribution over retained message-passing states and matching circular-fingerprint radii. Because one coordinate translates the whole profile, allocated depth responds to the routing scalar in closed form: at fixed temperature it is nondecreasing, its sensitivity scales with the profile variance, and it saturates in the clipped regions. Beyond providing closed-form analyzability, this constrained one-parameter profile matches or significantly outperforms parameter-matched, unconstrained node-wise gates and Jumping Knowledge attention. Under scaffold partitions with equal tuning budgets against eight graph, fingerprint, and geometric baselines, PRISM trained from scratch without three-dimensional coordinates achieves the lowest mean error on aqueous solubility and hydration free energy and strong accuracy on BACE and BBBP. As a general layer-combination rule, PRISM transfers directly to GCN, GIN, and GAT backbones, reducing hydration free energy error by up to 29% relative to last-layer readout. Applied to a pretrained GIN, it improves on last-layer readout on four of six endpoints and gives the lowest lipophilicity error overall. In trained models, allocated depth differs systematically between atom types in a task-dependent way, and permuting profiles among a molecule's atoms raises prediction error on several endpoints, so the rule acts as a learned counterpart of atom typing.",
+    "authors": [
+      "Zhang Regina Qianru",
+      "Wen Honggang",
+      "Li Zongru",
+      "Ouyang Jinsong",
+      "Chu Zhiqin",
+      "Liò Pietro",
+      "Liu Xiaofeng",
+      "Yiu Siu-Ming"
+    ],
+    "published": "2026 Dec 28",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43124565/",
+    "pmid": "43124565",
+    "source": "PubMed"
+  }
+]
