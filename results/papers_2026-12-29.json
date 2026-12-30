@@ -1,0 +1,88 @@
+[
+  {
+    "title": "SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction",
+    "summary": "Cold-start protein--protein interaction (PPI) prediction supports functional characterization of newly discovered proteins and the investigation of host--pathogen mechanisms. The central difficulty is to model similarities between unseen and known proteins, yet existing methods capture these cross-protein relationships only implicitly and therefore fail to fully exploit potentially transferable association information when PPI records are sparse or absent. To address this issue, we develop a Similarity-Aware Association Learning Framework (SALF) with two complementary designs: (1) a graph neural network encoder learns complementary protein representations by adaptively aggregating multimodal knowledge graphs; (2) a similarity-guided association retrieval module identifies related training proteins from their shared biomedical neighbors and conditionally incorporates the available interaction evidence into the neural prediction. These designs explicitly model similarities between unseen and known proteins and exploit latent association information beyond sparse or unavailable PPI neighborhoods. Experiments on two human PPI datasets show that SALF consistently achieves superior overall performance over six representative baselines across both cold-start tasks.",
+    "authors": [
+      "Wenbo Zhang",
+      "Qingxu Xian"
+    ],
+    "published": "2026-12-29T02:13:17Z",
+    "url": "http://arxiv.org/abs/2612.45780v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.45780v1"
+  },
+  {
+    "title": "CHCVis: An Interactive Visual Analytics System for Multi-Source Cultural Heritage Cross-Validation",
+    "summary": "The integrated analysis of multi-source and multimodal cultural heritage data is of great significance for uncovering potential historical connections and enhancing the overall understanding of cultural heritage studies. However, traditional cross-validation processes among cultural heritage resources, such as historical documents and artifacts, rely heavily on experts' prior knowledge and require substantial human effort and time, making it difficult to discover latent relationships among cultural heritage entities. To address this issue, this paper proposes CHCVis, an interactive cross-validation system. First, the system categorizes artifact data from the Chinese Iconography Thesaurus (CIT) and constructs a multi-source artifact association knowledge graph centered on hierarchical features. By integrating local visual features, high-level semantic features, and semantic associations from historical texts, a multi-level cultural heritage association computation method is developed to automatically recommend artifacts and historical materials with potential correlations. Meanwhile, the system incorporates multimodal Vision-Language Models (VLMs) and Retrieval-Augmented Generation (RAG) to achieve interpretive traceability for multiple artifacts and historical documents. At the visual analytics level, the system employs interactive feature chord diagrams and local feature segmentation techniques to provide interpretable representations of shared features and association evidence among different cultural heritage entities. Expert interviews and case studies demonstrate that the proposed system effectively improves the efficiency and interpretability of multi-source cultural heritage analysis, while providing a generalizable research paradigm for cultural heritage cross-validation.",
+    "authors": [
+      "Haozhong Liu",
+      "Anzhen Li",
+      "Tianqi Wang",
+      "Xiaoyan Gu",
+      "Yixia Zheng",
+      "Huiru Chen",
+      "Wei Zhang",
+      "Yu Zhao"
+    ],
+    "published": "2026-12-29T01:46:59Z",
+    "url": "http://arxiv.org/abs/2612.45755v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.45755v1"
+  },
+  {
+    "title": "Leveraging Large Multimodal Models for Road Safety Assessment: Data Mining and Risk Profiling Using Street-Level Imagery",
+    "summary": "Proactive road safety management is constrained by reliance on historical crash data, which lacks the granular environmental detail needed for pre-emptive risk assessment. While street-level imagery (SVI) offers a rich and underused data source, existing supervised feature-extraction methods are resource-intensive and dependent on inflexible, purpose-built computer vision models. This research introduces a framework that leverages the zero-shot capabilities of a Large Multimodal Model (LMM) to extract semantically rich road safety indicators automatically and at scale. Applied to Sunbury, Victoria, the framework extracted fifteen road features from bi-directional SVI using a schema-driven prompt ontology. Five-run repeatability checks and agreement with one annotator on 972 selected pairs across five zero-shot LMMs, zero-shot CLIP, and supervised vision baselines quantified stability and annotator concordance. These features were integrated into Machine Learning (ML) models to evaluate severity-weighted crash cost (TWCC, XGBoost test $R^2 = 0.72$ in Sunbury and replication $R^2 = 0.70$ in Gisborne) and binary injury-crash occurrence across Sunbury, Gisborne, and three external town samples in the UK, Germany, and the US (direct-transfer retrospective ranking AUC gains of 0.094 to 0.168 over road functional type). SHAP-based explainability showed distinct predictive association profiles across road classes and overlapping intersections without claiming causal effects. The framework offers a scalable approach (list-price inference USD 0.36 to 6.72 per 1,000 image pairs, excluding image acquisition and audit) for enriching road datasets and supporting proactive safety diagnostics.",
+    "authors": [
+      "Zhi Hern Tom",
+      "Seyed Sina Mohri",
+      "Neema Nassir",
+      "Hadi Ghaderi",
+      "Shanika Karunasekera"
+    ],
+    "published": "2026-12-29T01:03:35Z",
+    "url": "http://arxiv.org/abs/2612.45726v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.45726v1"
+  },
+  {
+    "title": "Integrative transcriptomic analysis identifies shared stress-response and epithelial identity programs between CdCl2-induced renal tubular injury and clear cell renal cell carcinoma.",
+    "summary": "Cadmium is a persistent nephrotoxic metal that accumulates in the kidney and primarily affects the proximal tubular compartment, whereas clear cell renal cell carcinoma (ccRCC) is characterized by metabolic, inflammatory, angiogenic, and transcriptomic remodeling. Whether cadmium-induced renal tubular injury shares molecular programs with ccRCC remains unclear. We integrated the GEO microarray dataset GSE27094 (HK-2 cells exposed to cadmium chloride [CdCl2] for 12 or 48 h) with TCGA-KIRC RNA-seq data. Differential expression was analyzed with limma and edgeR, respectively, followed by gene-level integration, Gene Ontology enrichment, STRING protein-protein interaction analysis, paired tumor-normal expression assessment, external validation in GSE53757 and GSE40435, and multivariable overall survival analysis. CdCl2 exposure yielded 1,288 priority genes at 12 h and 1,337 at 48 h; 462 genes were common to both time points and 453 retained the same direction. TCGA-KIRC contained 14,037 priority genes. Integration identified 155 overlapping genes, including 79 concordant and 76 discordant genes; the global overlap modestly exceeded random expectation, with direction-specific enrichment mainly involving CdCl2-downregulated genes. External validation supported the expected tumor-normal direction for all evaluated candidates, with strong validation for 14 of 15 genes and partial validation for RASSF10. In adjusted Cox models using continuous standardized expression (n = 517; 170 deaths), HMOX1, SLC7A11, CDH16, and COL4A4 remained associated with overall survival after Benjamini-Hochberg correction. These findings support hypothesis-generating transcriptomic overlap between CdCl2-induced renal tubular stress and ccRCC, particularly involving stress responses and loss of renal epithelial identity. External validation confirms only the reproducibility of the ccRCC tumor-normal expression component; biological validation in cadmium-exposure models remains required.",
+    "authors": [
+      "Rodríguez-Marcano María Gabriella",
+      "López-Cortés Andrés"
+    ],
+    "published": "2026  ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43253444/",
+    "pmid": "43253444",
+    "source": "PubMed"
+  },
+  {
+    "title": "SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment.",
+    "summary": "Accurate identification of microbe-disease associations (MDAs) plays a crucial role in understanding disease mechanisms and guiding experimental validation. Though promising, most existing methods for MDA prediction are topology-driven and do not fully leverage curated semantic knowledge of microbes and diseases. In addition, they lack explicit alignment between structural and semantic representations, which may limit representation quality and reduce prediction performance.",
+    "authors": [
+      "Chen Junkun",
+      "Yin Hengchuang",
+      "Ju Wei",
+      "Hu Lun"
+    ],
+    "published": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43252562/",
+    "pmid": "43252562",
+    "source": "PubMed"
+  },
+  {
+    "title": "Multigenerational Weed Competition is Associated with Treatment- and Generation-Specific DNA Methylation Reprogramming in Wheat.",
+    "summary": "Multigenerational stress memory is increasingly recognized as a mechanism through which crops may improve their responses to recurrent environmental challenges. Yet its epigenetic basis remains poorly understood under weed competition, one of the most economically important biotic stresses affecting cereal production. Building on previous phytohormonal and transcriptomic characterization of multigenerational weed competition in wheat (Triticum aestivum), this study investigated genome-wide DNA methylation dynamics across five successive generations of spring wheat exposed to interspecific competition with kochia (Bassia scoparia) and Italian ryegrass (Lolium multiflorum), intraspecific competition with wheat, and a wheat-only (no-competition) control. Enzymatic methyl sequencing of 26 libraries generated genome-wide per-cytosine DNA methylation profiles, and 39 pairwise comparisons were used to distinguish generational drift, treatment effects, and cumulative multigenerational responses. Comparisons returned 0.78 to 2.46 million differentially methylated loci, with hypermethylation frequencies ranging from 10.8% to 89.4%. Italian ryegrass was associated with the strongest methylation response, with the wheat-ryegrass generation 1 (WRG1) versus wheat-ryegrass generation 3 (WRG3) comparison identifying 2.46 million differentially methylated loci, 89.4% of which were hypermethylated. Gene Ontology enrichment revealed recurrent hypermethylation of transposon-associated genes in all lineages, including the wheat-only control, and hypomethylation of protein kinase, pathogen-response, and NB-LRR-associated genes specific to the wheat-ryegrass lineage. These methylation differences were not accompanied by corresponding expression differences in plants grown without competitors, identifying them as candidate marks of competition history. These findings provide the first genome-wide characterization of DNA methylation dynamics associated with multigenerational weed competition in wheat.",
+    "authors": [
+      "Kwarteng Albert O",
+      "Kuhl Joseph C",
+      "Murdoch Brenda M",
+      "Xiao Fangming",
+      "Adjesiwor Albert T"
+    ],
+    "published": "2026 Dec 29",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43251673/",
+    "pmid": "43251673",
+    "source": "PubMed"
+  }
+]

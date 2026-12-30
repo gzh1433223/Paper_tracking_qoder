@@ -1,0 +1,45 @@
+Ontology 文献追踪报告 - 2026-12-29
+==================================================
+
+共发现 6 篇新论文
+
+--- arXiv (3 篇) ------------------------------
+
+1. SALF: A Similarity-Aware Association Learning Framework for Cold-Start Protein--Protein Interaction Prediction
+   作者: Wenbo Zhang, Qingxu Xian
+   链接: http://arxiv.org/abs/2612.45780v1
+   PDF: https://arxiv.org/pdf/2612.45780v1
+   摘要: Cold-start protein--protein interaction (PPI) prediction supports functional characterization of newly discovered proteins and the investigation of host--pathogen mechanisms. The central difficulty is to model similarities between unseen and known proteins, yet existing methods capture these cross-protein relationships only implicitly and therefore fail to fully exploit potentially transferable association information when PPI records are sparse or absent. To address this issue, we develop a Sim...
+
+2. CHCVis: An Interactive Visual Analytics System for Multi-Source Cultural Heritage Cross-Validation
+   作者: Haozhong Liu, Anzhen Li, Tianqi Wang, Xiaoyan Gu, Yixia Zheng 等 8 人
+   链接: http://arxiv.org/abs/2612.45755v1
+   PDF: https://arxiv.org/pdf/2612.45755v1
+   摘要: The integrated analysis of multi-source and multimodal cultural heritage data is of great significance for uncovering potential historical connections and enhancing the overall understanding of cultural heritage studies. However, traditional cross-validation processes among cultural heritage resources, such as historical documents and artifacts, rely heavily on experts' prior knowledge and require substantial human effort and time, making it difficult to discover latent relationships among cultu...
+
+3. Leveraging Large Multimodal Models for Road Safety Assessment: Data Mining and Risk Profiling Using Street-Level Imagery
+   作者: Zhi Hern Tom, Seyed Sina Mohri, Neema Nassir, Hadi Ghaderi, Shanika Karunasekera
+   链接: http://arxiv.org/abs/2612.45726v1
+   PDF: https://arxiv.org/pdf/2612.45726v1
+   摘要: Proactive road safety management is constrained by reliance on historical crash data, which lacks the granular environmental detail needed for pre-emptive risk assessment. While street-level imagery (SVI) offers a rich and underused data source, existing supervised feature-extraction methods are resource-intensive and dependent on inflexible, purpose-built computer vision models. This research introduces a framework that leverages the zero-shot capabilities of a Large Multimodal Model (LMM) to e...
+
+--- PubMed (3 篇) ------------------------------
+
+1. Integrative transcriptomic analysis identifies shared stress-response and epithelial identity programs between CdCl2-induced renal tubular injury and clear cell renal cell carcinoma.
+   作者: Rodríguez-Marcano María Gabriella, López-Cortés Andrés
+   链接: https://pubmed.ncbi.nlm.nih.gov/43253444/
+   PMID: 43253444
+   摘要: Cadmium is a persistent nephrotoxic metal that accumulates in the kidney and primarily affects the proximal tubular compartment, whereas clear cell renal cell carcinoma (ccRCC) is characterized by metabolic, inflammatory, angiogenic, and transcriptomic remodeling. Whether cadmium-induced renal tubular injury shares molecular programs with ccRCC remains unclear. We integrated the GEO microarray dataset GSE27094 (HK-2 cells exposed to cadmium chloride [CdCl2] for 12 or 48 h) with TCGA-KIRC RNA-seq...
+
+2. SSRA-MDA: A Multi-View Deep Learning Framework for Microbe-Disease Association Prediction via Structural-Semantic Representation Alignment.
+   作者: Chen Junkun, Yin Hengchuang, Ju Wei, Hu Lun
+   链接: https://pubmed.ncbi.nlm.nih.gov/43252562/
+   PMID: 43252562
+   摘要: Accurate identification of microbe-disease associations (MDAs) plays a crucial role in understanding disease mechanisms and guiding experimental validation. Though promising, most existing methods for MDA prediction are topology-driven and do not fully leverage curated semantic knowledge of microbes and diseases. In addition, they lack explicit alignment between structural and semantic representations, which may limit representation quality and reduce prediction performance....
+
+3. Multigenerational Weed Competition is Associated with Treatment- and Generation-Specific DNA Methylation Reprogramming in Wheat.
+   作者: Kwarteng Albert O, Kuhl Joseph C, Murdoch Brenda M, Xiao Fangming, Adjesiwor Albert T
+   链接: https://pubmed.ncbi.nlm.nih.gov/43251673/
+   PMID: 43251673
+   摘要: Multigenerational stress memory is increasingly recognized as a mechanism through which crops may improve their responses to recurrent environmental challenges. Yet its epigenetic basis remains poorly understood under weed competition, one of the most economically important biotic stresses affecting cereal production. Building on previous phytohormonal and transcriptomic characterization of multigenerational weed competition in wheat (Triticum aestivum), this study investigated genome-wide DNA m...
+
