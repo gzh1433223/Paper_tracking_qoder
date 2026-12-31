@@ -1,0 +1,37 @@
+Ontology 文献追踪报告 - 2026-12-30
+==================================================
+
+共发现 5 篇新论文
+
+--- PubMed (5 篇) ------------------------------
+
+1. Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation.
+   作者: Perez Claudio Eddie, Horvat Christopher, Taylor W Michael, Au Alicia, Clark Robert 等 9 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43258125/
+   PMID: 43258125
+   摘要: Between 8.6% and 20.4% of children admitted to the pediatric intensive care unit (PICU) acquire secondary brain injuries or related morbidities, encompassing a wide range of diagnoses, each with different causes and treatments. Predictive models might enable earlier identification of at-risk patients, potentially reducing harms. However, the adoption of machine learning remains limited by concerns regarding transparency and robustness. Causal structure learning (CSL), combined with expert knowle...
+
+2. 'Doctor Knows Best': Turkish Muslim Moral Reasoning and the Limits of Islamic Bioethics.
+   作者: Karakaya Ahmet, Hughes Geoffrey
+   链接: https://pubmed.ncbi.nlm.nih.gov/43258094/
+   PMID: 43258094
+   摘要: While critical work in bioethics has long recognized that patient-centred care requires acknowledging the broad plurality of ethical belief systems found throughout the world, there is a persistent tendency to homogenize religions like Islam and reify them as foils to secularism, science, Christianity or the West. Drawing on interviews with Turkish professionals who engage in bioethics debates, we argue for the importance of recognizing pluralism within religious traditions like Islam through th...
+
+3. Developing an Equitable Machine Learning-Based Music Intervention for Older Adults At Risk for Alzheimer Disease: Pilot Algorithm Development and Validation Study.
+   作者: Myers Jennifer Rae, Brown Chelsea S, Dziewietin Luna, Yilmazel Ozel, Partridge Virginia
+   链接: https://pubmed.ncbi.nlm.nih.gov/43258059/
+   PMID: 43258059
+   摘要: Although therapeutic music has been shown to support mood and cognitive health, little is known about how music-based digital interventions can be personalized for older adults at elevated dementia risk. This gap is especially important for rural communities, where limited resources and sociocultural factors may influence intervention engagement. Therefore, designing personalized music interventions that align with users' preferences and context may be valuable for promoting equitable and accept...
+
+4. Systematic biological opportunity mapping for biomimetics: a phylogenetically informed functional atlas.
+   作者: Zhang Jindong, Baeckens Simon, Damme Raoul Van, Wommer Kirsten, Wanieck Kristina
+   链接: https://pubmed.ncbi.nlm.nih.gov/43192194/
+   PMID: 43192194
+   摘要: Biomimetics translates biological strategies into technical solutions, but its biology-push approach remains shaped by organisms that happen to attract attention. Motivated by convergent-evolution thinking, we ask whether phylogenetic mapping of recurrent functional strategies can provide a more systematic starting point for biological exploration. We developed a functional-domain-anchored atlas for two pilot domains,...
+
+5. DIA quantitative proteomics reveals the regulatory mechanism of aroma-producing yeast on the formation of Xuanwei ham flavour: microbial fermentation and protein degradation.
+   作者: Ren Ruwei, Zhou Nannan, Xun Wen, Li Jiao, Du Yanfei 等 14 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43019739/
+   PMID: 43019739
+   摘要: To clarify the regulatory effects of three aroma-producing yeasts (Rhodotorula mucilaginosa, Yamadazyma triangularis, and Debaryomyces hansenii) on microbial community structure and muscle protein expression during Xuanwei ham fermentation, this study used Xuanwei ham inoculated with the three yeasts as the research material. High-throughput sequencing was applied to analyze changes in microbial community composition and diversity. Data-independent acquisition (DIA) quantitative proteomics was u...
+

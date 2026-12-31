@@ -1,0 +1,87 @@
+[
+  {
+    "title": "Parsimonious Predictive Models of Acute Brain Dysfunction in the Pediatric Intensive Care Unit Using Expert Knowledge and Causal Structure Learning: Algorithm Development and Validation.",
+    "summary": "Between 8.6% and 20.4% of children admitted to the pediatric intensive care unit (PICU) acquire secondary brain injuries or related morbidities, encompassing a wide range of diagnoses, each with different causes and treatments. Predictive models might enable earlier identification of at-risk patients, potentially reducing harms. However, the adoption of machine learning remains limited by concerns regarding transparency and robustness. Causal structure learning (CSL), combined with expert knowledge, may address these concerns by estimating causal hypotheses for use in feature selection, enabling lighter, clinically-aligned models.",
+    "authors": [
+      "Perez Claudio Eddie",
+      "Horvat Christopher",
+      "Taylor W Michael",
+      "Au Alicia",
+      "Clark Robert",
+      "Li Ruoting",
+      "Nourelahi Mehdi",
+      "Cooper Gregory F",
+      "Hochheiser Harry"
+    ],
+    "published": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258125/",
+    "pmid": "43258125",
+    "source": "PubMed"
+  },
+  {
+    "title": "'Doctor Knows Best': Turkish Muslim Moral Reasoning and the Limits of Islamic Bioethics.",
+    "summary": "While critical work in bioethics has long recognized that patient-centred care requires acknowledging the broad plurality of ethical belief systems found throughout the world, there is a persistent tendency to homogenize religions like Islam and reify them as foils to secularism, science, Christianity or the West. Drawing on interviews with Turkish professionals who engage in bioethics debates, we argue for the importance of recognizing pluralism within religious traditions like Islam through the empirical study of how individual Muslims engage in moral reasoning. Reflecting a national history of state-driven secularization, some religious scholars or 'ulāma' in Turkey explicitly limit the scope of their religious expertise and defer to medical and scientific authorities on questions with far-reaching moral and practical implications, like when life begins. Also, more community-based medical and religious specialists question the relevance of when life begins to a range of debates about reproductive technologies and abortion. In doing so, they both complicate received understandings of Islamic bioethics by revealing the plurality of ontologies that Muslims reason with and also challenge researchers to follow bioethics debates out of the abstract world of ideas and into the diverse lived realities of Muslims and others who struggle to apply ethical precepts in their lives.",
+    "authors": [
+      "Karakaya Ahmet",
+      "Hughes Geoffrey"
+    ],
+    "published": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258094/",
+    "pmid": "43258094",
+    "source": "PubMed"
+  },
+  {
+    "title": "Developing an Equitable Machine Learning-Based Music Intervention for Older Adults At Risk for Alzheimer Disease: Pilot Algorithm Development and Validation Study.",
+    "summary": "Although therapeutic music has been shown to support mood and cognitive health, little is known about how music-based digital interventions can be personalized for older adults at elevated dementia risk. This gap is especially important for rural communities, where limited resources and sociocultural factors may influence intervention engagement. Therefore, designing personalized music interventions that align with users' preferences and context may be valuable for promoting equitable and acceptable digital dementia-risk interventions.",
+    "authors": [
+      "Myers Jennifer Rae",
+      "Brown Chelsea S",
+      "Dziewietin Luna",
+      "Yilmazel Ozel",
+      "Partridge Virginia"
+    ],
+    "published": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43258059/",
+    "pmid": "43258059",
+    "source": "PubMed"
+  },
+  {
+    "title": "Systematic biological opportunity mapping for biomimetics: a phylogenetically informed functional atlas.",
+    "summary": "Biomimetics translates biological strategies into technical solutions, but its biology-push approach remains shaped by organisms that happen to attract attention. Motivated by convergent-evolution thinking, we ask whether phylogenetic mapping of recurrent functional strategies can provide a more systematic starting point for biological exploration. We developed a functional-domain-anchored atlas for two pilot domains,",
+    "authors": [
+      "Zhang Jindong",
+      "Baeckens Simon",
+      "Damme Raoul Van",
+      "Wommer Kirsten",
+      "Wanieck Kristina"
+    ],
+    "published": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43192194/",
+    "pmid": "43192194",
+    "source": "PubMed"
+  },
+  {
+    "title": "DIA quantitative proteomics reveals the regulatory mechanism of aroma-producing yeast on the formation of Xuanwei ham flavour: microbial fermentation and protein degradation.",
+    "summary": "To clarify the regulatory effects of three aroma-producing yeasts (Rhodotorula mucilaginosa, Yamadazyma triangularis, and Debaryomyces hansenii) on microbial community structure and muscle protein expression during Xuanwei ham fermentation, this study used Xuanwei ham inoculated with the three yeasts as the research material. High-throughput sequencing was applied to analyze changes in microbial community composition and diversity. Data-independent acquisition (DIA) quantitative proteomics was used to identify differentially expressed proteins, combined with Gene Ontology (GO) functional enrichment, Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway, and protein-protein interaction (PPI) network analyses. The results showed that inoculated yeasts significantly reshaped the bacterial and fungal communities of ham, markedly inhibited the overgrowth of Aspergillus, and enriched functional microorganisms such as Staphylococcus and Serratia, with significant differences among groups (P < 0.05). A total of 3401 proteins were identified, were screened. These proteins were mainly enriched in pathways including carboxylic acid metabolism, oxidative phosphorylation, myofibril depolymerization, mitochondrial energy metabolism, and regulated muscle protein degradation and flavour precursor formation through the core protein interaction network. These findings indicate that aroma-producing yeasts improve the quality of Xuanwei ham by optimizing microbial community structure and regulating muscle protein metabolism, providing a scientific basis for the development of starter cultures suitable for dry-cured ham and precise quality control.",
+    "authors": [
+      "Ren Ruwei",
+      "Zhou Nannan",
+      "Xun Wen",
+      "Li Jiao",
+      "Du Yanfei",
+      "Yang Yucai",
+      "Tan Jiayan",
+      "Tang Shuai",
+      "Yang Kesi",
+      "Weng Chunying",
+      "Dong Huiwen",
+      "Pu Enyong",
+      "Liao Guozhou",
+      "Wang Guiying"
+    ],
+    "published": "2026 Dec 30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43019739/",
+    "pmid": "43019739",
+    "source": "PubMed"
+  }
+]
