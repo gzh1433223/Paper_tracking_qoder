@@ -1,0 +1,75 @@
+Ontology 文献追踪报告 - 2026-12-31
+==================================================
+
+共发现 11 篇新论文
+
+--- arXiv (1 篇) ------------------------------
+
+1. GeneScholar: an LLM-driven gene summarization tool for biomedical research
+   作者: Wuchao Liu, Jihong Guan, Shuigeng Zhou
+   链接: http://arxiv.org/abs/2612.49539v1
+   PDF: https://arxiv.org/pdf/2612.49539v1
+   摘要: Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have limitations: ontology-based approaches are constrained by incomplete annotations, sequence-based models lack explicit literature references, and task-specific models are difficult to update and trace. We present GeneScholar...
+
+--- PubMed (10 篇) ------------------------------
+
+1. Contextual functions of ' (hehe)' in Chinese web texts: A corpus study informed by Natural Semantic Metalanguage (NSM).
+   作者: Li Qiang, Guénier Amily
+   链接: https://pubmed.ncbi.nlm.nih.gov/43262559/
+   PMID: 43262559
+   摘要: The Chinese expression ' (hehe)' is associated with laughter yet can also convey criticism, withdrawal or consideration for an interlocutor. We combined corpus annotation and descriptive frequencies with an analysis informed by Natural Semantic Metalanguage (NSM) to examine how readers can distinguish these uses in context. Two researchers independently annotated 25,580 occurrences retained from the Chinese Web Corpus zhTenTen11 after eligibility screening and manual deduplication. The two resea...
+
+2. Broader hearing-loss record selection in ClinVar can recover syndromic records and change disease context.
+   作者: Dai Sihai, Lin Shaomei, Zheng Hongwei
+   链接: https://pubmed.ncbi.nlm.nih.gov/43262528/
+   PMID: 43262528
+   摘要: Interpreting variants for hereditary hearing loss requires evidence for the relevant disease, yet hearing impairment also occurs within multisystem syndromes. Retrieving these records raises a question about the disease contexts represented by their classifications. We conducted a secondary analysis of public ClinVar metadata without patient-level or real-world clinical validation. We compared selection by the phrase "hearing loss," expanded auditory terminology, and expanded text plus Human Phe...
+
+3. Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources-Based Data Portal: Mixed Methods Study.
+   作者: Mohajerani Shayan, Leb Ines, Gründner Julian, Overton Philip, Ganslandt Thomas
+   链接: https://pubmed.ncbi.nlm.nih.gov/43262375/
+   PMID: 43262375
+   摘要: Access to distributed routine clinical data for research is challenged by fragmented systems, heterogeneous standards, and complex governance. The German Research Data Portal for Health (FDPG) hosts a feasibility tool enabling federated cohort queries against the Medical Informatics Initiative (MII) Core Data Set. In 2024, the tool's interface was redesigned to support a structured, multistep workflow, and improved search capabilities over an expanding ontology....
+
+4. Evidence-Grounded Simulated Patients for Testing Conversational Health AI: A Behavioral Simulation Framework.
+   作者: Ashish Rayan Madan, Boxwala Aziz
+   链接: https://pubmed.ncbi.nlm.nih.gov/43262274/
+   PMID: 43262274
+   摘要: Conversational health AI is increasingly developed for patient-facing applications, yet evaluating stochastic, multi-turn systems before human studies remains challenging. Simulated patients offer repeatable interactive test environments, but fluent, plausible dialogue does not establish whether the simulator preserves the behavioral state defining a test case. Without such control, failures of the system being tested may be difficult to distinguish from failures of the simulated patient....
+
+5. Neutrophil Extracellular Traps Are Associated With First-Pass Resistant Thrombectomy.
+   作者: Li Herman, Huang Hsin Ya, Akkipeddi Sajal Medha K, Susa Stephen, George Derek D 等 15 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43262083/
+   PMID: 43262083
+   摘要: First-pass recanalization is associated with improved functional outcomes after large vessel occlusion acute ischemic stroke, yet some clots are thrombectomy resistant and require more than a single thrombectomy pass. Likewise, the pathophysiology underlying thrombectomy-resistant clots is unclear. This study investigates the cellular and molecular contributors that underlie first-pass recanalization resistance....
+
+6. Exploring Adaptive-Focused Acoustics Technology for Proteome Profiling of Macrophages Using Single- and Multisample Processing and Digestion Workflows.
+   作者: McAlister Jason A, Woods Michael, Abarzua Lia, Vasantgadkar Sameer, Bhattacharya Debadeep 等 6 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/43259442/
+   PMID: 43259442
+   摘要: Efficient and reproducible protein extraction is a critical step in mass spectrometry-based proteomics workflows. Conventional methods used for cell lysis, such as probe sonication, require mitigation of excessive heat generation to prevent protein degradation, limit throughput, and potentially introduce sample-to-sample variability. Alternative emerging technologies, including adaptive-focused acoustics (AFA), apply controlled acoustic energy for cell disruption to minimize localized heating wh...
+
+7. Placental small-RNA sequencing reveals a distinct microRNA signature and its functional relevance in a preeclampsia rat model.
+   作者: Vaka Ramana, Amaral Lorena M, Chambers Christy L, Campbell Nathan, Zheng Baoying 等 7 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/42954400/
+   PMID: 42954400
+   摘要: Despite extensive investigations over the last few decades, molecular mechanisms underlying the pathogenesis of preeclampsia remain incompletely understood. Emerging evidence suggests that microRNAs (miRNAs) regulate key pathological processes in preeclampsia including endothelial dysfunction, inflammation, and oxidative stress. However, a comprehensive profiling of miRNA expression has not been previously carried out. Thus, using reduced uterine perfusion pressure (RUPP) model of preeclampsia, ...
+
+8. Rotavirus-NSP5 interacts with and hijacks host ATP citrate lyase to viroplasms, enhancing lipid biosynthesis for facilitating rotavirus infection.
+   作者: Sharma Ranjana, Banerjee Shreya, Chaudhuri Ratul Datta, Dey Kaushik Kumar, Gope Animesh 等 8 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/42604562/
+   PMID: 42604562
+   摘要: Rotavirus (RV) replication occurs within viroplasms (VMs) and is initiated by two RV non-structural proteins NSP2 and NSP5. Viruses exploit host cellular components for their replication and assembly; however, information on the roles of host proteins in VM dynamics and RV replication is limited. Thus, in the current study, we used proteomics to identify host proteins that interact with NSP5 during RV infection to delineate their role in virus replication. A large number of host proteins (...
+
+9. Integrated multi-omics analysis identifies prognostic risk genes and constructs a predictive signature in diffuse large B-cell lymphoma.
+   作者: Kuang Sufei, Liu Qixin
+   链接: https://pubmed.ncbi.nlm.nih.gov/42420780/
+   PMID: 42420780
+   摘要: Diffuse large B-cell lymphoma (DLBCL) presents a complex etiology and challenging diagnosis. This study aims to investigate potential pathogenic genes....
+
+10. Identification of the immune-related diagnostic biomarkers between Graves' disease and thyroid carcinoma based on comprehensive bioinformatics analysis and machine learning.
+   作者: Zhu Yanting, Qu Xiaoyu, Pan Jingying, Zeng Hong, Yu Zichuan 等 10 人
+   链接: https://pubmed.ncbi.nlm.nih.gov/41729615/
+   PMID: 41729615
+   摘要: Increasing evidence suggests that Graves' disease (GD) may increase the risk of thyroid cancer (THCA), but diagnostic biomarkers associated with it remain underexplored. To address this issue, we analyzed the Gene Expression Omnibus (GEO) and TCGA (The Cancer Genome Atlas) databases, identified 21 shared immune-related genes via differential expression analysis and weighted gene coexpression network analysis (WGCNA). Gene ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway e...
+

@@ -1,0 +1,175 @@
+[
+  {
+    "title": "GeneScholar: an LLM-driven gene summarization tool for biomedical research",
+    "summary": "Biomedical research increasingly depends on synthesizing gene knowledge scattered across rapidly expanding biomedical literature. Expert-curated resources provide valuable gene summaries, but manual curation struggles to keep pace with new data. Existing AI-based methods have limitations: ontology-based approaches are constrained by incomplete annotations, sequence-based models lack explicit literature references, and task-specific models are difficult to update and trace. We present GeneScholar, an LLM-driven tool that synthesizes gene knowledge from publicly available literature for biomedical research. GeneScholar prioritizes gene-relevant articles and uses three instances of the same general-purpose LLM to extract, verify, and aggregate gene knowledge without task-specific fine-tuning. It produces coherent summaries in which each statement is linked to supporting sources, and these summaries can be embedded for diverse gene-related research tasks. Applied to 19,323 human genes, GeneScholar built a large-scale gene knowledge resource. Compared with expert-curated gene summaries from the authoritative databases NCBI Gene and UniProt, GeneScholar-generated summaries received higher overall-quality scores evaluated by LLMs. The embeddings of GeneScholar-generated summaries consistently outperformed those derived from expert-curated database summaries across a range of downstream tasks, including gene-gene and protein-protein interaction prediction on four datasets, survival prediction in four disease cohorts, and a series of cell-type and cell-state analyses across two single-cell datasets. Together, these results establish GeneScholar as an effective, efficient, and traceable automated tool for biomedical research. GeneScholar and all generated summaries are freely available at https://genescholar.pages.dev/.",
+    "authors": [
+      "Wuchao Liu",
+      "Jihong Guan",
+      "Shuigeng Zhou"
+    ],
+    "published": "2026-12-31T01:25:04Z",
+    "url": "http://arxiv.org/abs/2612.49539v1",
+    "source": "arXiv",
+    "pdf_url": "https://arxiv.org/pdf/2612.49539v1"
+  },
+  {
+    "title": "Contextual functions of ' (hehe)' in Chinese web texts: A corpus study informed by Natural Semantic Metalanguage (NSM).",
+    "summary": "The Chinese expression ' (hehe)' is associated with laughter yet can also convey criticism, withdrawal or consideration for an interlocutor. We combined corpus annotation and descriptive frequencies with an analysis informed by Natural Semantic Metalanguage (NSM) to examine how readers can distinguish these uses in context. Two researchers independently annotated 25,580 occurrences retained from the Chinese Web Corpus zhTenTen11 after eligibility screening and manual deduplication. The two researchers discussed disagreements, and a third researcher reviewed the resulting classifications. The two label columns in S1 Data yield 90.62% observed agreement (unweighted Cohen's κ = 0.883). The final classifications comprised happiness (25.97%), sarcasm (23.09%), perfunctoriness (19.32%), self-mockery (15.43%), helplessness (12.19%), and politeness (4.00%). These proportions describe the coded material from an older web corpus and do not establish present-day prevalence. Qualitative analysis distinguishes negative evaluation from hostility towards an interlocutor, brevity from disengagement, and mitigation from positive affect. NSM-informed contextual schemas clarify how these interpretations differ in evaluative target, engagement, agency, and interpersonal commitments. The co-text often identifies what is being evaluated or why a response is softened. What the expression itself contributes across contexts remains open to testing. For translators, the findings explain why identifying the target of a criticism or the force of a refusal matters when choosing how to render the expression.",
+    "authors": [
+      "Li Qiang",
+      "Guénier Amily"
+    ],
+    "published": "2026  ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262559/",
+    "pmid": "43262559",
+    "source": "PubMed"
+  },
+  {
+    "title": "Broader hearing-loss record selection in ClinVar can recover syndromic records and change disease context.",
+    "summary": "Interpreting variants for hereditary hearing loss requires evidence for the relevant disease, yet hearing impairment also occurs within multisystem syndromes. Retrieving these records raises a question about the disease contexts represented by their classifications. We conducted a secondary analysis of public ClinVar metadata without patient-level or real-world clinical validation. We compared selection by the phrase \"hearing loss,\" expanded auditory terminology, and expanded text plus Human Phenotype Ontology (HPO) disease annotations. A separate comparator used 164 genes with qualifying ClinGen gene-disease evidence. The phenotype rules selected 18,384, 25,661 and 473,704 distinct variation records, respectively. HPO linkage added 448,043 records beyond expanded text, predominantly through disease identifiers. It recovered an expert-reviewed USH2A record annotated to Usher syndrome that both text rules missed. All 23 practice-guideline records in the HPO-linked set were annotated to CFTR, with cystic fibrosis among their conditions. The largest disease-identifier contributions included cardiomyopathy, primary ciliary dyskinesia and Fanconi anemia. From phrase to HPO-linked selection, expert-panel records increased from 173 to 2,428 and pathogenic/likely pathogenic records with at least two review stars increased from 1,810 to 29,427; the P/LP proportion decreased from 9.85% to 6.21%. The gene comparator retrieved 162,683 records. Gene profiles also differed by measure: DIAPH1 had the largest uncertain-or-conflicting count, whereas MET had the highest proportion. HPO linkage broadened the range of disease contexts represented in the retrieved records. Interpreting aggregate classifications for hearing loss requires evidence for the relevant disease.",
+    "authors": [
+      "Dai Sihai",
+      "Lin Shaomei",
+      "Zheng Hongwei"
+    ],
+    "published": "2026  ",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262528/",
+    "pmid": "43262528",
+    "source": "PubMed"
+  },
+  {
+    "title": "Usability Evaluation of a Redesigned Feasibility Query Tool in a Federated Fast Healthcare Interoperability Resources-Based Data Portal: Mixed Methods Study.",
+    "summary": "Access to distributed routine clinical data for research is challenged by fragmented systems, heterogeneous standards, and complex governance. The German Research Data Portal for Health (FDPG) hosts a feasibility tool enabling federated cohort queries against the Medical Informatics Initiative (MII) Core Data Set. In 2024, the tool's interface was redesigned to support a structured, multistep workflow, and improved search capabilities over an expanding ontology.",
+    "authors": [
+      "Mohajerani Shayan",
+      "Leb Ines",
+      "Gründner Julian",
+      "Overton Philip",
+      "Ganslandt Thomas"
+    ],
+    "published": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262375/",
+    "pmid": "43262375",
+    "source": "PubMed"
+  },
+  {
+    "title": "Evidence-Grounded Simulated Patients for Testing Conversational Health AI: A Behavioral Simulation Framework.",
+    "summary": "Conversational health AI is increasingly developed for patient-facing applications, yet evaluating stochastic, multi-turn systems before human studies remains challenging. Simulated patients offer repeatable interactive test environments, but fluent, plausible dialogue does not establish whether the simulator preserves the behavioral state defining a test case. Without such control, failures of the system being tested may be difficult to distinguish from failures of the simulated patient.",
+    "authors": [
+      "Ashish Rayan Madan",
+      "Boxwala Aziz"
+    ],
+    "published": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262274/",
+    "pmid": "43262274",
+    "source": "PubMed"
+  },
+  {
+    "title": "Neutrophil Extracellular Traps Are Associated With First-Pass Resistant Thrombectomy.",
+    "summary": "First-pass recanalization is associated with improved functional outcomes after large vessel occlusion acute ischemic stroke, yet some clots are thrombectomy resistant and require more than a single thrombectomy pass. Likewise, the pathophysiology underlying thrombectomy-resistant clots is unclear. This study investigates the cellular and molecular contributors that underlie first-pass recanalization resistance.",
+    "authors": [
+      "Li Herman",
+      "Huang Hsin Ya",
+      "Akkipeddi Sajal Medha K",
+      "Susa Stephen",
+      "George Derek D",
+      "Schartz Derrek A",
+      "Barrera Pablo Valdes",
+      "Furst Taylor",
+      "Mendoza-Ayus Santiago",
+      "Martinod Kimberly",
+      "Bhalla Tarun",
+      "Mattingly Thomas K",
+      "Welle Kevin",
+      "Morrell Craig N",
+      "Bender Matthew T"
+    ],
+    "published": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43262083/",
+    "pmid": "43262083",
+    "source": "PubMed"
+  },
+  {
+    "title": "Exploring Adaptive-Focused Acoustics Technology for Proteome Profiling of Macrophages Using Single- and Multisample Processing and Digestion Workflows.",
+    "summary": "Efficient and reproducible protein extraction is a critical step in mass spectrometry-based proteomics workflows. Conventional methods used for cell lysis, such as probe sonication, require mitigation of excessive heat generation to prevent protein degradation, limit throughput, and potentially introduce sample-to-sample variability. Alternative emerging technologies, including adaptive-focused acoustics (AFA), apply controlled acoustic energy for cell disruption to minimize localized heating while enabling reproducible sample handling. In this study, we explored the use of AFA technology to lyse macrophages using single- and multisample platforms and assessed the effects of AFA on protein digestion. For macrophage lysis, we observed a comparable number of proteins identified between single- and multisample AFA technologies, with technology-specific proteome separation, and a core proteome accounting for 90% of identified proteins. Additionally, we detected a statistically significant increase in replicate reproducibility and normalized intensity ranges using the multiplexed approach, along with five proteins with significant changes in abundance. Next, we explored the use of multisample AFA technology for combinatory macrophage lysis and enzymatic protein digestion, and again, we observed a comparable number of proteins between the AFA technologies, technology-specific proteome separation, and a core proteome (91% of identified proteins). We did not observe significant differences in replicate reproducibility or normalized protein intensity and only two significantly different proteins, suggesting strong agreement between the evaluated platforms. A comparison across AFA technologies and approaches (lysis vs lysis and digestion) defined a digestion-specific proteome spanning diverse categories of Gene Ontology Biological Processes, including proteins associated with the immune system. Given the role of macrophages in immune homeostasis and defense response, we highlight the potential of AFA technology (and the accompanying sample preparation steps) applied at multiple points within the sample preparation workflow to increase the proteome coverage and biological insights.",
+    "authors": [
+      "McAlister Jason A",
+      "Woods Michael",
+      "Abarzua Lia",
+      "Vasantgadkar Sameer",
+      "Bhattacharya Debadeep",
+      "Geddes-McAlister Jennifer"
+    ],
+    "published": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/43259442/",
+    "pmid": "43259442",
+    "source": "PubMed"
+  },
+  {
+    "title": "Placental small-RNA sequencing reveals a distinct microRNA signature and its functional relevance in a preeclampsia rat model.",
+    "summary": "Despite extensive investigations over the last few decades, molecular mechanisms underlying the pathogenesis of preeclampsia remain incompletely understood. Emerging evidence suggests that microRNAs (miRNAs) regulate key pathological processes in preeclampsia including endothelial dysfunction, inflammation, and oxidative stress. However, a comprehensive profiling of miRNA expression has not been previously carried out. Thus, using reduced uterine perfusion pressure (RUPP) model of preeclampsia, we performed placental miRNA sequencing to identify functional relevance of abnormally expressed miRNAs.",
+    "authors": [
+      "Vaka Ramana",
+      "Amaral Lorena M",
+      "Chambers Christy L",
+      "Campbell Nathan",
+      "Zheng Baoying",
+      "Roman Richard J",
+      "LaMarca Babbette"
+    ],
+    "published": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42954400/",
+    "pmid": "42954400",
+    "source": "PubMed"
+  },
+  {
+    "title": "Rotavirus-NSP5 interacts with and hijacks host ATP citrate lyase to viroplasms, enhancing lipid biosynthesis for facilitating rotavirus infection.",
+    "summary": "Rotavirus (RV) replication occurs within viroplasms (VMs) and is initiated by two RV non-structural proteins NSP2 and NSP5. Viruses exploit host cellular components for their replication and assembly; however, information on the roles of host proteins in VM dynamics and RV replication is limited. Thus, in the current study, we used proteomics to identify host proteins that interact with NSP5 during RV infection to delineate their role in virus replication. A large number of host proteins (",
+    "authors": [
+      "Sharma Ranjana",
+      "Banerjee Shreya",
+      "Chaudhuri Ratul Datta",
+      "Dey Kaushik Kumar",
+      "Gope Animesh",
+      "Miyoshi Shin-Ichi",
+      "Imamura Daisuke",
+      "Chawla-Sarkar Mamta"
+    ],
+    "published": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42604562/",
+    "pmid": "42604562",
+    "source": "PubMed"
+  },
+  {
+    "title": "Integrated multi-omics analysis identifies prognostic risk genes and constructs a predictive signature in diffuse large B-cell lymphoma.",
+    "summary": "Diffuse large B-cell lymphoma (DLBCL) presents a complex etiology and challenging diagnosis. This study aims to investigate potential pathogenic genes.",
+    "authors": [
+      "Kuang Sufei",
+      "Liu Qixin"
+    ],
+    "published": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42420780/",
+    "pmid": "42420780",
+    "source": "PubMed"
+  },
+  {
+    "title": "Identification of the immune-related diagnostic biomarkers between Graves' disease and thyroid carcinoma based on comprehensive bioinformatics analysis and machine learning.",
+    "summary": "Increasing evidence suggests that Graves' disease (GD) may increase the risk of thyroid cancer (THCA), but diagnostic biomarkers associated with it remain underexplored. To address this issue, we analyzed the Gene Expression Omnibus (GEO) and TCGA (The Cancer Genome Atlas) databases, identified 21 shared immune-related genes via differential expression analysis and weighted gene coexpression network analysis (WGCNA). Gene ontology (GO) and Kyoto Encyclopedia of Genes and Genomes (KEGG) pathway enrichment analyses emphasized immune pathways, and LASSO regression was used to select five core genes (TREM1/S100A11/MRPS16/MET/ACTN1) to construct robust diagnostic models. The CIBERSORT algorithm revealed a significant correlation between the models and immune infiltration of the THCA. Machine learning and protein‒protein interaction (PPI) networks revealed TREM1 as a central gene for predicting the response to immunotherapy. Xenograft tumor models confirmed that TREM1 knockdown suppressed the proliferative capacity of thyroid cancer cells in vivo. Drug sensitivity studies identified VER-155008 as a potential therapeutic compound. Bioinformatics and experimental validation (qRT‒PCR) revealed that the HOTTIP/hsa-miR-204-3p/TREM1 axis serves as a ceRNA to regulate TREM1. Our study identified five core genes, with TREM1 as a central regulator, that demonstrate strong diagnostic potential for both Graves' disease (GD) and thyroid carcinoma (THCA). These findings provide valuable diagnostic biomarkers and therapeutic targets for THCA patients with GD.",
+    "authors": [
+      "Zhu Yanting",
+      "Qu Xiaoyu",
+      "Pan Jingying",
+      "Zeng Hong",
+      "Yu Zichuan",
+      "Geng Xitong",
+      "Zheng Hao",
+      "Huang Shuhan",
+      "Huang Da",
+      "Xie Rong"
+    ],
+    "published": "2026 Dec 31",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41729615/",
+    "pmid": "41729615",
+    "source": "PubMed"
+  }
+]
